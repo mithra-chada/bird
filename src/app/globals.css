@@ -1,0 +1,144 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@font-face {
+  font-family: "fontGTUltra";
+  src: url("/sites/vantara/fonts/gt_ultra_median_light-s.p.c28f87fb.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "fontSchibsted";
+  src: url("/sites/vantara/fonts/schibsted_grotesk-s.p.fa7e779d.woff2") format("woff2");
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --bg-cream: #fbf8f2;
+  --bg-parchment: #eae0d0;
+  --bg-soft-card: #f5efe4;
+  --bg-forest: #0b2b22;
+  --bg-forest-deep: #061e17;
+  --ink-primary: #1e1916;
+  --ink-body: #171311;
+  --ink-muted: #5e554d;
+  --ink-cream: #fbf8f2;
+  --ink-sand: #d8c8b0;
+  --border-subtle: rgba(30, 25, 22, 0.14);
+  --ease-out-quint: cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-cream);
+  color: var(--ink-primary);
+}
+
+body {
+  font-family: "fontSchibsted", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-cream);
+  color: var(--ink-primary);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: "fontGTUltra", Georgia, "Times New Roman", serif;
+  font-weight: 300;
+  letter-spacing: -0.042em;
+}
+
+.font-sans-body {
+  font-family: "fontSchibsted", ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Tactile button and control press micro-interaction */
+.btn-tactile {
+  transition: transform 160ms var(--ease-out-quint), background-color 200ms ease, color 200ms ease, border-color 200ms ease;
+}
+
+.btn-tactile:active {
+  transform: scale(0.97);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Hide scrollbars cleanly for horizontal milestone track */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Vantara blur-and-rise split typography animation */
+.split-blur-item {
+  display: inline-block;
+  transform: translateY(30px);
+  filter: blur(6px);
+  opacity: 0;
+  will-change: transform, filter, opacity;
+  transition:
+    transform 1s cubic-bezier(0.04, 0.56, 0.08, 1),
+    filter 0.9s cubic-bezier(0.2, 0, 0, 1),
+    opacity 0.67s cubic-bezier(0.2, 0, 0, 1);
+}
+
+.split-blur-item.is-triggered {
+  transform: translateY(0);
+  filter: blur(0px);
+  opacity: 1;
+}
+
+/* Smooth reveal panels & accordions */
+.scroll-reveal-panel {
+  opacity: 0;
+  transform: translateY(24px);
+  filter: blur(4px);
+  transition:
+    transform 0.9s cubic-bezier(0.04, 0.56, 0.08, 1),
+    filter 0.8s cubic-bezier(0.2, 0, 0, 1),
+    opacity 0.65s cubic-bezier(0.2, 0, 0, 1);
+}
+
+.scroll-reveal-panel.is-revealed {
+  opacity: 1;
+  transform: translateY(0);
+  filter: blur(0px);
+}
+
+/* Quote slide timer bar */
+@keyframes quoteBarFill {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.quote-progress-active {
+  transform-origin: left center;
+  animation: quoteBarFill 7s linear forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .split-blur-item,
+  .scroll-reveal-panel {
+    transform: none !important;
+    filter: none !important;
+    opacity: 1 !important;
+  }
+}
