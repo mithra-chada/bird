@@ -1,0 +1,72 @@
+[
+ {
+  "slug": "bar-headed-goose",
+  "common": "Bar-headed Goose",
+  "breeds": "High lakes of Central Asia and the Tibetan Plateau",
+  "origin": {
+   "lat": 37,
+   "lon": 92
+  },
+  "line": "Known for crossing the Himalaya on migration, one of the highest routes any bird flies."
+ },
+ {
+  "slug": "ruddy-shelduck",
+  "common": "Ruddy Shelduck",
+  "breeds": "Steppe lakes and high plateaus of Central Asia",
+  "origin": {
+   "lat": 45,
+   "lon": 80
+  },
+  "line": "Pairs arrive together and stay close all winter."
+ },
+ {
+  "slug": "rosy-starling",
+  "common": "Rosy Starling",
+  "breeds": "Steppes from eastern Europe to Central Asia",
+  "origin": {
+   "lat": 46,
+   "lon": 58
+  },
+  "line": "Flocks pour into the Deccan's fields and flowering trees for the dry season."
+ },
+ {
+  "slug": "garganey",
+  "common": "Garganey",
+  "breeds": "Marshes across Europe and Siberia",
+  "origin": {
+   "lat": 55,
+   "lon": 68
+  },
+  "line": "A small dabbling duck that crosses continents to reach Indian wetlands."
+ },
+ {
+  "slug": "bluethroat",
+  "common": "Bluethroat",
+  "breeds": "Willow scrub and taiga edges across northern Eurasia",
+  "origin": {
+   "lat": 62,
+   "lon": 95
+  },
+  "line": "A pocket-sized chat from the far north, wintering in the reeds."
+ },
+ {
+  "slug": "western-marsh-harrier",
+  "common": "Western Marsh Harrier",
+  "breeds": "Reedbeds of Europe and western Asia",
+  "origin": {
+   "lat": 50,
+   "lon": 45
+  },
+  "line": "Spends the winter quartering low over Manjeera's reed fringes."
+ },
+ {
+  "slug": "greater-spotted-eagle",
+  "common": "Greater Spotted Eagle",
+  "breeds": "Forested wetlands of eastern Europe and Siberia",
+  "origin": {
+   "lat": 56,
+   "lon": 85
+  },
+  "line": "A Vulnerable eagle, recorded in the sanctuary's 2010–12 survey."
+ }
+]

@@ -1,0 +1,425 @@
+{
+ "nodes": [
+  {
+   "id": "water",
+   "label": "Water",
+   "kind": "water",
+   "note": "The reservoir: the reason everything else is here. When storage falls, every link in this web weakens."
+  },
+  {
+   "id": "hydrilla",
+   "label": "Hydrilla & Vallisneria",
+   "kind": "plant",
+   "note": "Submerged plants that shelter fish fry and invertebrates and feed waterfowl. Recorded in the reservoir (Prasad et al. 2014)."
+  },
+  {
+   "id": "lotus",
+   "label": "Lotus & lilies",
+   "kind": "plant",
+   "note": "Floating leaves are the jacanas' walkways and the swamphens' larder."
+  },
+  {
+   "id": "reeds",
+   "label": "Typha reeds",
+   "kind": "plant",
+   "note": "Reedbeds at the waterline hide herons, harriers and munias, and give weavers their nest material."
+  },
+  {
+   "id": "hyacinth",
+   "label": "Water hyacinth",
+   "kind": "plant",
+   "note": "Eichhornia crassipes, a floating invasive recorded here (Prasad et al. 2014). Dense mats shade out native plants."
+  },
+  {
+   "id": "acacia",
+   "label": "Acacia & Prosopis scrub",
+   "kind": "plant",
+   "note": "The dry scrub around the water. Waterbird nesting on Prosopis juliflora declined as villagers collected firewood (Prasad et al. 2014)."
+  },
+  {
+   "id": "grasses",
+   "label": "Grasses & paddy",
+   "kind": "plant",
+   "note": "Seed for munias, avadavats and weavers; grazing for wintering geese."
+  },
+  {
+   "id": "fish",
+   "label": "Fish",
+   "kind": "prey",
+   "note": "Catla, rohu, murrel and eel among others (Wikipedia). A 2026 report counts 57 fish species (Telangana Today)."
+  },
+  {
+   "id": "snails",
+   "label": "Snails & molluscs",
+   "kind": "prey",
+   "note": "Freshwater snails, the Asian Openbill's speciality."
+  },
+  {
+   "id": "insects",
+   "label": "Insects",
+   "kind": "prey",
+   "note": "Dragonflies, beetles, grasshoppers and caterpillars. Prey for bee-eaters, drongos, cuckoos and chats."
+  },
+  {
+   "id": "frogs",
+   "label": "Frogs",
+   "kind": "prey",
+   "note": "Amphibians of the marsh edge, taken by herons, harriers and kingfishers."
+  },
+  {
+   "id": "rodents",
+   "label": "Rodents",
+   "kind": "prey",
+   "note": "Field rodents in the farmland that hovering kites hunt."
+  },
+  {
+   "id": "darter",
+   "label": "Oriental Darter",
+   "kind": "bird",
+   "slug": "oriental-darter",
+   "note": "Spears fish underwater."
+  },
+  {
+   "id": "cormorant",
+   "label": "Little Cormorant",
+   "kind": "bird",
+   "slug": "little-cormorant",
+   "note": "Hunts fish in packs."
+  },
+  {
+   "id": "kingfisher",
+   "label": "Pied Kingfisher",
+   "kind": "bird",
+   "slug": "pied-kingfisher",
+   "note": "Hover-dives for fish over open water."
+  },
+  {
+   "id": "tern",
+   "label": "River Tern",
+   "kind": "bird",
+   "slug": "river-tern",
+   "note": "Plunge-dives for small fish; nests on bare islets."
+  },
+  {
+   "id": "stork",
+   "label": "Painted Stork",
+   "kind": "bird",
+   "slug": "painted-stork",
+   "note": "Fishes by touch in the shallows."
+  },
+  {
+   "id": "openbill",
+   "label": "Asian Openbill",
+   "kind": "bird",
+   "slug": "asian-openbill",
+   "note": "A snail specialist."
+  },
+  {
+   "id": "heron",
+   "label": "Purple Heron",
+   "kind": "bird",
+   "slug": "purple-heron",
+   "note": "Fish and frogs from deep in the reeds."
+  },
+  {
+   "id": "jacana",
+   "label": "Pheasant-tailed Jacana",
+   "kind": "bird",
+   "slug": "pheasant-tailed-jacana",
+   "note": "Walks on lotus leaves for insects and seeds."
+  },
+  {
+   "id": "swamphen",
+   "label": "Grey-headed Swamphen",
+   "kind": "bird",
+   "slug": "grey-headed-swamphen",
+   "note": "Eats reed shoots, holding them in its foot."
+  },
+  {
+   "id": "weaver",
+   "label": "Baya Weaver",
+   "kind": "bird",
+   "slug": "baya-weaver",
+   "note": "Seeds to eat; fresh grass and reed strips to weave its nest."
+  },
+  {
+   "id": "munia",
+   "label": "Tricolored Munia",
+   "kind": "bird",
+   "slug": "tricolored-munia",
+   "note": "Flocks on grass seed and paddy."
+  },
+  {
+   "id": "goose",
+   "label": "Bar-headed Goose",
+   "kind": "bird",
+   "slug": "bar-headed-goose",
+   "note": "Winter grazer of shoots and grain."
+  },
+  {
+   "id": "roller",
+   "label": "Indian Roller",
+   "kind": "bird",
+   "slug": "indian-roller",
+   "note": "Drops onto large insects from perches."
+  },
+  {
+   "id": "cuckoo",
+   "label": "Pied Cuckoo",
+   "kind": "bird",
+   "slug": "pied-cuckoo",
+   "note": "Eats hairy caterpillars most birds avoid."
+  },
+  {
+   "id": "harrier",
+   "label": "Western Marsh Harrier",
+   "kind": "predator",
+   "slug": "western-marsh-harrier",
+   "note": "Quarters the reeds for frogs and small birds."
+  },
+  {
+   "id": "kite",
+   "label": "Black-winged Kite",
+   "kind": "predator",
+   "slug": "black-winged-kite",
+   "note": "Hovers over fields for rodents."
+  },
+  {
+   "id": "eagle",
+   "label": "Greater Spotted Eagle",
+   "kind": "predator",
+   "slug": "greater-spotted-eagle",
+   "note": "Takes waterbirds, frogs and carrion in winter."
+  },
+  {
+   "id": "mugger",
+   "label": "Mugger crocodile",
+   "kind": "predator",
+   "note": "Crocodylus palustris, the species this sanctuary was created to protect. It eats fish and anything that comes to the water's edge."
+  },
+  {
+   "id": "otter",
+   "label": "Smooth-coated otter",
+   "kind": "predator",
+   "note": "Listed among the sanctuary's mammals in a 2026 report (Telangana Today). A fish hunter in family groups."
+  }
+ ],
+ "links": [
+  [
+   "water",
+   "hydrilla"
+  ],
+  [
+   "water",
+   "lotus"
+  ],
+  [
+   "water",
+   "reeds"
+  ],
+  [
+   "water",
+   "hyacinth"
+  ],
+  [
+   "water",
+   "fish"
+  ],
+  [
+   "water",
+   "snails"
+  ],
+  [
+   "water",
+   "frogs"
+  ],
+  [
+   "water",
+   "grasses"
+  ],
+  [
+   "water",
+   "acacia"
+  ],
+  [
+   "hydrilla",
+   "fish"
+  ],
+  [
+   "hydrilla",
+   "snails"
+  ],
+  [
+   "hydrilla",
+   "goose"
+  ],
+  [
+   "lotus",
+   "jacana"
+  ],
+  [
+   "lotus",
+   "insects"
+  ],
+  [
+   "lotus",
+   "swamphen"
+  ],
+  [
+   "reeds",
+   "heron"
+  ],
+  [
+   "reeds",
+   "swamphen"
+  ],
+  [
+   "reeds",
+   "weaver"
+  ],
+  [
+   "reeds",
+   "munia"
+  ],
+  [
+   "reeds",
+   "harrier"
+  ],
+  [
+   "reeds",
+   "insects"
+  ],
+  [
+   "acacia",
+   "weaver"
+  ],
+  [
+   "acacia",
+   "stork"
+  ],
+  [
+   "acacia",
+   "darter"
+  ],
+  [
+   "acacia",
+   "cormorant"
+  ],
+  [
+   "acacia",
+   "insects"
+  ],
+  [
+   "grasses",
+   "munia"
+  ],
+  [
+   "grasses",
+   "weaver"
+  ],
+  [
+   "grasses",
+   "goose"
+  ],
+  [
+   "grasses",
+   "rodents"
+  ],
+  [
+   "grasses",
+   "insects"
+  ],
+  [
+   "fish",
+   "darter"
+  ],
+  [
+   "fish",
+   "cormorant"
+  ],
+  [
+   "fish",
+   "kingfisher"
+  ],
+  [
+   "fish",
+   "tern"
+  ],
+  [
+   "fish",
+   "stork"
+  ],
+  [
+   "fish",
+   "heron"
+  ],
+  [
+   "fish",
+   "mugger"
+  ],
+  [
+   "fish",
+   "otter"
+  ],
+  [
+   "snails",
+   "openbill"
+  ],
+  [
+   "snails",
+   "jacana"
+  ],
+  [
+   "insects",
+   "roller"
+  ],
+  [
+   "insects",
+   "cuckoo"
+  ],
+  [
+   "insects",
+   "jacana"
+  ],
+  [
+   "insects",
+   "frogs"
+  ],
+  [
+   "frogs",
+   "heron"
+  ],
+  [
+   "frogs",
+   "harrier"
+  ],
+  [
+   "frogs",
+   "eagle"
+  ],
+  [
+   "frogs",
+   "roller"
+  ],
+  [
+   "rodents",
+   "kite"
+  ],
+  [
+   "rodents",
+   "eagle"
+  ],
+  [
+   "munia",
+   "harrier"
+  ],
+  [
+   "stork",
+   "mugger"
+  ],
+  [
+   "cormorant",
+   "eagle"
+  ]
+ ]
+}

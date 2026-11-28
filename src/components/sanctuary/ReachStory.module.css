@@ -1,0 +1,15 @@
+.wrap { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: clamp(28px, 6vw, 96px); }
+.sticky { position: sticky; top: 100px; align-self: start; display: grid; gap: 12px; }
+.mapBox { background: var(--sand); border-radius: var(--r-lg); padding: clamp(10px, 1.5vw, 20px); }
+.map { width: 100%; height: auto; max-height: 74svh; }
+.mapBox[data-focus="why"] :global(.reach-islet) { animation: glow 1.6s ease-in-out infinite alternate; }
+@keyframes glow { to { fill: #a5763b; } }
+.steps { list-style: none; padding: 0; margin: 0; }
+.step { min-height: 76svh; display: flex; flex-direction: column; justify-content: center; gap: 16px; opacity: 0.3; transition: opacity 600ms var(--ease); }
+.step p { max-width: 46ch; }
+.active { opacity: 1; }
+@media (max-width: 860px) {
+  .wrap { grid-template-columns: 1fr; }
+  .sticky { top: 84px; z-index: 1; }
+  .step { min-height: 56svh; background: linear-gradient(transparent, var(--cream) 26%); padding: 30px 0; }
+}

@@ -1,0 +1,6 @@
+.btn { width: 44px; height: 44px; border-radius: 50%; border: 1px solid currentColor; border-color: color-mix(in srgb, currentColor 22%, transparent); background: transparent; cursor: pointer; display: grid; place-items: center; transition: border-color var(--t) var(--ease), transform 160ms var(--ease); }
+.btn:hover { border-color: currentColor; }
+.bars { display: flex; align-items: center; gap: 2.5px; height: 14px; }
+.bars i { width: 2px; height: 3px; border-radius: 2px; background: currentColor; transition: height var(--t) var(--ease); }
+.on i { animation: eq 0.9s ease-in-out infinite alternate; }
+@keyframes eq { from { height: 3px; } to { height: 14px; } }

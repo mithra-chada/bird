@@ -1,0 +1,15 @@
+.wrap { display: grid; gap: 24px; }
+.tabs { display: flex; flex-wrap: wrap; gap: 8px; }
+.stage { position: relative; aspect-ratio: 16 / 9; overflow: hidden; cursor: ew-resize; touch-action: pan-y; user-select: none; border-radius: var(--r-lg); background: var(--sand-2); }
+.img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
+.top { position: absolute; inset: 0; }
+.handle { position: absolute; top: 0; bottom: 0; width: 2px; background: var(--cream); transform: translateX(-50%); }
+.knob { position: absolute; top: 50%; left: 50%; width: 52px; height: 52px; transform: translate(-50%, -50%); border-radius: 50%; border: 0; background: var(--cream); color: var(--ink); font-size: 18px; cursor: grab; box-shadow: 0 8px 30px -10px rgba(0, 0, 0, 0.5); transition: transform 160ms var(--ease); }
+.knob:active { transform: translate(-50%, -50%) scale(0.95); cursor: grabbing; }
+.tag { position: absolute; bottom: 16px; font-size: 12px; font-weight: 500; background: rgba(247, 243, 234, 0.92); color: var(--ink); padding: 6px 12px; border-radius: 999px; }
+.tagA { left: 16px; } .tagB { right: 16px; }
+.keys { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+.keys a { font-family: var(--font-serif); font-weight: 300; font-size: 1.7rem; }
+.keys a:hover { color: var(--teal); }
+.keys p { margin: 6px 0 0; color: var(--ink-2); }
+@media (max-width: 640px) { .keys { grid-template-columns: 1fr; } }

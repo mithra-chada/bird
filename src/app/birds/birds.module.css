@@ -1,0 +1,23 @@
+.counts { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(20px, 3vw, 48px); border-top: 1px solid var(--line); }
+.counts li { display: grid; gap: 8px; padding-top: 28px; align-content: start; }
+.counts :global(.num) { font-size: clamp(3.4rem, 6vw, 5.4rem); }
+.cLabel { font-weight: 500; }
+.logHead { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap; margin-bottom: clamp(40px, 5vw, 64px); }
+.log { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: clamp(28px, 4vw, 64px); }
+.log > div > :global(.label) { margin-bottom: 14px; }
+.table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+.table th { text-align: left; font-weight: 500; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); padding: 8px 0; }
+.table td { border-top: 1px solid var(--line); padding: 12px 8px 12px 0; }
+.table td:global(.num) { font-size: 1.5rem; }
+.plainList { list-style: none; padding: 0; margin: 0; }
+.plainList li { display: grid; gap: 2px; padding: 12px 0; border-top: 1px solid var(--line); }
+.iconic { list-style: none; padding: 0; margin: 0; }
+.iconic li { position: relative; display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 12px 0; border-top: 1px solid var(--line); font-size: 15px; }
+.iconic li b { font-size: 1.4rem; font-weight: 300; }
+.iconic li i { position: absolute; left: 0; right: 0; bottom: -1px; height: 1px; background: var(--reed-soft); transform-origin: left; }
+.cols { columns: 4 220px; column-gap: 32px; list-style: none; padding: 0; margin: 0; }
+.cols li { break-inside: avoid; display: flex; justify-content: space-between; gap: 12px; padding: 9px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+.pro { color: var(--teal); border-bottom: 1px solid var(--reed-soft); }
+.pro:hover { border-color: var(--teal); }
+.cnt { color: var(--muted); font-variant-numeric: tabular-nums; font-size: 13px; }
+@media (max-width: 900px) { .log { grid-template-columns: 1fr; } .counts { grid-template-columns: 1fr; } }

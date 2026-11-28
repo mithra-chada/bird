@@ -1,0 +1,3022 @@
+[
+ {
+  "slug": "painted-stork",
+  "common": "Painted Stork",
+  "scientific": "Mycteria leucocephala",
+  "family": "Ciconiidae · storks",
+  "status": "resident",
+  "statusLabel": "Resident, wandering with the water",
+  "habitats": [
+   "shore",
+   "open-water"
+  ],
+  "diet": "Fish, caught by touch — it sweeps a half-open bill through the shallows and snaps shut on contact.",
+  "fieldMarks": [
+   "Heavy, waxy-yellow bill that droops at the tip",
+   "Bare orange-red face",
+   "Rose-pink wash across the inner wing in breeding birds",
+   "Black-and-white wings with a black breast band"
+  ],
+  "story": "A colonial nester that crowds into trees over water. The breeding colony is the stork's whole social world.",
+  "siteNote": "Named among the significant breeders at Manjeera, and listed Near Threatened at the time of the survey [Prasad et al. 2014].",
+  "focus": [
+   32,
+   55
+  ],
+  "index": 0,
+  "statusBasis": "regional, general",
+  "iucn": "LC",
+  "inat": {
+   "count": 17,
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    1,
+    5,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  },
+  "photo": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/144518293",
+   "author": "surabhi_srivastava_gaur",
+   "attribution": "(c) Surabhi Srivastava, some rights reserved (CC BY)",
+   "license": "CC BY",
+   "date": "2022-12-11",
+   "place": "Manjeera Reservoir, Telangana",
+   "atManjeera": true,
+   "img": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/248051654/original.jpeg",
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/248051654/large.jpeg",
+    "w": 2048,
+    "h": 1342,
+    "srcset": "https://inaturalist-open-data.s3.amazonaws.com/photos/248051654/medium.jpeg 500w, https://inaturalist-open-data.s3.amazonaws.com/photos/248051654/large.jpeg 1024w, https://inaturalist-open-data.s3.amazonaws.com/photos/248051654/original.jpeg 2048w"
+   }
+  },
+  "sound": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/197102636",
+   "attribution": "(c) Khajornsak Worapratheep, some rights reserved (CC BY-NC)",
+   "license": "CC BY NC",
+   "date": "2024-01-20",
+   "place": "Khao Kheow Open Zoo, อำเภอศรีราชา, จ.ชลบุรี, TH",
+   "scope": "global",
+   "file": "painted-stork.m4a",
+   "audio": {
+    "url": "https://static.inaturalist.org/sounds/879775.m4a?1705712463",
+    "type": "audio/mp4"
+   }
+  },
+  "journey": null
+ },
+ {
+  "slug": "greater-flamingo",
+  "common": "Greater Flamingo",
+  "scientific": "Phoenicopterus roseus",
+  "family": "Phoenicopteridae · flamingos",
+  "status": "winter",
+  "statusLabel": "Non-breeding visitor",
+  "habitats": [
+   "shore"
+  ],
+  "diet": "Filter-feeds head-down, pumping water through a bent bill to strain small invertebrates, algae and seeds.",
+  "fieldMarks": [
+   "Tall and pale, washed with pink",
+   "Pink bill with a black tip, bent in the middle",
+   "Crimson and black wings, startling in flight"
+  ],
+  "story": "In flight a flock becomes a ribbon of pink and black, necks and legs stretched to the full.",
+  "focus": [
+   50,
+   60
+  ],
+  "index": 1,
+  "statusBasis": "regional, general",
+  "iucn": "LC",
+  "inat": {
+   "count": 6,
+   "months": [
+    0,
+    6,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "photo": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/107178614",
+   "author": "surabhi_srivastava_gaur",
+   "attribution": "(c) Surabhi Srivastava, some rights reserved (CC BY)",
+   "license": "CC BY",
+   "date": "2022-02-20",
+   "place": "Singur Dam, Bhusareddipally, Telangana 502293",
+   "atManjeera": true,
+   "img": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180208109/original.jpeg",
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/180208109/large.jpeg",
+    "w": 2048,
+    "h": 1534,
+    "srcset": "https://inaturalist-open-data.s3.amazonaws.com/photos/180208109/medium.jpeg 500w, https://inaturalist-open-data.s3.amazonaws.com/photos/180208109/large.jpeg 1024w, https://inaturalist-open-data.s3.amazonaws.com/photos/180208109/original.jpeg 2048w"
+   }
+  },
+  "sound": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/104482453",
+   "attribution": "(c) Panagiotis Rafailidis, some rights reserved (CC BY-NC)",
+   "license": "CC BY NC",
+   "date": "2022-01-05",
+   "place": "Κεντρική Μακεδονία, Ελλάδα",
+   "scope": "global",
+   "file": "greater-flamingo.mp3",
+   "audio": {
+    "url": "https://static.inaturalist.org/sounds/343830.mp3?1641502157",
+    "type": "audio/mpeg"
+   }
+  },
+  "journey": null
+ },
+ {
+  "slug": "bar-headed-goose",
+  "common": "Bar-headed Goose",
+  "scientific": "Anser indicus",
+  "family": "Anatidae · ducks & geese",
+  "status": "winter",
+  "statusLabel": "Winter visitor",
+  "habitats": [
+   "open-water",
+   "fields"
+  ],
+  "diet": "A grazer — grasses, shoots, sprouting grain; often feeds at night on fields near water.",
+  "fieldMarks": [
+   "Two black bars across a white head",
+   "Pale grey body",
+   "Orange-yellow bill and legs"
+  ],
+  "story": "Breeds on the high lakes of Central Asia and is famous for crossing the Himalaya to winter on the plains of India.",
+  "siteNote": "The 2014 survey names it among the notable winter visitors, alongside Ruddy Shelduck and Demoiselle Crane [Prasad et al. 2014].",
+  "focus": [
+   40,
+   50
+  ],
+  "index": 2,
+  "statusBasis": "regional, general",
+  "iucn": "LC",
+  "inat": {
+   "count": 2,
+   "months": [
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "photo": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/382003198",
+   "author": "anirudhsingh",
+   "attribution": "(c) Anirudh Singh, some rights reserved (CC BY-NC)",
+   "license": "CC BY NC",
+   "date": "2021-02-07",
+   "place": "Telangana, India",
+   "atManjeera": true,
+   "img": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/699032720/original.jpg",
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/699032720/large.jpg",
+    "w": 2048,
+    "h": 1152,
+    "srcset": "https://inaturalist-open-data.s3.amazonaws.com/photos/699032720/medium.jpg 500w, https://inaturalist-open-data.s3.amazonaws.com/photos/699032720/large.jpg 1024w, https://inaturalist-open-data.s3.amazonaws.com/photos/699032720/original.jpg 2048w"
+   }
+  },
+  "sound": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/264540224",
+   "attribution": "(c) jakobdemmer, some rights reserved (CC BY-NC)",
+   "license": "CC BY NC",
+   "date": "2025-03-08",
+   "place": "Schwabinger Bach, 80538 München, Deutschland",
+   "scope": "global",
+   "file": "bar-headed-goose.mp3",
+   "audio": {
+    "url": "https://static.inaturalist.org/sounds/1326692.mp3?1741457238",
+    "type": "audio/mpeg"
+   }
+  },
+  "journey": {
+   "breeds": "High lakes of Central Asia and the Tibetan Plateau",
+   "origin": {
+    "lat": 37,
+    "lon": 92
+   },
+   "line": "Known for crossing the Himalaya on migration, one of the highest routes any bird flies."
+  }
+ },
+ {
+  "slug": "ruddy-shelduck",
+  "common": "Ruddy Shelduck",
+  "scientific": "Tadorna ferruginea",
+  "family": "Anatidae · ducks & geese",
+  "status": "winter",
+  "statusLabel": "Winter visitor",
+  "habitats": [
+   "open-water",
+   "shore"
+  ],
+  "diet": "Omnivorous — grasses, seeds and grain, with aquatic invertebrates from the shallows.",
+  "fieldMarks": [
+   "Glowing orange-chestnut body",
+   "Paler buff head",
+   "White forewing flashes in flight",
+   "Breeding males wear a thin black collar"
+  ],
+  "story": "Known in India as the Brahminy duck. Pairs keep close company and call to each other with loud, honking notes.",
+  "siteNote": "Large congregations reported in earlier years were not seen during the 2010–2012 survey [Prasad et al. 2014].",
+  "focus": [
+   62,
+   55
+  ],
+  "index": 3,
+  "statusBasis": "regional, general",
+  "iucn": "LC",
+  "inat": {
+   "count": 4,
+   "months": [
+    0,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "photo": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/148304358",
+   "author": "bomby_garu",
+   "attribution": "(c) bomby_garu, some rights reserved (CC BY-NC)",
+   "license": "CC BY NC",
+   "date": "2023-02-08",
+   "place": "Telangana, India",
+   "atManjeera": true,
+   "img": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255362034/original.png",
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/255362034/large.png",
+    "w": 1098,
+    "h": 641,
+    "srcset": "https://inaturalist-open-data.s3.amazonaws.com/photos/255362034/medium.png 500w, https://inaturalist-open-data.s3.amazonaws.com/photos/255362034/large.png 1024w, https://inaturalist-open-data.s3.amazonaws.com/photos/255362034/original.png 1098w"
+   }
+  },
+  "sound": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/254583407",
+   "attribution": "(c) Dinesh Sharma, some rights reserved (CC BY-NC)",
+   "license": "CC BY NC",
+   "date": "2024-12-08",
+   "place": "Shivalik Nagar WTP, Haridwar, Uttarakhand, India",
+   "scope": "india",
+   "file": "ruddy-shelduck.wav",
+   "audio": {
+    "url": "https://static.inaturalist.org/sounds/1264679.wav?1733712726",
+    "type": "audio/x-wav"
+   }
+  },
+  "journey": {
+   "breeds": "Steppe lakes and high plateaus of Central Asia",
+   "origin": {
+    "lat": 45,
+    "lon": 80
+   },
+   "line": "Pairs arrive together and stay close all winter."
+  }
+ },
+ {
+  "slug": "cotton-pygmy-goose",
+  "common": "Cotton Pygmy-Goose",
+  "scientific": "Nettapus coromandelianus",
+  "family": "Anatidae · ducks & geese",
+  "status": "resident",
+  "statusLabel": "Resident",
+  "habitats": [
+   "open-water",
+   "marsh"
+  ],
+  "diet": "Seeds and soft parts of water plants, with insects and small invertebrates.",
+  "fieldMarks": [
+   "Tiny — among the smallest waterfowl anywhere",
+   "Male: white face and body, glossy green-black cap, back and breast band",
+   "Female: duller, with a dark line through the eye"
+  ],
+  "story": "Despite the name it is a perching duck, at home among lilies and floating leaves, nesting in tree holes near water.",
+  "siteNote": "Photographed at the sanctuary in March 2017 (Commons). Earlier large congregations were not seen in 2010–12 [Prasad et al. 2014].",
+  "focus": [
+   50,
+   55
+  ],
+  "index": 4,
+  "statusBasis": "regional, general",
+  "iucn": "LC",
+  "inat": {
+   "count": 20,
+   "months": [
+    0,
+    3,
+    2,
+    0,
+    0,
+    12,
+    0,
+    0,
+    0,
+    0,
+    2,
+    1
+   ]
+  },
+  "photo": {
+   "source": "Wikimedia Commons",
+   "title": "File:Cotton pygmy goose Prasanna Mamidala.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cotton_pygmy_goose_Prasanna_Mamidala.jpg",
+   "author": "Mprasannak",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-03-26",
+   "caption": "Cotton pygmy goose or cotton teal, Manjeera Wildlife Sanctuary, Telangana, India; Photographer: Prasanna Kumar Mamidala",
+   "atManjeera": true,
+   "img": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Cotton_pygmy_goose_Prasanna_Mamidala.jpg",
+    "medium": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Cotton_pygmy_goose_Prasanna_Mamidala.jpg/960px-Cotton_pygmy_goose_Prasanna_Mamidala.jpg",
+    "w": 1555,
+    "h": 1037,
+    "srcset": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Cotton_pygmy_goose_Prasanna_Mamidala.jpg/960px-Cotton_pygmy_goose_Prasanna_Mamidala.jpg 960w, https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Cotton_pygmy_goose_Prasanna_Mamidala.jpg/1280px-Cotton_pygmy_goose_Prasanna_Mamidala.jpg 1280w, https://upload.wikimedia.org/wikipedia/commons/6/6c/Cotton_pygmy_goose_Prasanna_Mamidala.jpg 1555w"
+   }
+  },
+  "sound": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/316998508",
+   "attribution": "(c) metalquip, some rights reserved (CC BY-NC)",
+   "license": "CC BY NC",
+   "date": "2021-07-25",
+   "place": "Mandhar, Chhattisgarh 493111, India",
+   "scope": "india",
+   "file": "cotton-pygmy-goose.wav",
+   "audio": {
+    "url": "https://static.inaturalist.org/sounds/1650296.wav?1758988278",
+    "type": "audio/x-wav"
+   }
+  },
+  "journey": null
+ },
+ {
+  "slug": "lesser-whistling-duck",
+  "common": "Lesser Whistling-Duck",
+  "scientific": "Dendrocygna javanica",
+  "family": "Anatidae · ducks & geese",
+  "status": "resident",
+  "statusLabel": "Resident",
+  "habitats": [
+   "open-water",
+   "marsh"
+  ],
+  "diet": "Mostly plants — shoots, seeds and grain — with snails, worms and insects.",
+  "fieldMarks": [
+   "Warm chestnut-brown with a darker cap",
+   "Long neck, upright stance",
+   "Rounded dark wings with a chestnut shoulder patch",
+   "Thin, wheezy whistles in flight"
+  ],
+  "story": "Flocks idle on open water by day and lift at dusk to feed. You often hear the whistling before you see a single bird.",
+  "focus": [
+   45,
+   45
+  ],
+  "index": 5,
+  "statusBasis": "regional, general",
+  "iucn": "LC",
+  "inat": {
+   "count": 23,
+   "months": [
+    1,
+    2,
+    1,
+    3,
+    0,
+    4,
+    0,
+    1,
+    2,
+    0,
+    0,
+    9
+   ]
+  },
+  "photo": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/273671566",
+   "author": "adityarrao",
+   "attribution": "(c) Aditya Rao, some rights reserved (CC BY)",
+   "license": "CC BY",
+   "date": "2025-04-26",
+   "place": "Telangana, India",
+   "atManjeera": true,
+   "img": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/492155765/original.jpg",
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/492155765/large.jpg",
+    "w": 2048,
+    "h": 1366,
+    "srcset": "https://inaturalist-open-data.s3.amazonaws.com/photos/492155765/medium.jpg 500w, https://inaturalist-open-data.s3.amazonaws.com/photos/492155765/large.jpg 1024w, https://inaturalist-open-data.s3.amazonaws.com/photos/492155765/original.jpg 2048w"
+   }
+  },
+  "sound": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/95049487",
+   "attribution": "(c) Manoj Karingamadathil, some rights reserved (CC BY-SA)",
+   "license": "CC BY SA",
+   "date": "2021-09-12",
+   "place": "Kuniyan Wetland",
+   "scope": "india",
+   "file": "lesser-whistling-duck.wav",
+   "audio": {
+    "url": "https://static.inaturalist.org/sounds/306159.wav?1631810675",
+    "type": "audio/x-wav"
+   }
+  },
+  "journey": null
+ },
+ {
+  "slug": "pheasant-tailed-jacana",
+  "common": "Pheasant-tailed Jacana",
+  "scientific": "Hydrophasianus chirurgus",
+  "family": "Jacanidae · jacanas",
+  "status": "resident",
+  "statusLabel": "Resident, with local movements",
+  "habitats": [
+   "marsh"
+  ],
+  "diet": "Insects, snails and seeds picked from the surface of floating leaves.",
+  "fieldMarks": [
+   "Breeding: long sickle tail, chocolate body, white wings, a gold-silk nape",
+   "Non-breeding: brown above, white below, dark necklace, short tail",
+   "Enormously long toes"
+  ],
+  "story": "The toes spread its weight across lotus leaves, so it walks on the water itself. Females court several males, and the males incubate the eggs.",
+  "siteNote": "Courtship photographed at Manjira in August 2020 (Commons, Hari K Patibanda).",
+  "focus": [
+   62,
+   55
+  ],
+  "index": 6,
+  "statusBasis": "regional, general",
+  "iucn": "LC",
+  "inat": {
+   "count": 9,
+   "months": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    3,
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "photo": {
+   "source": "Wikimedia Commons",
+   "title": "File:A Pheasant Tailed Jacana Walking on Lotus Leaves (50188304411).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:A_Pheasant_Tailed_Jacana_Walking_on_Lotus_Leaves_(50188304411).jpg",
+   "author": "Hari K Patibanda",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2020-08-03",
+   "caption": "A beautiful bird with golden mane often found in swampy areas in the monsoon and winter seasons. Seen in their breeding plumage, they are often seen in groups and foraging for small insects in farms/fields where the ground is freshly dug up. The water logged after rains creates the right kind of hab",
+   "atManjeera": true,
+   "img": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/A_Pheasant_Tailed_Jacana_Walking_on_Lotus_Leaves_%2850188304411%29.jpg",
+    "medium": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/A_Pheasant_Tailed_Jacana_Walking_on_Lotus_Leaves_%2850188304411%29.jpg/960px-A_Pheasant_Tailed_Jacana_Walking_on_Lotus_Leaves_%2850188304411%29.jpg",
+    "w": 3028,
+    "h": 2019,
+    "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/A_Pheasant_Tailed_Jacana_Walking_on_Lotus_Leaves_%2850188304411%29.jpg/960px-A_Pheasant_Tailed_Jacana_Walking_on_Lotus_Leaves_%2850188304411%29.jpg 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/A_Pheasant_Tailed_Jacana_Walking_on_Lotus_Leaves_%2850188304411%29.jpg/1280px-A_Pheasant_Tailed_Jacana_Walking_on_Lotus_Leaves_%2850188304411%29.jpg 1280w, https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/A_Pheasant_Tailed_Jacana_Walking_on_Lotus_Leaves_%2850188304411%29.jpg/1920px-A_Pheasant_Tailed_Jacana_Walking_on_Lotus_Leaves_%2850188304411%29.jpg 1920w, https://upload.wikimedia.org/wikipedia/commons/3/33/A_Pheasant_Tailed_Jacana_Walking_on_Lotus_Leaves_%2850188304411%29.jpg 3028w"
+   }
+  },
+  "sound": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/85145233",
+   "attribution": "(c) 歐陽秀華, some rights reserved (CC BY-NC)",
+   "license": "CC BY NC",
+   "date": "2021-07-01",
+   "place": "Taiwan",
+   "scope": "global",
+   "file": "pheasant-tailed-jacana.wav",
+   "audio": {
+    "url": "https://static.inaturalist.org/sounds/265352.wav?1625093178",
+    "type": "audio/x-wav"
+   }
+  },
+  "journey": null
+ },
+ {
+  "slug": "bronze-winged-jacana",
+  "common": "Bronze-winged Jacana",
+  "scientific": "Metopidius indicus",
+  "family": "Jacanidae · jacanas",
+  "status": "resident",
+  "statusLabel": "Resident",
+  "habitats": [
+   "marsh"
+  ],
+  "diet": "Insects and other invertebrates, plus seeds, gleaned from floating vegetation.",
+  "fieldMarks": [
+   "Glossy black head and neck",
+   "Bold white stripe behind the eye",
+   "Bronze-olive wings and a chestnut tail",
+   "Long green legs and toes"
+  ],
+  "story": "Like its cousin, a lily-trotter where the roles are reversed: the female holds territory, the male raises the young.",
+  "focus": [
+   42,
+   60
+  ],
+  "index": 7,
+  "statusBasis": "regional, general",
+  "iucn": "LC",
+  "inat": {
+   "count": 9,
+   "months": [
+    0,
+    0,
+    0,
+    3,
+    0,
+    1,
+    0,
+    1,
+    2,
+    0,
+    1,
+    1
+   ]
+  },
+  "photo": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/273671481",
+   "author": "adityarrao",
+   "attribution": "(c) Aditya Rao, some rights reserved (CC BY)",
+   "license": "CC BY",
+   "date": "2025-04-26",
+   "place": "Telangana, India",
+   "atManjeera": true,
+   "img": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/492155209/original.jpg",
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/492155209/large.jpg",
+    "w": 2048,
+    "h": 1367,
+    "srcset": "https://inaturalist-open-data.s3.amazonaws.com/photos/492155209/medium.jpg 500w, https://inaturalist-open-data.s3.amazonaws.com/photos/492155209/large.jpg 1024w, https://inaturalist-open-data.s3.amazonaws.com/photos/492155209/original.jpg 2048w"
+   }
+  },
+  "sound": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/147539503",
+   "attribution": "(c) Anna, some rights reserved (CC BY-NC)",
+   "license": "CC BY NC",
+   "date": "2023-01-28",
+   "place": "PQ44+2JX, Коргао, Гоа 403519, Индия",
+   "scope": "india",
+   "file": "bronze-winged-jacana.wav",
+   "audio": {
+    "url": "https://static.inaturalist.org/sounds/589827.wav?1674926067",
+    "type": "audio/x-wav"
+   }
+  },
+  "journey": null
+ },
+ {
+  "slug": "grey-headed-swamphen",
+  "common": "Grey-headed Swamphen",
+  "scientific": "Porphyrio poliocephalus",
+  "family": "Rallidae · rails & coots",
+  "status": "resident",
+  "statusLabel": "Resident",
+  "habitats": [
+   "marsh"
+  ],
+  "diet": "Soft shoots and stems of reeds and water plants; also eggs, frogs and small animals.",
+  "fieldMarks": [
+   "Deep purple-blue plumage",
+   "Massive red bill and forehead shield",
+   "Long red legs",
+   "White under the tail, flicked as it walks"
+  ],
+  "story": "It holds food in one foot and nibbles it like a hand-held snack, a habit you rarely see in other birds.",
+  "siteNote": "Photographed crossing a lake bund at the sanctuary in July 2020 (Commons, Hari K Patibanda).",
+  "focus": [
+   42,
+   50
+  ],
+  "index": 8,
+  "statusBasis": "regional, general",
+  "iucn": null,
+  "inat": {
+   "count": 20,
+   "months": [
+    1,
+    0,
+    3,
+    2,
+    1,
+    5,
+    0,
+    1,
+    1,
+    0,
+    1,
+    5
+   ]
+  },
+  "photo": {
+   "source": "Wikimedia Commons",
+   "title": "File:A Grey-headed Swamphen crossing a Lake bund (50169582493).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:A_Grey-headed_Swamphen_crossing_a_Lake_bund_(50169582493).jpg",
+   "author": "Hari K Patibanda",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2020-07-30",
+   "caption": "In the morning sun's soft light and against the green background it was a beautiful sighting with the bird's colors popping out. The bird was walking in a very relaxed manner and stopped to watch us. When we got out of the vehicle it just flew away. Many thanks in advance for your views / feedback. ",
+   "atManjeera": true,
+   "img": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/A_Grey-headed_Swamphen_crossing_a_Lake_bund_%2850169582493%29.jpg",
+    "medium": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/A_Grey-headed_Swamphen_crossing_a_Lake_bund_%2850169582493%29.jpg/960px-A_Grey-headed_Swamphen_crossing_a_Lake_bund_%2850169582493%29.jpg",
+    "w": 4418,
+    "h": 2945,
+    "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/A_Grey-headed_Swamphen_crossing_a_Lake_bund_%2850169582493%29.jpg/960px-A_Grey-headed_Swamphen_crossing_a_Lake_bund_%2850169582493%29.jpg 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/A_Grey-headed_Swamphen_crossing_a_Lake_bund_%2850169582493%29.jpg/1280px-A_Grey-headed_Swamphen_crossing_a_Lake_bund_%2850169582493%29.jpg 1280w, https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/A_Grey-headed_Swamphen_crossing_a_Lake_bund_%2850169582493%29.jpg/1920px-A_Grey-headed_Swamphen_crossing_a_Lake_bund_%2850169582493%29.jpg 1920w, https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/A_Grey-headed_Swamphen_crossing_a_Lake_bund_%2850169582493%29.jpg/3840px-A_Grey-headed_Swamphen_crossing_a_Lake_bund_%2850169582493%29.jpg 3840w, https://upload.wikimedia.org/wikipedia/commons/f/fa/A_Grey-headed_Swamphen_crossing_a_Lake_bund_%2850169582493%29.jpg 4418w"
+   }
+  },
+  "sound": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/106234700",
+   "attribution": "(c) Aaditya S Rajesh 🐯🐾🐾🦅:D:D, some rights reserved (CC BY-NC)",
+   "license": "CC BY NC",
+   "date": "2022-02-06",
+   "place": "55, New Avadi Rd, Alagappa Nagar, Kilpauk, Chennai, Tamil Nadu 600010, India",
+   "scope": "india",
+   "file": "grey-headed-swamphen.m4a",
+   "audio": {
+    "url": "https://static.inaturalist.org/sounds/354213.m4a?1644145524",
+    "type": "audio/mp4"
+   }
+  },
+  "journey": null
+ },
+ {
+  "slug": "purple-heron",
+  "common": "Purple Heron",
+  "scientific": "Ardea purpurea",
+  "family": "Ardeidae · herons & egrets",
+  "status": "resident",
+  "statusLabel": "Resident (see note)",
+  "habitats": [
+   "marsh"
+  ],
+  "diet": "Fish, frogs and large insects, taken with a lightning strike after a long, motionless wait in dense reeds.",
+  "fieldMarks": [
+   "Slim, snaky rufous neck lined with black stripes",
+   "Dark slate back",
+   "In flight the neck folds into a deep, angular kink"
+  ],
+  "story": "The most secretive of the large herons: a reedbed specialist that is easy to miss until it lifts out of cover.",
+  "siteNote": "The 2014 survey lists it as a winter migrant here [Prasad et al. 2014], yet one was photographed landing near its nest in August 2020 (Commons).",
+  "focus": [
+   62,
+   40
+  ],
+  "index": 9,
+  "statusBasis": "regional, general",
+  "iucn": "LC",
+  "inat": {
+   "count": 16,
+   "months": [
+    0,
+    3,
+    0,
+    2,
+    0,
+    4,
+    0,
+    1,
+    0,
+    2,
+    1,
+    3
+   ]
+  },
+  "photo": {
+   "source": "Wikimedia Commons",
+   "title": "File:A Purple Heron Landing near its nest (50191624201).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:A_Purple_Heron_Landing_near_its_nest_(50191624201).jpg",
+   "author": "Hari K Patibanda",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2020-08-03",
+   "caption": "A target bird for me to get good poster shots for a while now. Had seen it so many times and took a large number of shots, but don't have decent shots as I focus on the eyes where the bird is quite thin. This seems to be a breeding time for these birds and these swampy areas are well preferred for b",
+   "atManjeera": true,
+   "img": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/A_Purple_Heron_Landing_near_its_nest_%2850191624201%29.jpg",
+    "medium": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/A_Purple_Heron_Landing_near_its_nest_%2850191624201%29.jpg/960px-A_Purple_Heron_Landing_near_its_nest_%2850191624201%29.jpg",
+    "w": 3209,
+    "h": 2139,
+    "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/A_Purple_Heron_Landing_near_its_nest_%2850191624201%29.jpg/960px-A_Purple_Heron_Landing_near_its_nest_%2850191624201%29.jpg 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/A_Purple_Heron_Landing_near_its_nest_%2850191624201%29.jpg/1280px-A_Purple_Heron_Landing_near_its_nest_%2850191624201%29.jpg 1280w, https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/A_Purple_Heron_Landing_near_its_nest_%2850191624201%29.jpg/1920px-A_Purple_Heron_Landing_near_its_nest_%2850191624201%29.jpg 1920w, https://upload.wikimedia.org/wikipedia/commons/7/7f/A_Purple_Heron_Landing_near_its_nest_%2850191624201%29.jpg 3209w"
+   }
+  },
+  "sound": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/197059991",
+   "attribution": "(c) Ganesh Mohan T, some rights reserved (CC BY-SA)",
+   "license": "CC BY SA",
+   "date": "2024-01-10",
+   "place": "Cherthala, Kerala, India",
+   "scope": "india",
+   "file": "purple-heron.wav",
+   "audio": {
+    "url": "https://static.inaturalist.org/sounds/879516.wav?1705671083",
+    "type": "audio/x-wav"
+   }
+  },
+  "journey": null
+ },
+ {
+  "slug": "indian-pond-heron",
+  "common": "Indian Pond-Heron",
+  "scientific": "Ardeola grayii",
+  "family": "Ardeidae · herons & egrets",
+  "status": "resident",
+  "statusLabel": "Resident",
+  "habitats": [
+   "shore",
+   "marsh"
+  ],
+  "diet": "Fish, frogs, crabs and insects at any wet edge, from ditches to the reservoir margin.",
+  "fieldMarks": [
+   "Streaky brown and nearly invisible when perched",
+   "Bursts into brilliant white wings in flight",
+   "Breeding birds grow maroon back plumes"
+  ],
+  "story": "The 'paddybird' of village India. Its camouflage works so well that most people only notice it when it flies.",
+  "focus": [
+   55,
+   45
+  ],
+  "index": 10,
+  "statusBasis": "regional, general",
+  "iucn": "LC",
+  "inat": {
+   "count": 27,
+   "months": [
+    2,
+    0,
+    1,
+    2,
+    0,
+    4,
+    0,
+    0,
+    0,
+    2,
+    7,
+    10
+   ]
+  },
+  "photo": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/254241477",
+   "author": "rkostecke",
+   "attribution": "(c) Rich Kostecke, some rights reserved (CC BY-NC)",
+   "license": "CC BY NC",
+   "date": "2024-11-14",
+   "place": "Telangana, India",
+   "atManjeera": true,
+   "img": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/455345094/original.jpg",
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/455345094/large.jpg",
+    "w": 2048,
+    "h": 1366,
+    "srcset": "https://inaturalist-open-data.s3.amazonaws.com/photos/455345094/medium.jpg 500w, https://inaturalist-open-data.s3.amazonaws.com/photos/455345094/large.jpg 1024w, https://inaturalist-open-data.s3.amazonaws.com/photos/455345094/original.jpg 2048w"
+   }
+  },
+  "sound": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/330583377",
+   "attribution": "(c) Michaelsen, some rights reserved (CC BY-NC)",
+   "license": "CC BY NC",
+   "date": "2025-12-13",
+   "place": "Mysore Division, Karnataka, India",
+   "scope": "india",
+   "file": "indian-pond-heron.wav",
+   "audio": {
+    "url": "https://static.inaturalist.org/sounds/1714845.wav?1765635090",
+    "type": "audio/x-wav"
+   }
+  },
+  "journey": null
+ },
+ {
+  "slug": "oriental-darter",
+  "common": "Oriental Darter",
+  "scientific": "Anhinga melanogaster",
+  "family": "Anhingidae · darters",
+  "status": "resident",
+  "statusLabel": "Resident",
+  "habitats": [
+   "open-water"
+  ],
+  "diet": "Fish, speared underwater with a dagger-sharp bill on a spring-loaded neck.",
+  "fieldMarks": [
+   "Thin, snake-like neck with a kink",
+   "Swims with only head and neck above water",
+   "Silvery streaks on the wings",
+   "Perches with wings spread to dry"
+  ],
+  "story": "Locally the 'snakebird'. It swims so low that only a sinuous neck shows, like a serpent crossing the water.",
+  "siteNote": "Named among significant breeders at Manjeera and listed Near Threatened at the time [Prasad et al. 2014].",
+  "focus": [
+   40,
+   55
+  ],
+  "index": 11,
+  "statusBasis": "regional, general",
+  "iucn": "LC",
+  "inat": {
+   "count": 6,
+   "months": [
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    2,
+    0,
+    0,
+    1
+   ]
+  },
+  "photo": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/273671483",
+   "author": "adityarrao",
+   "attribution": "(c) Aditya Rao, some rights reserved (CC BY)",
+   "license": "CC BY",
+   "date": "2025-04-26",
+   "place": "Telangana, India",
+   "atManjeera": true,
+   "img": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/492155204/original.jpg",
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/492155204/large.jpg",
+    "w": 2048,
+    "h": 1364,
+    "srcset": "https://inaturalist-open-data.s3.amazonaws.com/photos/492155204/medium.jpg 500w, https://inaturalist-open-data.s3.amazonaws.com/photos/492155204/large.jpg 1024w, https://inaturalist-open-data.s3.amazonaws.com/photos/492155204/original.jpg 2048w"
+   }
+  },
+  "sound": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/397683891",
+   "attribution": "(c) abujudy, some rights reserved (CC BY-NC)",
+   "license": "CC BY NC",
+   "date": "2026-06-27",
+   "place": "Sandakan, MY-SA, MY",
+   "scope": "global",
+   "file": "oriental-darter.wav",
+   "audio": {
+    "url": "https://static.inaturalist.org/sounds/2148222.wav?1788675895",
+    "type": "audio/x-wav"
+   }
+  },
+  "journey": null
+ },
+ {
+  "slug": "asian-openbill",
+  "common": "Asian Openbill",
+  "scientific": "Anastomus oscitans",
+  "family": "Ciconiidae · storks",
+  "status": "monsoon",
+  "statusLabel": "Summer visitor at Manjeera",
+  "statusSource": "Prasad et al. 2014",
+  "habitats": [
+   "marsh",
+   "fields"
+  ],
+  "diet": "Mostly large freshwater snails, held in the gap of the bill while the tip slices the muscle.",
+  "fieldMarks": [
+   "Grey-white body, black flight feathers",
+   "A visible gap between the closed mandibles",
+   "Pinkish legs"
+  ],
+  "story": "Its bill only closes at the tip, a tool shaped for opening snail shells.",
+  "siteNote": "One of two summer migrants recorded in the 2010–2012 survey, and a significant breeder here [Prasad et al. 2014].",
+  "focus": [
+   45,
+   45
+  ],
+  "index": 12,
+  "statusBasis": "per Prasad et al. 2014",
+  "iucn": "LC",
+  "inat": {
+   "count": 8,
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    3,
+    0,
+    1,
+    0,
+    0,
+    2,
+    0
+   ]
+  },
+  "photo": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/379980698",
+   "author": "okaugust",
+   "attribution": "(c) Tina Toth, some rights reserved (CC BY-NC)",
+   "license": "CC BY NC",
+   "date": "2017-05-05",
+   "place": "Telangana, India",
+   "atManjeera": true,
+   "img": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/695112370/original.jpg",
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/695112370/large.jpg",
+    "w": 2048,
+    "h": 1536,
+    "srcset": "https://inaturalist-open-data.s3.amazonaws.com/photos/695112370/medium.jpg 500w, https://inaturalist-open-data.s3.amazonaws.com/photos/695112370/large.jpg 1024w, https://inaturalist-open-data.s3.amazonaws.com/photos/695112370/original.jpg 2048w"
+   }
+  },
+  "sound": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/317000093",
+   "attribution": "(c) metalquip, some rights reserved (CC BY-NC)",
+   "license": "CC BY NC",
+   "date": "2021-07-27",
+   "place": "Rajim - Fingeshwar - Mahasamund Rd, Chhattisgarh, India",
+   "scope": "india",
+   "file": "asian-openbill.wav",
+   "audio": {
+    "url": "https://static.inaturalist.org/sounds/1650312.wav?1758988538",
+    "type": "audio/x-wav"
+   }
+  },
+  "journey": null
+ },
+ {
+  "slug": "black-headed-ibis",
+  "common": "Black-headed Ibis",
+  "scientific": "Threskiornis melanocephalus",
+  "family": "Threskiornithidae · ibises & spoonbills",
+  "status": "resident",
+  "statusLabel": "Resident",
+  "habitats": [
+   "marsh",
+   "shore",
+   "fields"
+  ],
+  "diet": "Insects, worms, molluscs, fish and frogs, found by probing soft mud.",
+  "fieldMarks": [
+   "White body",
+   "Naked black head and neck",
+   "Long, down-curved black bill"
+  ],
+  "story": "Also called the Oriental White Ibis. Small groups work across wet fields and marsh edges, probing as they go.",
+  "siteNote": "Listed Near Threatened at the time of the 2014 survey [Prasad et al. 2014].",
+  "focus": [
+   40,
+   60
+  ],
+  "index": 13,
+  "statusBasis": "regional, general",
+  "iucn": "LC",
+  "inat": {
+   "count": 12,
+   "months": [
+    0,
+    2,
+    0,
+    3,
+    0,
+    1,
+    0,
+    1,
+    3,
+    0,
+    1,
+    1
+   ]
+  },
+  "photo": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/121855592",
+   "author": "surabhi_srivastava_gaur",
+   "attribution": "(c) Surabhi Srivastava, some rights reserved (CC BY)",
+   "license": "CC BY",
+   "date": "2022-06-12",
+   "place": "Manjeera Dam, raod, Sangareddy, Telangana 502001, India",
+   "atManjeera": true,
+   "img": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/206253614/original.jpeg",
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/206253614/large.jpeg",
+    "w": 2048,
+    "h": 1895,
+    "srcset": "https://inaturalist-open-data.s3.amazonaws.com/photos/206253614/medium.jpeg 500w, https://inaturalist-open-data.s3.amazonaws.com/photos/206253614/large.jpeg 1024w, https://inaturalist-open-data.s3.amazonaws.com/photos/206253614/original.jpeg 2048w"
+   }
+  },
+  "sound": null,
+  "journey": null
+ },
+ {
+  "slug": "glossy-ibis",
+  "common": "Glossy Ibis",
+  "scientific": "Plegadis falcinellus",
+  "family": "Threskiornithidae · ibises & spoonbills",
+  "status": "monsoon",
+  "statusLabel": "Summer visitor at Manjeera",
+  "statusSource": "Prasad et al. 2014",
+  "habitats": [
+   "marsh",
+   "fields"
+  ],
+  "diet": "Insects, worms, molluscs and crustaceans, found by probing.",
+  "fieldMarks": [
+   "Looks black at a distance",
+   "In sunlight: bronze, green and violet sheens",
+   "Slender, curved bill"
+  ],
+  "story": "In flat light it is a dark silhouette. When the sun hits it, the plumage shows bronze, green and violet.",
+  "siteNote": "One of two summer migrants recorded in the 2010–2012 survey [Prasad et al. 2014].",
+  "focus": [
+   45,
+   45
+  ],
+  "index": 14,
+  "statusBasis": "per Prasad et al. 2014",
+  "iucn": "LC",
+  "inat": {
+   "count": 8,
+   "months": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    3,
+    0,
+    1,
+    0,
+    1,
+    0,
+    2
+   ]
+  },
+  "photo": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/384204055",
+   "author": "anirudhsingh",
+   "attribution": "(c) Anirudh Singh, some rights reserved (CC BY-NC)",
+   "license": "CC BY NC",
+   "date": "2025-06-07",
+   "place": "Manjeera Reservoir, Telangana",
+   "atManjeera": true,
+   "img": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/703265402/original.jpg",
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/703265402/large.jpg",
+    "w": 2048,
+    "h": 1152,
+    "srcset": "https://inaturalist-open-data.s3.amazonaws.com/photos/703265402/medium.jpg 500w, https://inaturalist-open-data.s3.amazonaws.com/photos/703265402/large.jpg 1024w, https://inaturalist-open-data.s3.amazonaws.com/photos/703265402/original.jpg 2048w"
+   }
+  },
+  "sound": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/332193703",
+   "attribution": "(c) Christopher Hensel, some rights reserved (CC BY-NC)",
+   "license": "CC BY NC",
+   "date": "2025-12-24",
+   "place": "Seminole County, FL, USA",
+   "scope": "global",
+   "file": "glossy-ibis.wav",
+   "audio": {
+    "url": "https://static.inaturalist.org/sounds/1752477.wav?1769615092",
+    "type": "audio/x-wav"
+   }
+  },
+  "journey": null
+ },
+ {
+  "slug": "eurasian-spoonbill",
+  "common": "Eurasian Spoonbill",
+  "scientific": "Platalea leucorodia",
+  "family": "Threskiornithidae · ibises & spoonbills",
+  "status": "local",
+  "statusLabel": "Local mover",
+  "habitats": [
+   "shore"
+  ],
+  "diet": "Small fish, shrimps and aquatic insects, caught by sweeping the bill side to side.",
+  "fieldMarks": [
+   "All white",
+   "Long black bill flattened into a spoon",
+   "Flies with neck outstretched"
+  ],
+  "story": "It feeds in a slow side-to-side walk, sweeping the shallows and snapping shut on whatever the spoon touches.",
+  "focus": [
+   40,
+   50
+  ],
+  "index": 15,
+  "statusBasis": "regional, general",
+  "iucn": "LC",
+  "inat": {
+   "count": 3,
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  "photo": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/382311954",
+   "author": "anirudhsingh",
+   "attribution": "(c) Anirudh Singh, some rights reserved (CC BY-NC)",
+   "license": "CC BY NC",
+   "date": "2023-10-23",
+   "place": "Telangana, India",
+   "atManjeera": true,
+   "img": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/699624005/original.jpg",
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/699624005/large.jpg",
+    "w": 2048,
+    "h": 1149,
+    "srcset": "https://inaturalist-open-data.s3.amazonaws.com/photos/699624005/medium.jpg 500w, https://inaturalist-open-data.s3.amazonaws.com/photos/699624005/large.jpg 1024w, https://inaturalist-open-data.s3.amazonaws.com/photos/699624005/original.jpg 2048w"
+   }
+  },
+  "sound": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/273111633",
+   "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
+   "license": "CC BY",
+   "date": "2025-02-27",
+   "place": "Seville, Spain",
+   "scope": "global",
+   "file": "eurasian-spoonbill.mp3",
+   "audio": {
+    "url": "https://static.inaturalist.org/sounds/1397147.mp3?1745590712",
+    "type": "audio/mpeg"
+   }
+  },
+  "journey": null
+ },
+ {
+  "slug": "river-tern",
+  "common": "River Tern",
+  "scientific": "Sterna aurantia",
+  "family": "Laridae · gulls & terns",
+  "status": "resident",
+  "statusLabel": "Resident",
+  "habitats": [
+   "open-water",
+   "sky"
+  ],
+  "diet": "Small fish, taken by plunge-diving from a hover.",
+  "fieldMarks": [
+   "Deep yellow bill",
+   "Black cap in breeding plumage",
+   "Long tail streamers",
+   "Grey above, pale below"
+  ],
+  "story": "A tern of inland rivers and reservoirs that nests on bare sandbars and islets, exactly where disturbance and flooding hurt most.",
+  "focus": [
+   65,
+   40
+  ],
+  "index": 16,
+  "statusBasis": "regional, general",
+  "iucn": "VU",
+  "inat": {
+   "count": 11,
+   "months": [
+    1,
+    1,
+    0,
+    1,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    6
+   ]
+  },
+  "photo": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/147540419",
+   "author": "bomby_garu",
+   "attribution": "(c) bomby_garu, some rights reserved (CC BY-NC)",
+   "license": "CC BY NC",
+   "date": "2023-01-28",
+   "place": "Ranga Reddy, IN-TG, IN",
+   "atManjeera": true,
+   "img": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253894470/original.jpeg",
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/253894470/large.jpeg",
+    "w": 2048,
+    "h": 1365,
+    "srcset": "https://inaturalist-open-data.s3.amazonaws.com/photos/253894470/medium.jpeg 500w, https://inaturalist-open-data.s3.amazonaws.com/photos/253894470/large.jpeg 1024w, https://inaturalist-open-data.s3.amazonaws.com/photos/253894470/original.jpeg 2048w"
+   }
+  },
+  "sound": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/277666087",
+   "attribution": "(c) Shilpa Gadgil, some rights reserved (CC BY-NC)",
+   "license": "CC BY NC",
+   "date": "2025-04-27",
+   "place": "Jalgaon, IN-MH, IN",
+   "scope": "india",
+   "file": "river-tern.wav",
+   "audio": {
+    "url": "https://static.inaturalist.org/sounds/1434130.wav?1746179166",
+    "type": "audio/x-wav"
+   }
+  },
+  "journey": null
+ },
+ {
+  "slug": "pied-kingfisher",
+  "common": "Pied Kingfisher",
+  "scientific": "Ceryle rudis",
+  "family": "Alcedinidae · kingfishers",
+  "status": "resident",
+  "statusLabel": "Resident",
+  "habitats": [
+   "open-water",
+   "sky"
+  ],
+  "diet": "Fish, caught by hovering high over open water and then plunging.",
+  "fieldMarks": [
+   "Entirely black and white",
+   "Shaggy crest",
+   "Male: two breast bands; female: one, often broken"
+  ],
+  "story": "One of the few kingfishers that can hover in place, so it fishes open water far from any perch.",
+  "focus": [
+   45,
+   55
+  ],
+  "index": 17,
+  "statusBasis": "regional, general",
+  "iucn": "LC",
+  "inat": {
+   "count": 6,
+   "months": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    4,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "photo": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/121428498",
+   "author": "surabhi_srivastava_gaur",
+   "attribution": "(c) Surabhi Srivastava, some rights reserved (CC BY)",
+   "license": "CC BY",
+   "date": "2022-06-12",
+   "place": "Manjeera Dam, raod, Sangareddy, Telangana 502001, India",
+   "atManjeera": true,
+   "img": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205474969/original.jpeg",
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/205474969/large.jpeg",
+    "w": 2048,
+    "h": 1759,
+    "srcset": "https://inaturalist-open-data.s3.amazonaws.com/photos/205474969/medium.jpeg 500w, https://inaturalist-open-data.s3.amazonaws.com/photos/205474969/large.jpeg 1024w, https://inaturalist-open-data.s3.amazonaws.com/photos/205474969/original.jpeg 2048w"
+   }
+  },
+  "sound": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/213075550",
+   "attribution": "(c) Ajay Sarvagnam, some rights reserved (CC BY-NC)",
+   "license": "CC BY NC",
+   "date": "2024-04-28",
+   "place": "Sahaspur, Odisha 751002",
+   "scope": "india",
+   "file": "pied-kingfisher.wav",
+   "audio": {
+    "url": "https://static.inaturalist.org/sounds/1013733.wav?1714713942",
+    "type": "audio/x-wav"
+   }
+  },
+  "journey": null
+ },
+ {
+  "slug": "white-throated-kingfisher",
+  "common": "White-throated Kingfisher",
+  "scientific": "Halcyon smyrnensis",
+  "family": "Alcedinidae · kingfishers",
+  "status": "resident",
+  "statusLabel": "Resident",
+  "habitats": [
+   "fields",
+   "marsh"
+  ],
+  "diet": "Remarkably broad — insects, frogs, lizards, crabs, small snakes and even small birds.",
+  "fieldMarks": [
+   "Electric turquoise back and wings",
+   "Chocolate head and belly",
+   "Bright white bib",
+   "Huge coral-red bill"
+  ],
+  "story": "A kingfisher that hardly needs water, hunting from wires and posts across the fields. Its laughing rattle carries a long way.",
+  "siteNote": "Portrait made at Manjira in August 2020 (Commons, Hari K Patibanda).",
+  "focus": [
+   50,
+   45
+  ],
+  "index": 18,
+  "statusBasis": "regional, general",
+  "iucn": "LC",
+  "inat": {
+   "count": 18,
+   "months": [
+    2,
+    1,
+    1,
+    2,
+    0,
+    0,
+    1,
+    0,
+    0,
+    2,
+    1,
+    8
+   ]
+  },
+  "photo": {
+   "source": "Wikimedia Commons",
+   "title": "File:A Portrait of a White Throated Kingfisher (50201650883).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:A_Portrait_of_a_White_Throated_Kingfisher_(50201650883).jpg",
+   "author": "Hari K Patibanda",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2020-08-08",
+   "caption": "An opportunistic bird that eats snakes, other chicks, insects, bees and a lot of other stuff. It was eyeing something on the ground, couldn't tell what. After a while it flew off - I guess it lost track of its prey. Many thanks in advance for your views / feedback.",
+   "atManjeera": true,
+   "img": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/A_Portrait_of_a_White_Throated_Kingfisher_%2850201650883%29.jpg",
+    "medium": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/A_Portrait_of_a_White_Throated_Kingfisher_%2850201650883%29.jpg/960px-A_Portrait_of_a_White_Throated_Kingfisher_%2850201650883%29.jpg",
+    "w": 3398,
+    "h": 2265,
+    "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/A_Portrait_of_a_White_Throated_Kingfisher_%2850201650883%29.jpg/960px-A_Portrait_of_a_White_Throated_Kingfisher_%2850201650883%29.jpg 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/A_Portrait_of_a_White_Throated_Kingfisher_%2850201650883%29.jpg/1280px-A_Portrait_of_a_White_Throated_Kingfisher_%2850201650883%29.jpg 1280w, https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/A_Portrait_of_a_White_Throated_Kingfisher_%2850201650883%29.jpg/1920px-A_Portrait_of_a_White_Throated_Kingfisher_%2850201650883%29.jpg 1920w, https://upload.wikimedia.org/wikipedia/commons/4/4d/A_Portrait_of_a_White_Throated_Kingfisher_%2850201650883%29.jpg 3398w"
+   }
+  },
+  "sound": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/303058141",
+   "attribution": "(c) Rabia Sultana, some rights reserved (CC BY-NC)",
+   "license": "CC BY NC",
+   "date": "2025-08-02",
+   "place": "9JRP+WG3, Naramari, Assam 782124, India",
+   "scope": "india",
+   "file": "white-throated-kingfisher.mp3",
+   "audio": {
+    "url": "https://static.inaturalist.org/sounds/1590240.mp3?1754118267",
+    "type": "audio/mpeg"
+   }
+  },
+  "journey": null
+ },
+ {
+  "slug": "western-marsh-harrier",
+  "common": "Western Marsh Harrier",
+  "scientific": "Circus aeruginosus",
+  "family": "Accipitridae · hawks & eagles",
+  "status": "winter",
+  "statusLabel": "Winter visitor",
+  "habitats": [
+   "marsh",
+   "sky"
+  ],
+  "diet": "Frogs, small waterbirds, rodents and carrion, ambushed by flying low over reeds.",
+  "fieldMarks": [
+   "Quarters low with wings held in a shallow V",
+   "Male: brown, grey and black-tipped wings",
+   "Female: dark chocolate with a creamy crown"
+  ],
+  "story": "Its flight is a slow tilt and glide just above the reed tops, ready to drop on anything that moves below.",
+  "focus": [
+   50,
+   45
+  ],
+  "index": 19,
+  "statusBasis": "regional, general",
+  "iucn": "LC",
+  "inat": {
+   "count": 9,
+   "months": [
+    0,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    5,
+    1
+   ]
+  },
+  "photo": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/254431946",
+   "author": "rkostecke",
+   "attribution": "(c) Rich Kostecke, some rights reserved (CC BY-NC)",
+   "license": "CC BY NC",
+   "date": "2024-11-14",
+   "place": "Telangana, India",
+   "atManjeera": true,
+   "img": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/455735387/original.jpg",
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/455735387/large.jpg",
+    "w": 2048,
+    "h": 1366,
+    "srcset": "https://inaturalist-open-data.s3.amazonaws.com/photos/455735387/medium.jpg 500w, https://inaturalist-open-data.s3.amazonaws.com/photos/455735387/large.jpg 1024w, https://inaturalist-open-data.s3.amazonaws.com/photos/455735387/original.jpg 2048w"
+   }
+  },
+  "sound": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/96866705",
+   "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
+   "license": "CC BY",
+   "date": "2021-04-26",
+   "place": "85462 Eitting, Deutschland",
+   "scope": "global",
+   "file": "western-marsh-harrier.mp3",
+   "audio": {
+    "url": "https://static.inaturalist.org/sounds/311920.mp3?1633158401",
+    "type": "audio/mpeg"
+   }
+  },
+  "journey": {
+   "breeds": "Reedbeds of Europe and western Asia",
+   "origin": {
+    "lat": 50,
+    "lon": 45
+   },
+   "line": "Spends the winter quartering low over Manjeera's reed fringes."
+  }
+ },
+ {
+  "slug": "greater-spotted-eagle",
+  "common": "Greater Spotted Eagle",
+  "scientific": "Clanga clanga",
+  "family": "Accipitridae · hawks & eagles",
+  "status": "winter",
+  "statusLabel": "Winter visitor",
+  "habitats": [
+   "sky",
+   "marsh"
+  ],
+  "diet": "Small mammals, waterbirds, frogs and carrion around wetlands.",
+  "fieldMarks": [
+   "Dark brown, broad wings with fingered tips",
+   "Short tail",
+   "Young birds show rows of pale spots on the wings"
+  ],
+  "story": "A wetland eagle from the forests and marshes of Eurasia that winters on Indian reservoirs.",
+  "siteNote": "One of three Vulnerable species recorded in the 2010–2012 survey [Prasad et al. 2014].",
+  "focus": [
+   55,
+   45
+  ],
+  "index": 20,
+  "statusBasis": "regional, general",
+  "iucn": "VU",
+  "inat": {
+   "count": 5,
+   "months": [
+    0,
+    2,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  },
+  "photo": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/382311958",
+   "author": "anirudhsingh",
+   "attribution": "(c) Anirudh Singh, some rights reserved (CC BY-NC)",
+   "license": "CC BY NC",
+   "date": "2023-10-23",
+   "place": "Telangana, IN",
+   "atManjeera": true,
+   "img": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/699624014/original.jpg",
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/699624014/large.jpg",
+    "w": 2048,
+    "h": 1152,
+    "srcset": "https://inaturalist-open-data.s3.amazonaws.com/photos/699624014/medium.jpg 500w, https://inaturalist-open-data.s3.amazonaws.com/photos/699624014/large.jpg 1024w, https://inaturalist-open-data.s3.amazonaws.com/photos/699624014/original.jpg 2048w"
+   }
+  },
+  "sound": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/312179736",
+   "attribution": "(c) Константин Селивёрстов, some rights reserved (CC BY)",
+   "license": "CC BY",
+   "date": "2025-09-07",
+   "place": "Udmurt, RU",
+   "scope": "global",
+   "file": "greater-spotted-eagle.mp3",
+   "audio": {
+    "url": "https://static.inaturalist.org/sounds/1628510.mp3?1757258934",
+    "type": "audio/mpeg"
+   }
+  },
+  "journey": {
+   "breeds": "Forested wetlands of eastern Europe and Siberia",
+   "origin": {
+    "lat": 56,
+    "lon": 85
+   },
+   "line": "A Vulnerable eagle, recorded in the sanctuary's 2010–12 survey."
+  }
+ },
+ {
+  "slug": "bluethroat",
+  "common": "Bluethroat",
+  "scientific": "Luscinia svecica",
+  "family": "Muscicapidae · chats & flycatchers",
+  "status": "winter",
+  "statusLabel": "Winter visitor",
+  "habitats": [
+   "marsh"
+  ],
+  "diet": "Insects and small invertebrates, taken on damp ground at the edge of cover.",
+  "fieldMarks": [
+   "Male: sky-blue bib edged black and rufous",
+   "Bold pale eyebrow",
+   "Tail often cocked, with rusty patches at the base"
+  ],
+  "story": "A shy chat that slips along the reed edges in winter and rarely sits in the open for long.",
+  "focus": [
+   52,
+   45
+  ],
+  "index": 21,
+  "statusBasis": "regional, general",
+  "iucn": "LC",
+  "inat": {
+   "count": 9,
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    6
+   ]
+  },
+  "photo": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/147706847",
+   "author": "bomby_garu",
+   "attribution": "(c) bomby_garu, some rights reserved (CC BY-NC)",
+   "license": "CC BY NC",
+   "date": "2022-12-30",
+   "place": "Manjeera Dam, raod, Sangareddy, Telangana 502001, India",
+   "atManjeera": true,
+   "img": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254213499/original.jpeg",
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/254213499/large.jpeg",
+    "w": 2048,
+    "h": 1365,
+    "srcset": "https://inaturalist-open-data.s3.amazonaws.com/photos/254213499/medium.jpeg 500w, https://inaturalist-open-data.s3.amazonaws.com/photos/254213499/large.jpeg 1024w, https://inaturalist-open-data.s3.amazonaws.com/photos/254213499/original.jpeg 2048w"
+   }
+  },
+  "sound": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/298699013",
+   "attribution": "(c) Hannah Floyd, some rights reserved (CC BY-NC)",
+   "license": "CC BY NC",
+   "date": "2025-07-16",
+   "place": "North Slope Borough, AK, USA",
+   "scope": "global",
+   "file": "bluethroat.wav",
+   "audio": {
+    "url": "https://static.inaturalist.org/sounds/1572350.wav?1752792432",
+    "type": "audio/x-wav"
+   }
+  },
+  "journey": {
+   "breeds": "Willow scrub and taiga edges across northern Eurasia",
+   "origin": {
+    "lat": 62,
+    "lon": 95
+   },
+   "line": "A pocket-sized chat from the far north, wintering in the reeds."
+  }
+ },
+ {
+  "slug": "baya-weaver",
+  "common": "Baya Weaver",
+  "scientific": "Ploceus philippinus",
+  "family": "Ploceidae · weavers",
+  "status": "resident",
+  "statusLabel": "Resident",
+  "habitats": [
+   "fields",
+   "marsh"
+  ],
+  "diet": "Seeds and grain; insects for the chicks.",
+  "fieldMarks": [
+   "Breeding male: blazing yellow crown, dark mask",
+   "Females and non-breeders look sparrow-like",
+   "Stout conical bill"
+  ],
+  "story": "Males weave hanging nests of fresh green grass, each with a long entrance tube. Females inspect them and choose a mate by the quality of the nest.",
+  "siteNote": "The most-observed bird in iNaturalist records from the reservoir area. Nest-building photographed here in July–August 2020 (Commons).",
+  "focus": [
+   52,
+   42
+  ],
+  "index": 22,
+  "statusBasis": "regional, general",
+  "iucn": "LC",
+  "inat": {
+   "count": 70,
+   "months": [
+    2,
+    6,
+    3,
+    8,
+    1,
+    12,
+    2,
+    6,
+    4,
+    4,
+    13,
+    16
+   ]
+  },
+  "photo": {
+   "source": "Wikimedia Commons",
+   "title": "File:A Male Baya Weaver assessing the competition (50173020607).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:A_Male_Baya_Weaver_assessing_the_competition_(50173020607).jpg",
+   "author": "Hari K Patibanda",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2020-07-30",
+   "caption": "When you have lots of competition, how do you win? 1) Build great nests! 2) Build it first! 3) Check the competitors nests build status 4) Damage the others nest if possible! 5) Protect your nest at all costs! This Baya weaver was surveying the other males nests which were nowhere near ready. Must b",
+   "atManjeera": true,
+   "img": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/A_Male_Baya_Weaver_assessing_the_competition_%2850173020607%29.jpg",
+    "medium": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/A_Male_Baya_Weaver_assessing_the_competition_%2850173020607%29.jpg/960px-A_Male_Baya_Weaver_assessing_the_competition_%2850173020607%29.jpg",
+    "w": 3050,
+    "h": 2033,
+    "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/A_Male_Baya_Weaver_assessing_the_competition_%2850173020607%29.jpg/960px-A_Male_Baya_Weaver_assessing_the_competition_%2850173020607%29.jpg 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/A_Male_Baya_Weaver_assessing_the_competition_%2850173020607%29.jpg/1280px-A_Male_Baya_Weaver_assessing_the_competition_%2850173020607%29.jpg 1280w, https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/A_Male_Baya_Weaver_assessing_the_competition_%2850173020607%29.jpg/1920px-A_Male_Baya_Weaver_assessing_the_competition_%2850173020607%29.jpg 1920w, https://upload.wikimedia.org/wikipedia/commons/a/ad/A_Male_Baya_Weaver_assessing_the_competition_%2850173020607%29.jpg 3050w"
+   }
+  },
+  "sound": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/52334086",
+   "attribution": "(c) Srushti Bokil, some rights reserved (CC BY-NC)",
+   "license": "CC BY NC",
+   "date": "2020-06-18",
+   "place": "Bengaluru, Karnataka 560083, India",
+   "scope": "india",
+   "file": "baya-weaver.wav",
+   "audio": {
+    "url": "https://static.inaturalist.org/sounds/118211.wav?1594180326",
+    "type": "audio/x-wav"
+   }
+  },
+  "journey": null
+ },
+ {
+  "slug": "black-breasted-weaver",
+  "common": "Black-breasted Weaver",
+  "scientific": "Ploceus benghalensis",
+  "family": "Ploceidae · weavers",
+  "status": "resident",
+  "statusLabel": "Resident",
+  "habitats": [
+   "marsh",
+   "fields"
+  ],
+  "diet": "Grass seeds and grain, with insects in the breeding season.",
+  "fieldMarks": [
+   "Breeding male: golden-yellow crown",
+   "Broad black breast band",
+   "Pale throat"
+  ],
+  "story": "A scarcer weaver than the Baya. It nests low in tall grass and reeds rather than in tall trees.",
+  "siteNote": "A male was photographed beside its nest on the shore of the Manjeera Reservoir in June 2021 (Commons, Hari K Patibanda).",
+  "focus": [
+   55,
+   45
+  ],
+  "index": 23,
+  "statusBasis": "regional, general",
+  "iucn": "LC",
+  "inat": {
+   "count": 9,
+   "months": [
+    1,
+    2,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    2,
+    3
+   ]
+  },
+  "photo": {
+   "source": "Wikimedia Commons",
+   "title": "File:A Black Breasted Weaver near his nest (51226694164).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:A_Black_Breasted_Weaver_near_his_nest_(51226694164).jpg",
+   "author": "Hari K Patibanda",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2021-06-04",
+   "caption": "Male of the Black-breasted weaver (P. benghalensis), perched near its nest on the shore of Manjeera Reservoir, part of Manjeera Wildlife Sanctuary in Sangareddi district, Telangana state, India A one km long stretch on the edge of a lake that probably hosts over 1000 birds of all sizes and no raptor",
+   "atManjeera": true,
+   "img": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/A_Black_Breasted_Weaver_near_his_nest_%2851226694164%29.jpg",
+    "medium": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/A_Black_Breasted_Weaver_near_his_nest_%2851226694164%29.jpg/960px-A_Black_Breasted_Weaver_near_his_nest_%2851226694164%29.jpg",
+    "w": 2565,
+    "h": 1711,
+    "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/A_Black_Breasted_Weaver_near_his_nest_%2851226694164%29.jpg/960px-A_Black_Breasted_Weaver_near_his_nest_%2851226694164%29.jpg 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/A_Black_Breasted_Weaver_near_his_nest_%2851226694164%29.jpg/1280px-A_Black_Breasted_Weaver_near_his_nest_%2851226694164%29.jpg 1280w, https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/A_Black_Breasted_Weaver_near_his_nest_%2851226694164%29.jpg/1920px-A_Black_Breasted_Weaver_near_his_nest_%2851226694164%29.jpg 1920w, https://upload.wikimedia.org/wikipedia/commons/0/0e/A_Black_Breasted_Weaver_near_his_nest_%2851226694164%29.jpg 2565w"
+   }
+  },
+  "sound": null,
+  "journey": null
+ },
+ {
+  "slug": "rosy-starling",
+  "common": "Rosy Starling",
+  "scientific": "Pastor roseus",
+  "family": "Sturnidae · starlings",
+  "status": "winter",
+  "statusLabel": "Winter visitor",
+  "habitats": [
+   "fields",
+   "sky"
+  ],
+  "diet": "Insects, famously locusts and grasshoppers, plus fruit, berries and nectar.",
+  "fieldMarks": [
+   "Adult: pink body, glossy black head, wings and tail",
+   "Shaggy crest",
+   "Young birds sandy-brown"
+  ],
+  "story": "Flocks arrive from Central Asia and pour over fields and flowering trees like smoke.",
+  "focus": [
+   55,
+   40
+  ],
+  "index": 24,
+  "statusBasis": "regional, general",
+  "iucn": "LC",
+  "inat": {
+   "count": 21,
+   "months": [
+    8,
+    5,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    5,
+    2
+   ]
+  },
+  "photo": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/107178575",
+   "author": "surabhi_srivastava_gaur",
+   "attribution": "(c) Surabhi Srivastava, some rights reserved (CC BY)",
+   "license": "CC BY",
+   "date": "2022-02-20",
+   "place": "Singur Dam, Bhusareddipally, Telangana 502293",
+   "atManjeera": true,
+   "img": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180207729/original.jpeg",
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/180207729/large.jpeg",
+    "w": 2048,
+    "h": 1215,
+    "srcset": "https://inaturalist-open-data.s3.amazonaws.com/photos/180207729/medium.jpeg 500w, https://inaturalist-open-data.s3.amazonaws.com/photos/180207729/large.jpeg 1024w, https://inaturalist-open-data.s3.amazonaws.com/photos/180207729/original.jpeg 2048w"
+   }
+  },
+  "sound": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/195133047",
+   "attribution": "(c) Bodo Nuñez Oberg, some rights reserved (CC BY-NC)",
+   "license": "CC BY NC",
+   "date": "2023-12-28",
+   "place": "Hasanpura, Jaipur, Rajasthan, India",
+   "scope": "india",
+   "file": "rosy-starling.mp3",
+   "audio": {
+    "url": "https://static.inaturalist.org/sounds/867063.mp3?1703818184",
+    "type": "audio/mpeg"
+   }
+  },
+  "journey": {
+   "breeds": "Steppes from eastern Europe to Central Asia",
+   "origin": {
+    "lat": 46,
+    "lon": 58
+   },
+   "line": "Flocks pour into the Deccan's fields and flowering trees for the dry season."
+  }
+ },
+ {
+  "slug": "pied-cuckoo",
+  "common": "Pied Cuckoo",
+  "scientific": "Clamator jacobinus",
+  "family": "Cuculidae · cuckoos",
+  "status": "monsoon",
+  "statusLabel": "Monsoon visitor",
+  "habitats": [
+   "fields"
+  ],
+  "diet": "Caterpillars, including hairy ones most birds avoid, and other insects.",
+  "fieldMarks": [
+   "Black above, white below",
+   "Pointed crest",
+   "White patch in the wing",
+   "Long, graduated tail"
+  ],
+  "story": "In Indian tradition it heralds the monsoon. It is a brood parasite, often laying its eggs in babblers' nests.",
+  "focus": [
+   55,
+   50
+  ],
+  "index": 25,
+  "statusBasis": "regional, general",
+  "iucn": "LC",
+  "inat": {
+   "count": 16,
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    11,
+    1,
+    0,
+    0,
+    0,
+    2,
+    2
+   ]
+  },
+  "photo": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/121428493",
+   "author": "surabhi_srivastava_gaur",
+   "attribution": "(c) Surabhi Srivastava, some rights reserved (CC BY)",
+   "license": "CC BY",
+   "date": "2022-06-12",
+   "place": "Manjeera Dam, raod, Sangareddy, Telangana 502001, India",
+   "atManjeera": true,
+   "img": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205474853/original.jpeg",
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/205474853/large.jpeg",
+    "w": 2048,
+    "h": 1711,
+    "srcset": "https://inaturalist-open-data.s3.amazonaws.com/photos/205474853/medium.jpeg 500w, https://inaturalist-open-data.s3.amazonaws.com/photos/205474853/large.jpeg 1024w, https://inaturalist-open-data.s3.amazonaws.com/photos/205474853/original.jpeg 2048w"
+   }
+  },
+  "sound": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/265819667",
+   "attribution": "(c) Michaelsen, some rights reserved (CC BY-NC)",
+   "license": "CC BY NC",
+   "date": "2025-03-18",
+   "place": "Mysore Division, Karnataka, India",
+   "scope": "india",
+   "file": "pied-cuckoo.wav",
+   "audio": {
+    "url": "https://static.inaturalist.org/sounds/1339263.wav?1742301941",
+    "type": "audio/x-wav"
+   }
+  },
+  "journey": null
+ },
+ {
+  "slug": "black-winged-stilt",
+  "common": "Black-winged Stilt",
+  "scientific": "Himantopus himantopus",
+  "family": "Recurvirostridae · stilts & avocets",
+  "status": "resident",
+  "statusLabel": "Resident; numbers swell in winter",
+  "habitats": [
+   "shore"
+  ],
+  "diet": "Aquatic insects, small crustaceans and tadpoles, picked from the surface.",
+  "fieldMarks": [
+   "Absurdly long pink-red legs",
+   "Black wings, white body",
+   "Needle-fine black bill"
+  ],
+  "story": "Its legs, long even by wader standards, let it feed in water that other waders can't reach.",
+  "focus": [
+   55,
+   60
+  ],
+  "index": 26,
+  "statusBasis": "regional, general",
+  "iucn": "LC",
+  "inat": {
+   "count": 17,
+   "months": [
+    0,
+    9,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    3
+   ]
+  },
+  "photo": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/107178591",
+   "author": "surabhi_srivastava_gaur",
+   "attribution": "(c) Surabhi Srivastava, some rights reserved (CC BY)",
+   "license": "CC BY",
+   "date": "2022-02-20",
+   "place": "Singur Dam, Bhusareddipally, Telangana 502293",
+   "atManjeera": true,
+   "img": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180207802/original.jpeg",
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/180207802/large.jpeg",
+    "w": 2048,
+    "h": 1365,
+    "srcset": "https://inaturalist-open-data.s3.amazonaws.com/photos/180207802/medium.jpeg 500w, https://inaturalist-open-data.s3.amazonaws.com/photos/180207802/large.jpeg 1024w, https://inaturalist-open-data.s3.amazonaws.com/photos/180207802/original.jpeg 2048w"
+   }
+  },
+  "sound": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/257699243",
+   "attribution": "(c) renjus box, some rights reserved (CC BY)",
+   "license": "CC BY",
+   "date": "2025-01-04",
+   "place": "Kodamthuruth, Kerala, India",
+   "scope": "india",
+   "file": "black-winged-stilt.wav",
+   "audio": {
+    "url": "https://static.inaturalist.org/sounds/1281533.wav?1736258369",
+    "type": "audio/x-wav"
+   }
+  },
+  "journey": null
+ },
+ {
+  "slug": "indian-roller",
+  "common": "Indian Roller",
+  "scientific": "Coracias benghalensis",
+  "family": "Coraciidae · rollers",
+  "status": "resident",
+  "statusLabel": "Resident",
+  "habitats": [
+   "fields"
+  ],
+  "diet": "Large insects, small lizards and frogs, dropped on from a perch.",
+  "fieldMarks": [
+   "Drab brown and lilac when perched",
+   "In flight: turquoise and deep Prussian-blue wings",
+   "Tumbling, rolling display flights"
+  ],
+  "story": "Palapitta, the state bird of Telangana. It looks plain on a wire until it opens its wings and shows bands of brilliant blue.",
+  "focus": [
+   45,
+   45
+  ],
+  "index": 27,
+  "statusBasis": "regional, general",
+  "iucn": "NT",
+  "inat": {
+   "count": 4,
+   "months": [
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  "photo": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/254575507",
+   "author": "rkostecke",
+   "attribution": "(c) Rich Kostecke, some rights reserved (CC BY-NC)",
+   "license": "CC BY NC",
+   "date": "2024-11-14",
+   "place": "Telangana, India",
+   "atManjeera": true,
+   "img": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/455958529/original.jpg",
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/455958529/large.jpg",
+    "w": 2048,
+    "h": 1366,
+    "srcset": "https://inaturalist-open-data.s3.amazonaws.com/photos/455958529/medium.jpg 500w, https://inaturalist-open-data.s3.amazonaws.com/photos/455958529/large.jpg 1024w, https://inaturalist-open-data.s3.amazonaws.com/photos/455958529/original.jpg 2048w"
+   }
+  },
+  "sound": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/166418829",
+   "attribution": "(c) dbeadle, some rights reserved (CC BY-NC)",
+   "license": "CC BY NC",
+   "date": "2023-04-01",
+   "place": "Anuvavi Subramanian Temple, Tamil Nadu, India",
+   "scope": "india",
+   "file": "indian-roller.mp3",
+   "audio": {
+    "url": "https://static.inaturalist.org/sounds/736338.mp3?1686611898",
+    "type": "audio/mpeg"
+   }
+  },
+  "journey": null
+ },
+ {
+  "slug": "little-grebe",
+  "common": "Little Grebe",
+  "scientific": "Tachybaptus ruficollis",
+  "family": "Podicipedidae · grebes",
+  "status": "resident",
+  "statusLabel": "Resident",
+  "habitats": [
+   "open-water"
+  ],
+  "diet": "Small fish, tadpoles and aquatic insects, caught in short dives.",
+  "fieldMarks": [
+   "Small and round with a powder-puff rear",
+   "Breeding: chestnut neck, yellow spot at the bill base",
+   "Dives at the slightest alarm"
+  ],
+  "story": "Builds a floating nest of soggy weed anchored to vegetation, and covers the eggs when it leaves.",
+  "siteNote": "Photographed on its morning preen at the sanctuary in August 2020 (Commons, Hari K Patibanda).",
+  "focus": [
+   50,
+   55
+  ],
+  "index": 28,
+  "statusBasis": "regional, general",
+  "iucn": "LC",
+  "inat": {
+   "count": 13,
+   "months": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    4,
+    0,
+    1,
+    0,
+    3,
+    1,
+    2
+   ]
+  },
+  "photo": {
+   "source": "Wikimedia Commons",
+   "title": "File:A Little Grebe enjoying a morning swim (50176097313).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:A_Little_Grebe_enjoying_a_morning_swim_(50176097313).jpg",
+   "author": "Hari K Patibanda",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2020-08-01",
+   "caption": "Lovely little bird that I mistook for a little common duck for a very long time. Only when I took up bird photography did I realize it was another species. This bird was in its morning routine, preening, dusting off and stretching its feathers. Many thanks in advance for your views / feedback.",
+   "atManjeera": true,
+   "img": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/A_Little_Grebe_enjoying_a_morning_swim_%2850176097313%29.jpg",
+    "medium": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/A_Little_Grebe_enjoying_a_morning_swim_%2850176097313%29.jpg/960px-A_Little_Grebe_enjoying_a_morning_swim_%2850176097313%29.jpg",
+    "w": 2631,
+    "h": 1754,
+    "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/A_Little_Grebe_enjoying_a_morning_swim_%2850176097313%29.jpg/960px-A_Little_Grebe_enjoying_a_morning_swim_%2850176097313%29.jpg 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/A_Little_Grebe_enjoying_a_morning_swim_%2850176097313%29.jpg/1280px-A_Little_Grebe_enjoying_a_morning_swim_%2850176097313%29.jpg 1280w, https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/A_Little_Grebe_enjoying_a_morning_swim_%2850176097313%29.jpg/1920px-A_Little_Grebe_enjoying_a_morning_swim_%2850176097313%29.jpg 1920w, https://upload.wikimedia.org/wikipedia/commons/9/91/A_Little_Grebe_enjoying_a_morning_swim_%2850176097313%29.jpg 2631w"
+   }
+  },
+  "sound": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/313026114",
+   "attribution": "(c) Shilpa Gadgil, some rights reserved (CC BY-NC)",
+   "license": "CC BY NC",
+   "date": "2025-07-11",
+   "place": "Lake Shirsoli P.B.,Jalgaon, Maharashtra, India",
+   "scope": "india",
+   "file": "little-grebe.wav",
+   "audio": {
+    "url": "https://static.inaturalist.org/sounds/1632215.wav?1757551384",
+    "type": "audio/x-wav"
+   }
+  },
+  "journey": null
+ },
+ {
+  "slug": "greater-painted-snipe",
+  "common": "Greater Painted-Snipe",
+  "scientific": "Rostratula benghalensis",
+  "family": "Rostratulidae · painted-snipes",
+  "status": "resident",
+  "statusLabel": "Resident",
+  "habitats": [
+   "marsh",
+   "shore"
+  ],
+  "diet": "Insects, worms, snails and seeds from soft mud.",
+  "fieldMarks": [
+   "White 'spectacles' around the eye",
+   "Female: rich chestnut neck — brighter than the male",
+   "Bill droops slightly at the tip"
+  ],
+  "story": "The roles are reversed: the brighter female courts, and the cryptic male incubates and raises the chicks.",
+  "siteNote": "Photographed in flight at the sanctuary in March 2017 (Commons, Prasanna Kumar Mamidala).",
+  "focus": [
+   50,
+   50
+  ],
+  "index": 29,
+  "statusBasis": "regional, general",
+  "iucn": "LC",
+  "inat": {
+   "count": 3,
+   "months": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "photo": {
+   "source": "Wikimedia Commons",
+   "title": "File:Greater painted snipe Prasanna Mamidala.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Greater_painted_snipe_Prasanna_Mamidala.jpg",
+   "author": "Mprasannak",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-03-26",
+   "caption": "Greater painted-snipe, Manjeera Wildlife Sanctuary, Telangana, India",
+   "atManjeera": true,
+   "img": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Greater_painted_snipe_Prasanna_Mamidala.jpg",
+    "medium": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Greater_painted_snipe_Prasanna_Mamidala.jpg/960px-Greater_painted_snipe_Prasanna_Mamidala.jpg",
+    "w": 2048,
+    "h": 1152,
+    "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Greater_painted_snipe_Prasanna_Mamidala.jpg/960px-Greater_painted_snipe_Prasanna_Mamidala.jpg 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Greater_painted_snipe_Prasanna_Mamidala.jpg/1280px-Greater_painted_snipe_Prasanna_Mamidala.jpg 1280w, https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Greater_painted_snipe_Prasanna_Mamidala.jpg/1920px-Greater_painted_snipe_Prasanna_Mamidala.jpg 1920w, https://upload.wikimedia.org/wikipedia/commons/0/0f/Greater_painted_snipe_Prasanna_Mamidala.jpg 2048w"
+   }
+  },
+  "sound": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/316935478",
+   "attribution": "(c) metalquip, some rights reserved (CC BY-NC)",
+   "license": "CC BY NC",
+   "date": "2020-07-28",
+   "place": "Gondwara , Raipur, Chhattisgarh, India",
+   "scope": "india",
+   "file": "greater-painted-snipe.wav",
+   "audio": {
+    "url": "https://static.inaturalist.org/sounds/1649945.wav?1758970165",
+    "type": "audio/x-wav"
+   }
+  },
+  "journey": null
+ },
+ {
+  "slug": "black-winged-kite",
+  "common": "Black-winged Kite",
+  "scientific": "Elanus caeruleus",
+  "family": "Accipitridae · hawks & eagles",
+  "status": "resident",
+  "statusLabel": "Resident",
+  "habitats": [
+   "fields",
+   "sky"
+  ],
+  "diet": "Rodents and large insects, caught after hovering like a kestrel.",
+  "fieldMarks": [
+   "Pale grey and white",
+   "Black shoulder patches",
+   "Ruby-red eyes (orange in young birds)"
+  ],
+  "story": "A ghost-pale raptor of open country that hangs in the wind, then drops onto grass with its wings raised.",
+  "siteNote": "The photographer watched this juvenile hover for 10–15 seconds before diving — and missing — again and again (Commons, August 2020).",
+  "focus": [
+   50,
+   45
+  ],
+  "index": 30,
+  "statusBasis": "regional, general",
+  "iucn": "LC",
+  "inat": {
+   "count": 5,
+   "months": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  "photo": {
+   "source": "Wikimedia Commons",
+   "title": "File:Black-winged Kite, immature, Manjira, Telangana, India (50191078178).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Black-winged_Kite,_immature,_Manjira,_Telangana,_India_(50191078178).jpg",
+   "author": "Hari K Patibanda",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2020-08-03",
+   "caption": "Black-winged Kite, Manjira, Telangana, India. A juvenile, judging by its reddish / orangish eyes, it was eyeing a prey for a while. Then it flew above the prey and hovered for around 10-15 seconds before diving for a catch. But it missed. And again and again before flying off to a perch for rest. Th",
+   "atManjeera": true,
+   "img": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Black-winged_Kite%2C_immature%2C_Manjira%2C_Telangana%2C_India_%2850191078178%29.jpg",
+    "medium": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Black-winged_Kite%2C_immature%2C_Manjira%2C_Telangana%2C_India_%2850191078178%29.jpg/960px-Black-winged_Kite%2C_immature%2C_Manjira%2C_Telangana%2C_India_%2850191078178%29.jpg",
+    "w": 2506,
+    "h": 1671,
+    "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Black-winged_Kite%2C_immature%2C_Manjira%2C_Telangana%2C_India_%2850191078178%29.jpg/960px-Black-winged_Kite%2C_immature%2C_Manjira%2C_Telangana%2C_India_%2850191078178%29.jpg 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Black-winged_Kite%2C_immature%2C_Manjira%2C_Telangana%2C_India_%2850191078178%29.jpg/1280px-Black-winged_Kite%2C_immature%2C_Manjira%2C_Telangana%2C_India_%2850191078178%29.jpg 1280w, https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Black-winged_Kite%2C_immature%2C_Manjira%2C_Telangana%2C_India_%2850191078178%29.jpg/1920px-Black-winged_Kite%2C_immature%2C_Manjira%2C_Telangana%2C_India_%2850191078178%29.jpg 1920w, https://upload.wikimedia.org/wikipedia/commons/a/a4/Black-winged_Kite%2C_immature%2C_Manjira%2C_Telangana%2C_India_%2850191078178%29.jpg 2506w"
+   }
+  },
+  "sound": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/250017166",
+   "attribution": "(c) Marion Maclean, some rights reserved (CC BY-NC)",
+   "license": "CC BY NC",
+   "date": "2021-01-20",
+   "place": "Cape Winelands, ZA-WC, ZA",
+   "scope": "global",
+   "file": "black-winged-kite.mp3",
+   "audio": {
+    "url": "https://static.inaturalist.org/sounds/1242286.mp3?1730475754",
+    "type": "audio/mpeg"
+   }
+  },
+  "journey": null
+ },
+ {
+  "slug": "chestnut-tailed-starling",
+  "common": "Chestnut-tailed Starling",
+  "scientific": "Sturnia malabarica",
+  "family": "Sturnidae · starlings",
+  "status": "local",
+  "statusLabel": "Local mover",
+  "habitats": [
+   "fields"
+  ],
+  "diet": "Nectar, fruit and insects, often in flowering trees.",
+  "fieldMarks": [
+   "Pale silvery-grey head",
+   "Rufous underparts",
+   "Chestnut sides to the tail"
+  ],
+  "story": "A restless, chattering starling that moves around the country following flowering trees.",
+  "siteNote": "The photographer counted 30–40 Brahminy and Chestnut-tailed Starlings together at the sanctuary in July 2020 (Commons).",
+  "ebirdIconic": "8.7× more frequent than the regional average",
+  "focus": [
+   50,
+   45
+  ],
+  "index": 31,
+  "statusBasis": "regional, general",
+  "iucn": "LC",
+  "inat": {
+   "count": 2,
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0
+   ]
+  },
+  "photo": {
+   "source": "Wikimedia Commons",
+   "title": "File:A Chestnut Tailed Starling (50199761277).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:A_Chestnut_Tailed_Starling_(50199761277).jpg",
+   "author": "Hari K Patibanda",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2020-07-30",
+   "caption": "Chestnut-tailed Starling, juvenile, Manjira Wildlife Sanctuary, Hyderabad. There were more than 30-40 Starlings, Brahminy and Chestnut-tailed playing together. They were all resting on a large tree and fighting for premium space I guess. Interesting to watch.",
+   "atManjeera": true,
+   "img": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/A_Chestnut_Tailed_Starling_%2850199761277%29.jpg",
+    "medium": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/A_Chestnut_Tailed_Starling_%2850199761277%29.jpg/960px-A_Chestnut_Tailed_Starling_%2850199761277%29.jpg",
+    "w": 2518,
+    "h": 1679,
+    "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/A_Chestnut_Tailed_Starling_%2850199761277%29.jpg/960px-A_Chestnut_Tailed_Starling_%2850199761277%29.jpg 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/A_Chestnut_Tailed_Starling_%2850199761277%29.jpg/1280px-A_Chestnut_Tailed_Starling_%2850199761277%29.jpg 1280w, https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/A_Chestnut_Tailed_Starling_%2850199761277%29.jpg/1920px-A_Chestnut_Tailed_Starling_%2850199761277%29.jpg 1920w, https://upload.wikimedia.org/wikipedia/commons/a/a3/A_Chestnut_Tailed_Starling_%2850199761277%29.jpg 2518w"
+   }
+  },
+  "sound": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/107752044",
+   "attribution": "(c) Hong, some rights reserved (CC BY-NC)",
+   "license": "CC BY NC",
+   "date": "2022-03-02",
+   "place": "中山東路, 四湖鄉, TW",
+   "scope": "global",
+   "file": "chestnut-tailed-starling.m4a",
+   "audio": {
+    "url": "https://static.inaturalist.org/sounds/364142.m4a?1646208169",
+    "type": "audio/mp4"
+   }
+  },
+  "journey": null
+ },
+ {
+  "slug": "red-avadavat",
+  "common": "Red Avadavat",
+  "scientific": "Amandava amandava",
+  "family": "Estrildidae · munias & waxbills",
+  "status": "resident",
+  "statusLabel": "Resident",
+  "habitats": [
+   "fields",
+   "marsh"
+  ],
+  "diet": "Small grass seeds.",
+  "fieldMarks": [
+   "Breeding male: crimson, dotted with white spots",
+   "Female: brown with a red rump and bill",
+   "Tiny, travels in flocks"
+  ],
+  "story": "The 'strawberry finch'. Its breeding plumage, crimson scattered with white spots, is one of the most striking in Indian grasslands.",
+  "siteNote": "Family groups photographed repeatedly at the sanctuary in 2020 (Commons, Hari K Patibanda).",
+  "focus": [
+   50,
+   50
+  ],
+  "index": 32,
+  "statusBasis": "regional, general",
+  "iucn": "LC",
+  "inat": {
+   "count": 17,
+   "months": [
+    1,
+    2,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    6,
+    7
+   ]
+  },
+  "photo": {
+   "source": "Wikimedia Commons",
+   "title": "File:Red Avadavat at Manjira, Telangana, India (50199766852).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Red_Avadavat_at_Manjira,_Telangana,_India_(50199766852).jpg",
+   "author": "Hari K Patibanda",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2020-08-01",
+   "caption": "Another day, another family of Red Avadavats Amandava amandava at Manjira Wildlife Sanctuary. Many matured and bright pink in colour indicating prime breeding readiness. As always, a delight to watch these super colourful cute birds. They are always seen in flocks, so sight one, see many. Many thank",
+   "atManjeera": true,
+   "img": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Red_Avadavat_at_Manjira%2C_Telangana%2C_India_%2850199766852%29.jpg",
+    "medium": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Red_Avadavat_at_Manjira%2C_Telangana%2C_India_%2850199766852%29.jpg/960px-Red_Avadavat_at_Manjira%2C_Telangana%2C_India_%2850199766852%29.jpg",
+    "w": 2503,
+    "h": 1669,
+    "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Red_Avadavat_at_Manjira%2C_Telangana%2C_India_%2850199766852%29.jpg/960px-Red_Avadavat_at_Manjira%2C_Telangana%2C_India_%2850199766852%29.jpg 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Red_Avadavat_at_Manjira%2C_Telangana%2C_India_%2850199766852%29.jpg/1280px-Red_Avadavat_at_Manjira%2C_Telangana%2C_India_%2850199766852%29.jpg 1280w, https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Red_Avadavat_at_Manjira%2C_Telangana%2C_India_%2850199766852%29.jpg/1920px-Red_Avadavat_at_Manjira%2C_Telangana%2C_India_%2850199766852%29.jpg 1920w, https://upload.wikimedia.org/wikipedia/commons/5/53/Red_Avadavat_at_Manjira%2C_Telangana%2C_India_%2850199766852%29.jpg 2503w"
+   }
+  },
+  "sound": null,
+  "journey": null
+ },
+ {
+  "slug": "tricolored-munia",
+  "common": "Tricolored Munia",
+  "scientific": "Lonchura malacca",
+  "family": "Estrildidae · munias & waxbills",
+  "status": "resident",
+  "statusLabel": "Resident",
+  "habitats": [
+   "marsh",
+   "fields"
+  ],
+  "diet": "Seeds of grasses and paddy.",
+  "fieldMarks": [
+   "Black head",
+   "Chestnut back",
+   "White underparts with a black belly patch",
+   "Silver-blue conical bill"
+  ],
+  "story": "Also called the Black-headed Munia. Flocks wheel between reeds and ripening fields.",
+  "siteNote": "The photographer saw more than 100 along a single bund road at the sanctuary (Commons, August 2020).",
+  "focus": [
+   50,
+   50
+  ],
+  "index": 33,
+  "statusBasis": "regional, general",
+  "iucn": "LC",
+  "inat": {
+   "count": 28,
+   "months": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    7,
+    0,
+    5,
+    2,
+    0,
+    4,
+    9
+   ]
+  },
+  "photo": {
+   "source": "Wikimedia Commons",
+   "title": "File:A Tri Colored Finch Black Headed Finch on a Beautiful Perch (50176887257).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:A_Tri_Colored_Finch_Black_Headed_Finch_on_a_Beautiful_Perch_(50176887257).jpg",
+   "author": "Hari K Patibanda",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2020-08-01",
+   "caption": "On the earlier trip, I wasn't satisfied with the pictures of this bird and ended up going again today. And boy, we saw more than 50 of them. After close to 200 shots I had enough. These birds are social and always fly, rest, play in groups. If one is sighted, expect a lot more around. Many thanks in",
+   "atManjeera": true,
+   "img": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/A_Tri_Colored_Finch_Black_Headed_Finch_on_a_Beautiful_Perch_%2850176887257%29.jpg",
+    "medium": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/A_Tri_Colored_Finch_Black_Headed_Finch_on_a_Beautiful_Perch_%2850176887257%29.jpg/960px-A_Tri_Colored_Finch_Black_Headed_Finch_on_a_Beautiful_Perch_%2850176887257%29.jpg",
+    "w": 2631,
+    "h": 1754,
+    "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/A_Tri_Colored_Finch_Black_Headed_Finch_on_a_Beautiful_Perch_%2850176887257%29.jpg/960px-A_Tri_Colored_Finch_Black_Headed_Finch_on_a_Beautiful_Perch_%2850176887257%29.jpg 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/A_Tri_Colored_Finch_Black_Headed_Finch_on_a_Beautiful_Perch_%2850176887257%29.jpg/1280px-A_Tri_Colored_Finch_Black_Headed_Finch_on_a_Beautiful_Perch_%2850176887257%29.jpg 1280w, https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/A_Tri_Colored_Finch_Black_Headed_Finch_on_a_Beautiful_Perch_%2850176887257%29.jpg/1920px-A_Tri_Colored_Finch_Black_Headed_Finch_on_a_Beautiful_Perch_%2850176887257%29.jpg 1920w, https://upload.wikimedia.org/wikipedia/commons/4/42/A_Tri_Colored_Finch_Black_Headed_Finch_on_a_Beautiful_Perch_%2850176887257%29.jpg 2631w"
+   }
+  },
+  "sound": null,
+  "journey": null
+ },
+ {
+  "slug": "grey-bellied-cuckoo",
+  "common": "Grey-bellied Cuckoo",
+  "scientific": "Cacomantis passerinus",
+  "family": "Cuculidae · cuckoos",
+  "status": "monsoon",
+  "statusLabel": "Seasonal; most local records in the monsoon",
+  "statusSource": "iNaturalist months (this dataset)",
+  "habitats": [
+   "fields"
+  ],
+  "diet": "Caterpillars and other insects.",
+  "fieldMarks": [
+   "Adult: plain ash-grey with a white vent",
+   "A rufous, barred 'hepatic' female form",
+   "Plaintive, rising whistled call"
+  ],
+  "story": "A small brood-parasitic cuckoo, usually found by its rising whistled call long before it is seen.",
+  "ebirdIconic": "13× more frequent than the regional average",
+  "focus": [
+   50,
+   45
+  ],
+  "index": 34,
+  "statusBasis": "per iNaturalist months (this dataset)",
+  "iucn": "LC",
+  "inat": {
+   "count": 9,
+   "months": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    6,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  },
+  "photo": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/121428458",
+   "author": "surabhi_srivastava_gaur",
+   "attribution": "(c) Surabhi Srivastava, some rights reserved (CC BY)",
+   "license": "CC BY",
+   "date": "2022-06-12",
+   "place": "Manjeera Dam, raod, Sangareddy, Telangana 502001, India",
+   "atManjeera": true,
+   "img": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205474458/original.jpeg",
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/205474458/large.jpeg",
+    "w": 2048,
+    "h": 1970,
+    "srcset": "https://inaturalist-open-data.s3.amazonaws.com/photos/205474458/medium.jpeg 500w, https://inaturalist-open-data.s3.amazonaws.com/photos/205474458/large.jpeg 1024w, https://inaturalist-open-data.s3.amazonaws.com/photos/205474458/original.jpeg 2048w"
+   }
+  },
+  "sound": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/364603793",
+   "attribution": "(c) Kapish Garg, some rights reserved (CC BY-NC)",
+   "license": "CC BY NC",
+   "date": "2026-05-24",
+   "place": "CPGR+GJP, Rachhehra, Himachal Pradesh 174021, India",
+   "scope": "india",
+   "file": "grey-bellied-cuckoo.wav",
+   "audio": {
+    "url": "https://static.inaturalist.org/sounds/1974880.wav?1779615197",
+    "type": "audio/x-wav"
+   }
+  },
+  "journey": null
+ },
+ {
+  "slug": "brahminy-kite",
+  "common": "Brahminy Kite",
+  "scientific": "Haliastur indus",
+  "family": "Accipitridae · hawks & eagles",
+  "status": "resident",
+  "statusLabel": "Resident",
+  "habitats": [
+   "open-water",
+   "sky"
+  ],
+  "diet": "Fish and frogs snatched from the surface, plus carrion and scraps.",
+  "fieldMarks": [
+   "Rich chestnut body",
+   "White head and breast",
+   "Rounded tail"
+  ],
+  "story": "A kite of rivers and reservoirs, revered in India as an emblem of Garuda.",
+  "ebirdIconic": "7.6× more frequent than the regional average",
+  "focus": [
+   40,
+   50
+  ],
+  "index": 35,
+  "statusBasis": "regional, general",
+  "iucn": "LC",
+  "inat": {
+   "count": 7,
+   "months": [
+    0,
+    0,
+    2,
+    0,
+    1,
+    2,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  "photo": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/414072527",
+   "author": "thulasiram1172",
+   "attribution": "(c) thulasiram1172, some rights reserved (CC BY-NC)",
+   "license": "CC BY NC",
+   "date": "2026-10-20",
+   "place": "Kalabgoor, Telangana 502294, India",
+   "atManjeera": true,
+   "img": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/762202893/original.jpg",
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/762202893/large.jpg",
+    "w": 2048,
+    "h": 1637,
+    "srcset": "https://inaturalist-open-data.s3.amazonaws.com/photos/762202893/medium.jpg 500w, https://inaturalist-open-data.s3.amazonaws.com/photos/762202893/large.jpg 1024w, https://inaturalist-open-data.s3.amazonaws.com/photos/762202893/original.jpg 2048w"
+   }
+  },
+  "sound": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/239353964",
+   "attribution": "(c) Mayukh Hajra, some rights reserved (CC BY-NC)",
+   "license": "CC BY NC",
+   "date": "2024-09-02",
+   "place": "G39V+3RJ, Rambha, Odisha 761028, India",
+   "scope": "india",
+   "file": "brahminy-kite.mp3",
+   "audio": {
+    "url": "https://static.inaturalist.org/sounds/1191519.mpga?1725265762",
+    "type": "audio/mpeg"
+   }
+  },
+  "journey": null
+ },
+ {
+  "slug": "common-snipe",
+  "common": "Common Snipe",
+  "scientific": "Gallinago gallinago",
+  "family": "Scolopacidae · sandpipers",
+  "status": "winter",
+  "statusLabel": "Winter visitor",
+  "habitats": [
+   "marsh",
+   "shore"
+  ],
+  "diet": "Worms and larvae, found by probing deep into mud with a sensitive bill tip.",
+  "fieldMarks": [
+   "Cryptic brown with bold head stripes",
+   "Very long, straight bill",
+   "Explodes away in a zig-zag escape flight"
+  ],
+  "story": "Hard to spot even when it is right in front of you. Look closely at the photograph.",
+  "ebirdIconic": "12× more frequent than the regional average",
+  "focus": [
+   50,
+   50
+  ],
+  "index": 36,
+  "statusBasis": "regional, general",
+  "iucn": "LC",
+  "inat": {
+   "count": 3,
+   "months": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    0
+   ]
+  },
+  "photo": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/142716200",
+   "author": "bomby_garu",
+   "attribution": "(c) bomby_garu, some rights reserved (CC BY-NC)",
+   "license": "CC BY NC",
+   "date": "2022-11-21",
+   "place": "Telangana, India",
+   "atManjeera": true,
+   "img": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244727088/original.jpeg",
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/244727088/large.jpeg",
+    "w": 2048,
+    "h": 1365,
+    "srcset": "https://inaturalist-open-data.s3.amazonaws.com/photos/244727088/medium.jpeg 500w, https://inaturalist-open-data.s3.amazonaws.com/photos/244727088/large.jpeg 1024w, https://inaturalist-open-data.s3.amazonaws.com/photos/244727088/original.jpeg 2048w"
+   }
+  },
+  "sound": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/219678438",
+   "attribution": "(c) Sam Darmstadt, some rights reserved (CC BY-NC)",
+   "license": "CC BY NC",
+   "date": "2024-05-30",
+   "place": "St Paul, AK, USA",
+   "scope": "global",
+   "file": "common-snipe.wav",
+   "audio": {
+    "url": "https://static.inaturalist.org/sounds/1073434.wav?1717315186",
+    "type": "audio/x-wav"
+   }
+  },
+  "journey": null
+ },
+ {
+  "slug": "garganey",
+  "common": "Garganey",
+  "scientific": "Spatula querquedula",
+  "family": "Anatidae · ducks & geese",
+  "status": "winter",
+  "statusLabel": "Winter visitor",
+  "habitats": [
+   "marsh",
+   "shore"
+  ],
+  "diet": "Seeds, plants, insects and larvae — dabbling, not diving.",
+  "fieldMarks": [
+   "Male: bold white crescent sweeping back from the eye",
+   "Female: striped face, pale spot at the bill base",
+   "Pale blue-grey forewing in flight"
+  ],
+  "story": "A small dabbling duck that winters in large numbers on Indian wetlands after breeding across Eurasia.",
+  "focus": [
+   50,
+   60
+  ],
+  "index": 37,
+  "statusBasis": "regional, general",
+  "iucn": "LC",
+  "inat": {
+   "count": 6,
+   "months": [
+    0,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  },
+  "photo": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/319567026",
+   "author": "chitrashanker",
+   "attribution": "(c) Chitra Shanker, some rights reserved (CC BY-NC)",
+   "license": "CC BY NC",
+   "date": "2022-12-17",
+   "place": "M32C+GRR Manjeera wild life sanctuary, Crocodile Breeding Rd, Telangana 502294, India",
+   "atManjeera": true,
+   "img": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/577680141/original.jpg",
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/577680141/large.jpg",
+    "w": 2048,
+    "h": 1367,
+    "srcset": "https://inaturalist-open-data.s3.amazonaws.com/photos/577680141/medium.jpg 500w, https://inaturalist-open-data.s3.amazonaws.com/photos/577680141/large.jpg 1024w, https://inaturalist-open-data.s3.amazonaws.com/photos/577680141/original.jpg 2048w"
+   }
+  },
+  "sound": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/337315983",
+   "attribution": "(c) Lennart Hudel, some rights reserved (CC BY)",
+   "license": "CC BY",
+   "date": "2025-04-05",
+   "place": "30880 Laatzen, Deutschland",
+   "scope": "global",
+   "file": "garganey.mp3",
+   "audio": {
+    "url": "https://static.inaturalist.org/sounds/1757952.mp3?1770207445",
+    "type": "audio/mpeg"
+   }
+  },
+  "journey": {
+   "breeds": "Marshes across Europe and Siberia",
+   "origin": {
+    "lat": 55,
+    "lon": 68
+   },
+   "line": "A small dabbling duck that crosses continents to reach Indian wetlands."
+  }
+ },
+ {
+  "slug": "little-cormorant",
+  "common": "Little Cormorant",
+  "scientific": "Microcarbo niger",
+  "family": "Phalacrocoracidae · cormorants",
+  "status": "resident",
+  "statusLabel": "Resident",
+  "habitats": [
+   "open-water"
+  ],
+  "diet": "Small fish, chased down underwater.",
+  "fieldMarks": [
+   "Small and all black",
+   "Short, stubby bill",
+   "Often perches with wings spread to dry"
+  ],
+  "story": "Fishes in loose packs, then hangs its wings out to dry on stumps and snags.",
+  "focus": [
+   40,
+   50
+  ],
+  "index": 38,
+  "statusBasis": "regional, general",
+  "iucn": "LC",
+  "inat": {
+   "count": 9,
+   "months": [
+    2,
+    2,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    2
+   ]
+  },
+  "photo": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/265522281",
+   "author": "surabhi_srivastava_gaur",
+   "attribution": "(c) Surabhi Srivastava, some rights reserved (CC BY)",
+   "license": "CC BY",
+   "date": "2025-03-16",
+   "place": "Manjeera Reservoir, Telangana",
+   "atManjeera": true,
+   "img": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/476948879/original.jpeg",
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/476948879/large.jpeg",
+    "w": 2048,
+    "h": 1536,
+    "srcset": "https://inaturalist-open-data.s3.amazonaws.com/photos/476948879/medium.jpeg 500w, https://inaturalist-open-data.s3.amazonaws.com/photos/476948879/large.jpeg 1024w, https://inaturalist-open-data.s3.amazonaws.com/photos/476948879/original.jpeg 2048w"
+   }
+  },
+  "sound": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/277284300",
+   "attribution": "(c) Ashwin A, some rights reserved (CC BY)",
+   "license": "CC BY",
+   "date": "2025-05-01",
+   "place": "Thrissur",
+   "scope": "india",
+   "file": "little-cormorant.wav",
+   "audio": {
+    "url": "https://static.inaturalist.org/sounds/1430599.wav?1746083064",
+    "type": "audio/x-wav"
+   }
+  },
+  "journey": null
+ },
+ {
+  "slug": "great-stone-curlew",
+  "common": "Great Stone-curlew",
+  "scientific": "Esacus recurvirostris",
+  "family": "Burhinidae · thick-knees",
+  "status": "resident",
+  "statusLabel": "Resident",
+  "habitats": [
+   "shore"
+  ],
+  "diet": "Crabs, insects and other small animals, mostly at dusk and through the night.",
+  "fieldMarks": [
+   "Huge yellow eyes",
+   "Thick, slightly upturned black-and-yellow bill",
+   "Bold black-and-white face"
+  ],
+  "story": "A large, wary shorebird of rocky river beds and sandbars. Its outsized eyes are built for hunting at night.",
+  "focus": [
+   55,
+   50
+  ],
+  "index": 39,
+  "statusBasis": "regional, general",
+  "iucn": "NT",
+  "inat": {
+   "count": 2,
+   "months": [
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "photo": {
+   "source": "iNaturalist",
+   "page": "https://www.inaturalist.org/observations/107178567",
+   "author": "surabhi_srivastava_gaur",
+   "attribution": "(c) Surabhi Srivastava, some rights reserved (CC BY)",
+   "license": "CC BY",
+   "date": "2022-02-20",
+   "place": "Medak, IN-TG, IN",
+   "atManjeera": true,
+   "img": {
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180207718/original.jpeg",
+    "medium": "https://inaturalist-open-data.s3.amazonaws.com/photos/180207718/large.jpeg",
+    "w": 1193,
+    "h": 860,
+    "srcset": "https://inaturalist-open-data.s3.amazonaws.com/photos/180207718/medium.jpeg 500w, https://inaturalist-open-data.s3.amazonaws.com/photos/180207718/large.jpeg 1024w, https://inaturalist-open-data.s3.amazonaws.com/photos/180207718/original.jpeg 1193w"
+   }
+  },
+  "sound": null,
+  "journey": null
+ }
+]

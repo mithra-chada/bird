@@ -1,0 +1,10 @@
+.card { display: flex; flex-direction: column; gap: 14px; }
+.ph { position: relative; aspect-ratio: 4 / 5; overflow: hidden; border-radius: var(--r-md); background: var(--sand-2); }
+.lg .ph { aspect-ratio: 3 / 4; }
+.ph img { width: 100%; height: 100%; object-fit: cover; transition: transform 1100ms var(--ease-out); }
+.card:hover .ph img { transform: scale(1.05); }
+.status { position: absolute; left: 12px; top: 12px; }
+.body { display: grid; gap: 2px; padding-inline: 2px; }
+.name { transition: color var(--t) var(--ease); }
+.card:hover .name { color: var(--teal); }
+.sci { font-style: italic; color: var(--muted); font-size: 14px; }

@@ -1,0 +1,16 @@
+.wrap { overflow-x: auto; }
+.table { width: 100%; min-width: 760px; border-collapse: collapse; }
+.table th, .table td { text-align: center; padding: 0; height: 48px; }
+.table tbody th { text-align: left; font-weight: 400; font-family: var(--font-serif); font-size: 1.12rem; padding-right: 16px; white-space: nowrap; }
+.table tbody th a:hover { color: var(--teal); }
+.table tbody tr { border-top: 1px solid var(--line); transition: opacity var(--t) var(--ease); }
+.dim { opacity: 0.2; }
+.dot { display: inline-block; border-radius: 50%; vertical-align: middle; transition: transform var(--t) var(--ease); }
+.table tbody tr:hover .dot { transform: scale(1.15); }
+.colOn { background: rgba(165, 118, 59, 0.08); }
+.mBtn { background: none; border: 0; cursor: pointer; font-size: 12px; font-weight: 500; letter-spacing: 0.06em; padding: 7px 8px; border-radius: 999px; color: var(--muted); transition: background var(--t), color var(--t), transform 160ms var(--ease); }
+.cool { color: var(--reed); }
+.mOn { background: var(--ink); color: var(--cream); }
+.stCol { font-size: 12px; text-align: right !important; white-space: nowrap; padding-left: 12px !important; color: var(--muted); font-weight: 400; }
+.legend { list-style: none; padding: 0; margin: 20px 0 0; display: flex; flex-wrap: wrap; gap: 20px; font-size: 14px; color: var(--ink-2); }
+.legend i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 8px; vertical-align: 0; }

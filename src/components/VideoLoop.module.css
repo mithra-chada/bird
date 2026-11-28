@@ -1,0 +1,9 @@
+.box { position: relative; overflow: hidden; border-radius: var(--r-lg); background: var(--sand-2); aspect-ratio: 16 / 10; isolation: isolate; }
+.fill { position: absolute; inset: 0; overflow: hidden; }
+.video { width: 100%; height: 100%; object-fit: cover; display: block; }
+.play {
+  position: absolute; right: 16px; bottom: 16px; width: 48px; height: 48px; border-radius: 50%; border: 0;
+  background: rgba(247, 243, 234, 0.92); color: var(--ink); cursor: pointer; font-size: 13px;
+  transition: transform 160ms var(--ease), background var(--t) var(--ease);
+}
+.play:hover { background: #fff; }

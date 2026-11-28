@@ -1,0 +1,424 @@
+[
+ {
+  "id": "egrets-wetland",
+  "caption": "Egrets lifting off a wetland pond",
+  "place": "Location not stated",
+  "species": null,
+  "seconds": 0,
+  "poster": "/media/video/egrets-wetland-poster.jpg",
+  "author": "Tom Fisk",
+  "license": "Pexels License",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "page": "https://www.pexels.com/video/flock-of-egrets-in-pond-5863575/",
+  "file": "Pexels video 5863575",
+  "source": "Pexels",
+  "orientation": "h",
+  "primary": false,
+  "sources": [
+   {
+    "w": 3840,
+    "src": "/media/video/egrets-wetland-3840.mp4"
+   },
+   {
+    "w": 2560,
+    "src": "/media/video/egrets-wetland-2560.mp4"
+   },
+   {
+    "w": 1280,
+    "src": "/media/video/egrets-wetland-1280.mp4"
+   }
+  ]
+ },
+ {
+  "id": "flock-hokersar",
+  "caption": "A flock over the Hokersar wetland at sunrise",
+  "place": "Hokersar wetland, Kashmir, India",
+  "species": null,
+  "seconds": 0,
+  "poster": "/media/video/flock-hokersar-poster.jpg",
+  "author": "Imad Clicks",
+  "license": "Pexels License",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "page": "https://www.pexels.com/video/a-flock-of-birds-flying-over-the-hokersar-wetland-15046621/",
+  "file": "Pexels video 15046621",
+  "source": "Pexels",
+  "orientation": "h",
+  "primary": false,
+  "sources": [
+   {
+    "w": 2560,
+    "src": "/media/video/flock-hokersar-2560.mp4"
+   },
+   {
+    "w": 1280,
+    "src": "/media/video/flock-hokersar-1280.mp4"
+   }
+  ]
+ },
+ {
+  "id": "flock-foggy",
+  "caption": "A flock over a foggy wetland",
+  "place": "Location not stated",
+  "species": null,
+  "seconds": 0,
+  "poster": "/media/video/flock-foggy-poster.jpg",
+  "author": "Imad Clicks",
+  "license": "Pexels License",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "page": "https://www.pexels.com/video/drone-video-of-a-flock-of-birds-flying-over-a-body-of-water-15046625/",
+  "file": "Pexels video 15046625",
+  "source": "Pexels",
+  "orientation": "h",
+  "primary": false,
+  "sources": [
+   {
+    "w": 3840,
+    "src": "/media/video/flock-foggy-3840.mp4"
+   },
+   {
+    "w": 2560,
+    "src": "/media/video/flock-foggy-2560.mp4"
+   },
+   {
+    "w": 1280,
+    "src": "/media/video/flock-foggy-1280.mp4"
+   }
+  ]
+ },
+ {
+  "id": "painted-stork-sultanpur",
+  "caption": "Painted Stork on a wetland bank",
+  "place": "Sultanpur National Park, Haryana, India",
+  "species": "painted-stork",
+  "seconds": 0,
+  "poster": "/media/video/painted-stork-sultanpur-poster.jpg",
+  "author": "In Old News LLC",
+  "license": "Pexels License",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "page": "https://www.pexels.com/video/painted-stork-at-sultanpur-national-park-35733102/",
+  "file": "Pexels video 35733102",
+  "source": "Pexels",
+  "orientation": "h",
+  "primary": true,
+  "sources": [
+   {
+    "w": 3840,
+    "src": "/media/video/painted-stork-sultanpur-3840.mp4"
+   },
+   {
+    "w": 2560,
+    "src": "/media/video/painted-stork-sultanpur-2560.mp4"
+   },
+   {
+    "w": 1280,
+    "src": "/media/video/painted-stork-sultanpur-1280.mp4"
+   }
+  ]
+ },
+ {
+  "id": "painted-storks-nesting",
+  "caption": "Painted Storks at the nest",
+  "place": "Sultanpur National Park, Haryana, India",
+  "species": "painted-stork",
+  "seconds": 0,
+  "poster": "/media/video/painted-storks-nesting-poster.jpg",
+  "author": "In Old News LLC",
+  "license": "Pexels License",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "page": "https://www.pexels.com/video/painted-storks-nesting-in-sultanpur-national-park-35733103/",
+  "file": "Pexels video 35733103",
+  "source": "Pexels",
+  "orientation": "h",
+  "primary": false,
+  "sources": [
+   {
+    "w": 3840,
+    "src": "/media/video/painted-storks-nesting-3840.mp4"
+   },
+   {
+    "w": 2560,
+    "src": "/media/video/painted-storks-nesting-2560.mp4"
+   },
+   {
+    "w": 1280,
+    "src": "/media/video/painted-storks-nesting-1280.mp4"
+   }
+  ]
+ },
+ {
+  "id": "glossy-ibis",
+  "caption": "Ibis feeding in grassland, identified as a Glossy Ibis by the filmmaker",
+  "place": "Location not stated",
+  "species": "glossy-ibis",
+  "seconds": 0,
+  "poster": "/media/video/glossy-ibis-poster.jpg",
+  "author": "Luz Calor Som",
+  "license": "Pexels License",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "page": "https://www.pexels.com/video/glossy-ibis-feeding-in-green-grassland-38308497/",
+  "file": "Pexels video 38308497",
+  "source": "Pexels",
+  "orientation": "h",
+  "primary": true,
+  "sources": [
+   {
+    "w": 3840,
+    "src": "/media/video/glossy-ibis-3840.mp4"
+   },
+   {
+    "w": 2560,
+    "src": "/media/video/glossy-ibis-2560.mp4"
+   },
+   {
+    "w": 1280,
+    "src": "/media/video/glossy-ibis-1280.mp4"
+   }
+  ]
+ },
+ {
+  "id": "painted-storks-preening",
+  "caption": "Painted Storks preening on a fallen tree",
+  "place": "Location not stated",
+  "species": "painted-stork",
+  "seconds": 0,
+  "poster": "/media/video/painted-storks-preening-poster.jpg",
+  "author": "Gaurav Budhiraja",
+  "license": "Pexels License",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "page": "https://www.pexels.com/video/a-mustering-of-painted-storks-preening-on-a-fallen-tree-15611746/",
+  "file": "Pexels video 15611746",
+  "source": "Pexels",
+  "orientation": "h",
+  "primary": false,
+  "sources": [
+   {
+    "w": 1920,
+    "src": "/media/video/painted-storks-preening-1920.mp4"
+   },
+   {
+    "w": 1280,
+    "src": "/media/video/painted-storks-preening-1280.mp4"
+   }
+  ]
+ },
+ {
+  "id": "stilt-wading",
+  "caption": "Black-winged Stilt wading",
+  "place": "Location not stated",
+  "species": "black-winged-stilt",
+  "seconds": 0,
+  "poster": "/media/video/stilt-wading-poster.jpg",
+  "author": "Tony Flanagan",
+  "license": "Pexels License",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "page": "https://www.pexels.com/video/black-winged-stilt-18751105/",
+  "file": "Pexels video 18751105",
+  "source": "Pexels",
+  "orientation": "h",
+  "primary": true,
+  "sources": [
+   {
+    "w": 1920,
+    "src": "/media/video/stilt-wading-1920.mp4"
+   },
+   {
+    "w": 1280,
+    "src": "/media/video/stilt-wading-1280.mp4"
+   }
+  ]
+ },
+ {
+  "id": "pied-kingfisher-kruger",
+  "caption": "Pied Kingfisher above open water",
+  "place": "Kruger National Park, South Africa",
+  "species": "pied-kingfisher",
+  "seconds": 0,
+  "poster": "/media/video/pied-kingfisher-kruger-poster.jpg",
+  "author": "Johnny Tilly",
+  "license": "Pexels License",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "page": "https://www.pexels.com/video/pied-kingfisher-perched-by-african-waterway-29982981/",
+  "file": "Pexels video 29982981",
+  "source": "Pexels",
+  "orientation": "h",
+  "primary": true,
+  "sources": [
+   {
+    "w": 1920,
+    "src": "/media/video/pied-kingfisher-kruger-1920.mp4"
+   },
+   {
+    "w": 1280,
+    "src": "/media/video/pied-kingfisher-kruger-1280.mp4"
+   }
+  ]
+ },
+ {
+  "id": "wetland-roost",
+  "caption": "Cormorants and egrets roosting over water",
+  "place": "Location not stated",
+  "species": null,
+  "seconds": 0,
+  "poster": "/media/video/wetland-roost-poster.jpg",
+  "author": "Shubham Thakur (Beyond India)",
+  "license": "Pexels License",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "page": "https://www.pexels.com/video/serene-wetland-scene-with-birds-roosting-34657301/",
+  "file": "Pexels video 34657301",
+  "source": "Pexels",
+  "orientation": "h",
+  "primary": false,
+  "sources": [
+   {
+    "w": 1920,
+    "src": "/media/video/wetland-roost-1920.mp4"
+   },
+   {
+    "w": 1280,
+    "src": "/media/video/wetland-roost-1280.mp4"
+   }
+  ]
+ },
+ {
+  "id": "baya-weaver",
+  "caption": "Baya Weaver among reed stems",
+  "place": "Baruipur, West Bengal, India",
+  "species": "baya-weaver",
+  "seconds": 10,
+  "poster": "/media/video/baya-weaver-poster.jpg",
+  "author": "Tisha Mukherjee",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Baya_Weaver_in_Baruipur_September_2025_by_Tisha_Mukherjee.webm",
+  "file": "Baya Weaver in Baruipur September 2025 by Tisha Mukherjee.webm",
+  "source": "Wikimedia Commons",
+  "orientation": "h",
+  "primary": true,
+  "sources": [
+   {
+    "w": 1920,
+    "src": "/media/video/baya-weaver-1920.mp4"
+   },
+   {
+    "w": 1280,
+    "src": "/media/video/baya-weaver-1280.mp4"
+   }
+  ]
+ },
+ {
+  "id": "flock-dawn-v",
+  "caption": "A flock over a lake at dawn",
+  "place": "Location not stated",
+  "species": null,
+  "seconds": 0,
+  "poster": "/media/video/flock-dawn-v-poster.jpg",
+  "author": "Ozan Çelik",
+  "license": "Pexels License",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "page": "https://www.pexels.com/video/flock-of-birds-over-tranquil-lake-at-dawn-36214933/",
+  "file": "Pexels video 36214933",
+  "source": "Pexels",
+  "orientation": "v",
+  "primary": false,
+  "sources": [
+   {
+    "w": 1440,
+    "src": "/media/video/flock-dawn-v-1440.mp4"
+   },
+   {
+    "w": 1080,
+    "src": "/media/video/flock-dawn-v-1080.mp4"
+   },
+   {
+    "w": 720,
+    "src": "/media/video/flock-dawn-v-720.mp4"
+   }
+  ]
+ },
+ {
+  "id": "brahminy-kite-v",
+  "caption": "Brahminy Kite",
+  "place": "Location not stated",
+  "species": "brahminy-kite",
+  "seconds": 0,
+  "poster": "/media/video/brahminy-kite-v-poster.jpg",
+  "author": "Manoo Media",
+  "license": "Pexels License",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "page": "https://www.pexels.com/video/majestic-brahminy-kite-soaring-in-blue-sky-38964881/",
+  "file": "Pexels video 38964881",
+  "source": "Pexels",
+  "orientation": "v",
+  "primary": true,
+  "sources": [
+   {
+    "w": 1440,
+    "src": "/media/video/brahminy-kite-v-1440.mp4"
+   },
+   {
+    "w": 1080,
+    "src": "/media/video/brahminy-kite-v-1080.mp4"
+   },
+   {
+    "w": 720,
+    "src": "/media/video/brahminy-kite-v-720.mp4"
+   }
+  ]
+ },
+ {
+  "id": "wt-kingfisher-v",
+  "caption": "White-throated Kingfisher",
+  "place": "Location not stated",
+  "species": "white-throated-kingfisher",
+  "seconds": 0,
+  "poster": "/media/video/wt-kingfisher-v-poster.jpg",
+  "author": "Shivanshu Singh",
+  "license": "Pexels License",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "page": "https://www.pexels.com/video/white-throated-kingfisher-perched-on-branch-40982941/",
+  "file": "Pexels video 40982941",
+  "source": "Pexels",
+  "orientation": "v",
+  "primary": true,
+  "sources": [
+   {
+    "w": 1440,
+    "src": "/media/video/wt-kingfisher-v-1440.mp4"
+   },
+   {
+    "w": 1080,
+    "src": "/media/video/wt-kingfisher-v-1080.mp4"
+   },
+   {
+    "w": 720,
+    "src": "/media/video/wt-kingfisher-v-720.mp4"
+   }
+  ]
+ },
+ {
+  "id": "flamingos-aerial-v",
+  "caption": "Flamingos from the air",
+  "place": "Location not stated",
+  "species": null,
+  "seconds": 0,
+  "poster": "/media/video/flamingos-aerial-v-poster.jpg",
+  "author": "Uğur Kahraman",
+  "license": "Pexels License",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "page": "https://www.pexels.com/video/aerial-view-of-pink-flamingos-in-formation-39599824/",
+  "file": "Pexels video 39599824",
+  "source": "Pexels",
+  "orientation": "v",
+  "primary": false,
+  "sources": [
+   {
+    "w": 1080,
+    "src": "/media/video/flamingos-aerial-v-1080.mp4"
+   },
+   {
+    "w": 720,
+    "src": "/media/video/flamingos-aerial-v-720.mp4"
+   }
+  ]
+ }
+]

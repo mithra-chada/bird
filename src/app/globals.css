@@ -1,144 +1,155 @@
-@import "tailwindcss";
-@import "tw-animate-css";
-
-@font-face {
-  font-family: "fontGTUltra";
-  src: url("/sites/vantara/fonts/gt_ultra_median_light-s.p.c28f87fb.woff2") format("woff2");
-  font-weight: 300;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "fontSchibsted";
-  src: url("/sites/vantara/fonts/schibsted_grotesk-s.p.fa7e779d.woff2") format("woff2");
-  font-weight: 400 900;
-  font-style: normal;
-  font-display: swap;
-}
-
+/* ==========================================================================
+   Manjira — design system v2
+   Warm cream pages, one deep wetland-teal band colour, a light editorial serif,
+   real photographs and film. No illustration, no texture, no loud colour.
+   ========================================================================== */
 :root {
-  --bg-cream: #fbf8f2;
-  --bg-parchment: #eae0d0;
-  --bg-soft-card: #f5efe4;
-  --bg-forest: #0b2b22;
-  --bg-forest-deep: #061e17;
-  --ink-primary: #1e1916;
-  --ink-body: #171311;
-  --ink-muted: #5e554d;
-  --ink-cream: #fbf8f2;
-  --ink-sand: #d8c8b0;
-  --border-subtle: rgba(30, 25, 22, 0.14);
-  --ease-out-quint: cubic-bezier(0.23, 1, 0.32, 1);
+  --cream: #f7f3ea;
+  --sand: #efe8da;
+  --sand-2: #e5dccb;
+  --ink: #1c201d;
+  --ink-2: #3a3f3a;
+  --muted: #6b6e66;
+  --line: rgba(28, 32, 29, 0.12);
+  --teal: #16302d;
+  --teal-2: #1f3f3b;
+  --on-teal: #efeae0;
+  --on-teal-muted: rgba(239, 234, 224, 0.66);
+  --reed: #a5763b;
+  --reed-soft: #d9c3a0;
+  --water: #3c6a6a;
+
+  --r-lg: 22px;
+  --r-md: 16px;
+  --r-sm: 10px;
+  --max: 1360px;
+  --gutter: clamp(20px, 4.4vw, 64px);
+  --section: clamp(96px, 11vw, 176px);
+  --ease: cubic-bezier(0.32, 0.72, 0, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --t: 260ms;
 }
 
-html {
-  scroll-behavior: smooth;
-  background-color: var(--bg-cream);
-  color: var(--ink-primary);
-}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-stopped { overflow: hidden; }
 
 body {
-  font-family: "fontSchibsted", ui-sans-serif, system-ui, -apple-system, sans-serif;
-  background-color: var(--bg-cream);
-  color: var(--ink-primary);
-  overflow-x: hidden;
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  font-size: 17px;
+  line-height: 1.62;
+  font-weight: 400;
   -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
 }
+img, video, svg, canvas { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; color: inherit; }
+p { margin: 0; }
+::selection { background: var(--reed-soft); color: var(--ink); }
+:focus-visible { outline: 2px solid var(--reed); outline-offset: 3px; border-radius: 6px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+.skip { position: absolute; left: -999px; top: 10px; z-index: 200; background: var(--ink); color: var(--cream); padding: 10px 16px; border-radius: 999px; }
+.skip:focus { left: 10px; }
 
-.font-display {
-  font-family: "fontGTUltra", Georgia, "Times New Roman", serif;
-  font-weight: 300;
-  letter-spacing: -0.042em;
+/* ---------- type ---------- */
+.serif { font-family: var(--font-serif), Georgia, serif; }
+.telugu { font-family: var(--font-telugu), serif; }
+.h1, .h2, .h3, .h4 { font-family: var(--font-serif), Georgia, serif; font-weight: 300; margin: 0; letter-spacing: -0.015em; }
+.h1 { font-size: clamp(2.9rem, 6.4vw, 6rem); line-height: 1.02; }
+.h2 { font-size: clamp(2.2rem, 4.3vw, 3.9rem); line-height: 1.06; }
+.h3 { font-size: clamp(1.5rem, 2.2vw, 2rem); line-height: 1.15; font-weight: 400; }
+.h4 { font-size: 1.3rem; line-height: 1.25; font-weight: 400; letter-spacing: -0.005em; }
+.h1 em, .h2 em, .h3 em { font-style: italic; font-weight: 300; }
+.label { font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 500; line-height: 1.4; color: var(--muted); }
+.lead { font-size: clamp(1.1rem, 1.45vw, 1.3rem); line-height: 1.55; color: var(--ink-2); }
+.body { color: var(--ink-2); }
+.small { font-size: 14px; line-height: 1.55; }
+.muted { color: var(--muted); }
+.num { font-family: var(--font-serif), Georgia, serif; font-weight: 300; font-variant-numeric: tabular-nums lining-nums; letter-spacing: -0.02em; line-height: 1; }
+
+/* ---------- layout ---------- */
+.wrap { width: 100%; max-width: var(--max); margin-inline: auto; padding-inline: var(--gutter); }
+.section { padding-block: var(--section); position: relative; }
+.section.tight { padding-block: clamp(64px, 8vw, 120px); }
+.band { background: var(--teal); color: var(--on-teal); --line: rgba(239, 234, 224, 0.14); --muted: var(--on-teal-muted); }
+.band .lead, .band .body { color: rgba(239, 234, 224, 0.82); }
+.panel { background: var(--sand); border-radius: var(--r-lg); }
+.head { display: grid; gap: 18px; max-width: 760px; margin-bottom: clamp(40px, 5vw, 72px); }
+.head.wide { max-width: 980px; }
+.split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 104px); align-items: center; }
+.rule { height: 1px; background: var(--line); border: 0; margin: 0; }
+
+/* ---------- media ---------- */
+.media { position: relative; overflow: hidden; border-radius: var(--r-lg); background: var(--sand-2); isolation: isolate; }
+.media > img, .media > video { width: 100%; height: 100%; object-fit: cover; }
+.credit { font-size: 12px; line-height: 1.5; color: var(--muted); }
+.credit a { text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 2px; }
+.credit a:hover { text-decoration-color: currentColor; }
+
+/* ---------- controls ---------- */
+.btn {
+  display: inline-flex; align-items: center; gap: 14px; padding: 8px 8px 8px 22px; min-height: 50px; border-radius: 999px;
+  border: 1px solid transparent; background: var(--ink); color: var(--cream); cursor: pointer; font-size: 15px; font-weight: 500;
+  transition: background var(--t) var(--ease), color var(--t) var(--ease), transform 160ms var(--ease), border-color var(--t) var(--ease);
 }
-
-.font-sans-body {
-  font-family: "fontSchibsted", ui-sans-serif, system-ui, sans-serif;
+.btn .arrow { width: 34px; height: 34px; border-radius: 50%; display: inline-grid; place-items: center; background: rgba(247, 243, 234, 0.14); transition: transform var(--t) var(--ease); }
+.btn:hover .arrow { transform: translateX(3px); }
+.btn:hover { background: var(--teal); }
+.btn.ghost { background: transparent; color: var(--ink); border-color: var(--line); }
+.btn.ghost .arrow { background: var(--sand); }
+.btn.ghost:hover { border-color: var(--ink); background: transparent; }
+.btn.light { background: var(--cream); color: var(--ink); }
+.btn.light .arrow { background: var(--sand); }
+.btn.light:hover { background: #fff; }
+.band .btn.ghost { color: var(--on-teal); border-color: rgba(239, 234, 224, 0.3); }
+.band .btn.ghost .arrow { background: rgba(239, 234, 224, 0.12); }
+.band .btn.ghost:hover { border-color: var(--on-teal); }
+.btn:active, .chip:active, .press:active { transform: scale(0.97); }
+.chip {
+  display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border-radius: 999px; cursor: pointer;
+  border: 1px solid var(--line); background: transparent; font-size: 14px; font-weight: 500; color: var(--ink-2);
+  transition: background var(--t) var(--ease), color var(--t) var(--ease), border-color var(--t) var(--ease), transform 160ms var(--ease);
 }
+.chip:hover { border-color: var(--ink-2); }
+.chip[aria-pressed="true"], .chip[aria-selected="true"] { background: var(--ink); color: var(--cream); border-color: var(--ink); }
+.band .chip { color: var(--on-teal); }
+.band .chip[aria-pressed="true"], .band .chip[aria-selected="true"] { background: var(--cream); color: var(--ink); border-color: var(--cream); }
+.chip sup { font-size: 11px; opacity: 0.6; vertical-align: 2px; }
+.link { border-bottom: 1px solid var(--line); padding-bottom: 2px; transition: border-color var(--t) var(--ease); }
+.link:hover { border-color: currentColor; }
+.cite { font-size: 0.6em; vertical-align: super; line-height: 0; margin-left: 2px; color: var(--muted); }
+.cite:hover { color: var(--reed); }
+.tag { display: inline-flex; align-items: center; gap: 6px; padding: 5px 11px; border-radius: 999px; font-size: 12px; font-weight: 500; background: rgba(247, 243, 234, 0.92); color: var(--ink); }
+.tag.winter { background: #efe1c6; } .tag.monsoon { background: #d9e4e1; } .tag.local { background: #e4e6d6; }
 
-/* Tactile button and control press micro-interaction */
-.btn-tactile {
-  transition: transform 160ms var(--ease-out-quint), background-color 200ms ease, color 200ms ease, border-color 200ms ease;
+/* ---------- reveal (JS adds .is-in; without JS everything shows) ---------- */
+.js [data-reveal] { opacity: 0; transform: translateY(26px); filter: blur(6px); }
+.js [data-reveal].is-in { opacity: 1; transform: none; filter: none; transition: opacity 1000ms var(--ease-out), transform 1000ms var(--ease-out), filter 1000ms var(--ease-out); }
+.js [data-reveal="media"] { opacity: 1; filter: none; transform: none; clip-path: inset(8% 6% 8% 6% round var(--r-lg)); }
+.js [data-reveal="media"] > img, .js [data-reveal="media"] > video, .js [data-reveal="media"] figure { transform: scale(1.08); }
+.js [data-reveal="media"].is-in { clip-path: inset(0 0 0 0 round var(--r-lg)); transition: clip-path 1300ms var(--ease-out); }
+.js [data-reveal="media"].is-in > img, .js [data-reveal="media"].is-in > video, .js [data-reveal="media"].is-in figure { transform: none; transition: transform 1600ms var(--ease-out); }
+
+/* ---------- map motion ---------- */
+.js .route-draw { stroke-dasharray: 1; stroke-dashoffset: 1; }
+.js .is-in .route-draw, .js .route-draw.is-in { animation: route-draw 2.4s var(--ease-out) 0.25s forwards; }
+@keyframes route-draw { to { stroke-dashoffset: 0; } }
+.pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2.4s ease-out infinite; }
+@keyframes pulse { from { transform: scale(0.6); opacity: 1; } to { transform: scale(1.8); opacity: 0; } }
+
+@media (max-width: 900px) {
+  .split { grid-template-columns: 1fr; }
 }
-
-.btn-tactile:active {
-  transform: scale(0.97);
-}
-
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
-    scroll-behavior: auto !important;
-  }
-}
-
-/* Hide scrollbars cleanly for horizontal milestone track */
-.no-scrollbar::-webkit-scrollbar {
-  display: none;
-}
-.no-scrollbar {
-  -ms-overflow-style: none;
-  scrollbar-width: none;
-}
-
-/* Vantara blur-and-rise split typography animation */
-.split-blur-item {
-  display: inline-block;
-  transform: translateY(30px);
-  filter: blur(6px);
-  opacity: 0;
-  will-change: transform, filter, opacity;
-  transition:
-    transform 1s cubic-bezier(0.04, 0.56, 0.08, 1),
-    filter 0.9s cubic-bezier(0.2, 0, 0, 1),
-    opacity 0.67s cubic-bezier(0.2, 0, 0, 1);
-}
-
-.split-blur-item.is-triggered {
-  transform: translateY(0);
-  filter: blur(0px);
-  opacity: 1;
-}
-
-/* Smooth reveal panels & accordions */
-.scroll-reveal-panel {
-  opacity: 0;
-  transform: translateY(24px);
-  filter: blur(4px);
-  transition:
-    transform 0.9s cubic-bezier(0.04, 0.56, 0.08, 1),
-    filter 0.8s cubic-bezier(0.2, 0, 0, 1),
-    opacity 0.65s cubic-bezier(0.2, 0, 0, 1);
-}
-
-.scroll-reveal-panel.is-revealed {
-  opacity: 1;
-  transform: translateY(0);
-  filter: blur(0px);
-}
-
-/* Quote slide timer bar */
-@keyframes quoteBarFill {
-  from {
-    transform: scaleX(0);
-  }
-  to {
-    transform: scaleX(1);
-  }
-}
-
-.quote-progress-active {
-  transform-origin: left center;
-  animation: quoteBarFill 7s linear forwards;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .split-blur-item,
-  .scroll-reveal-panel {
-    transform: none !important;
-    filter: none !important;
-    opacity: 1 !important;
-  }
+  *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; scroll-behavior: auto !important; }
+  .js [data-reveal], .js [data-reveal="media"] { opacity: 1; transform: none; filter: none; clip-path: none; }
+  .js [data-reveal="media"] > img, .js [data-reveal="media"] > video { transform: none; }
+  .js .route-draw { stroke-dashoffset: 0; }
 }

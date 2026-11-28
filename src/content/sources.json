@@ -1,0 +1,116 @@
+[
+ {
+  "id": "ebird",
+  "n": 1,
+  "url": "https://ebird.org/hotspot/L34705268",
+  "title": "Hotspot L34705268 — Anantha Padmanabha Swamy Temple -- Manjeera, Sangareddy, Telangana",
+  "publisher": "eBird / Cornell Lab of Ornithology",
+  "notes": [
+   "Automated access is blocked by eBird's bot protection; figures were taken from the hotspot overview page as viewed in November 2026. Counts change as birders submit checklists."
+  ],
+  "kind": "observation data",
+  "date": "Snapshot of the public hotspot page, November 2026"
+ },
+ {
+  "id": "inat",
+  "n": 2,
+  "url": "https://www.inaturalist.org/observations?iconic_taxa=Aves&amp;quality_grade=research&amp;nelat=17.80&amp;nelng=78.20&amp;swlat=17.55&amp;swlng=77.85&amp;view=species",
+  "title": "Research-grade bird observations within 17.55–17.80°N, 77.85–78.20°E (the Manjeera reservoir reach)",
+  "publisher": "iNaturalist API v1",
+  "notes": [
+   "Monthly counts reflect when people photographed birds, not true abundance; observer effort is uneven across the year."
+  ],
+  "kind": "observation data",
+  "date": "Retrieved 27 November 2026"
+ },
+ {
+  "id": "jott",
+  "n": 3,
+  "url": "https://doi.org/10.11609/JoTT.o3505.5464-77",
+  "title": "Avifaunal diversity of Manjeera Wildlife Sanctuary, Andhra Pradesh, India",
+  "publisher": "Journal of Threatened Taxa 6(2): 5464–5477 — K.K. Prasad, B. Ramakrishna, C. Srinivasulu & B. Srinivasulu",
+  "notes": [],
+  "kind": "peer-reviewed",
+  "date": "Published 26 February 2014 (fieldwork December 2010 – October 2012)"
+ },
+ {
+  "id": "wiki-sanctuary",
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Manjira_Wildlife_Sanctuary",
+  "title": "Manjira Wildlife Sanctuary",
+  "publisher": "Wikipedia",
+  "notes": [],
+  "kind": "encyclopedia",
+  "date": "Accessed 27 November 2026"
+ },
+ {
+  "id": "wiki-river",
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Manjira_River",
+  "title": "Manjira River",
+  "publisher": "Wikipedia",
+  "notes": [],
+  "kind": "encyclopedia",
+  "date": "Accessed 27 November 2026"
+ },
+ {
+  "id": "tt-2026",
+  "n": 6,
+  "url": "https://telanganatoday.com/wildlife-at-risk-as-singur-water-levels-fall-environmentalists-seek-minimum-storage-in-manjeera",
+  "title": "Wildlife at risk as Singur water levels fall; environmentalists seek minimum storage in Manjeera",
+  "publisher": "Telangana Today — T. Karnakar Reddy",
+  "notes": [],
+  "kind": "news",
+  "date": "4 November 2026"
+ },
+ {
+  "id": "tt-2024",
+  "n": 7,
+  "url": "https://telanganatoday.com/efforts-on-to-secure-ramsar-wetland-tag-for-manjeera-wildlife-sanctuary",
+  "title": "Efforts on to secure Ramsar wetland tag for Manjeera Wildlife Sanctuary",
+  "publisher": "Telangana Today — T. Karnakar Reddy",
+  "notes": [],
+  "kind": "news",
+  "date": "24 June 2024"
+ },
+ {
+  "id": "osm",
+  "n": 8,
+  "url": "https://www.openstreetmap.org/way/670962706",
+  "title": "Reservoir, river, islet, dam and sanctuary-boundary geometry",
+  "publisher": "© OpenStreetMap contributors, ODbL — via the Overpass API",
+  "notes": [],
+  "kind": "geodata",
+  "date": "Retrieved 27 November 2026"
+ },
+ {
+  "id": "ne",
+  "n": 9,
+  "url": "https://www.naturalearthdata.com/",
+  "title": "1:110m land polygons (globe)",
+  "publisher": "Natural Earth — public domain",
+  "notes": [],
+  "kind": "geodata",
+  "date": "Retrieved 27 November 2026"
+ },
+ {
+  "id": "commons",
+  "n": 10,
+  "url": "https://commons.wikimedia.org/wiki/Category:Birds_of_Manjira_Wildlife_Sanctuary",
+  "title": "Category: Birds of Manjira Wildlife Sanctuary",
+  "publisher": "Wikimedia Commons",
+  "notes": [],
+  "kind": "media archive",
+  "date": "Retrieved 27 November 2026"
+ },
+ {
+  "id": "sentinel",
+  "n": 11,
+  "url": "https://commons.wikimedia.org/wiki/File:Singur_Lake_satellite_imagery.jpg",
+  "title": "Singur Lake satellite imagery",
+  "publisher": "Contains modified Copernicus Sentinel data (ESA), via Wikimedia Commons",
+  "notes": [],
+  "kind": "media archive",
+  "date": "Image dated 18 November 2024"
+ }
+]

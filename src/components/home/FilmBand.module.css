@@ -1,0 +1,7 @@
+.band { position: relative; height: 100dvh; min-height: 560px; }
+.frame { position: absolute; inset: 0; overflow: hidden; color: var(--cream); background: #1a1d1a; }
+.scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(14, 16, 14, 0.1), rgba(14, 16, 14, 0.55)); }
+.text { position: absolute; left: 0; right: 0; bottom: clamp(70px, 12vh, 130px); display: grid; gap: 16px; }
+.credit { position: absolute; right: var(--gutter); bottom: 22px; font-size: 11.5px; color: rgba(247, 243, 234, 0.66); text-align: right; }
+.credit a { text-decoration: underline; text-decoration-color: rgba(247, 243, 234, 0.35); }
+@media (max-width: 760px) { .credit { left: var(--gutter); text-align: left; } }

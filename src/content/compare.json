@@ -1,0 +1,50 @@
+[
+ {
+  "id": "jacanas",
+  "label": "Jacanas",
+  "a": {
+   "slug": "pheasant-tailed-jacana",
+   "key": "White wings and a gold-silk nape; a long sickle tail in breeding dress."
+  },
+  "b": {
+   "slug": "bronze-winged-jacana",
+   "key": "Glossy black head and neck with a white eyebrow; bronze-olive wings, chestnut tail."
+  }
+ },
+ {
+  "id": "ibises",
+  "label": "Ibises",
+  "a": {
+   "slug": "black-headed-ibis",
+   "key": "White body; naked black head and neck."
+  },
+  "b": {
+   "slug": "glossy-ibis",
+   "key": "Dark all over; bronze, green and violet sheens in sunlight; slimmer build."
+  }
+ },
+ {
+  "id": "weavers",
+  "label": "Weavers",
+  "a": {
+   "slug": "baya-weaver",
+   "key": "Breeding male: yellow crown and dark mask, no breast band. Nests hang from tall trees."
+  },
+  "b": {
+   "slug": "black-breasted-weaver",
+   "key": "Breeding male: yellow crown and a broad black breast band. Nests low in reeds and grass."
+  }
+ },
+ {
+  "id": "divers",
+  "label": "Cormorant & darter",
+  "a": {
+   "slug": "little-cormorant",
+   "key": "Compact; short, stubby, hooked bill; thick neck."
+  },
+  "b": {
+   "slug": "oriental-darter",
+   "key": "Long, kinked snake neck; dagger-straight bill; silver streaks on the wings."
+  }
+ }
+]

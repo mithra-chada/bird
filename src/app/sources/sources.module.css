@@ -1,0 +1,29 @@
+.page { padding: clamp(140px, 15vw, 190px) 0 110px; }
+.layout { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: clamp(24px, 4vw, 64px); }
+.nav { position: sticky; top: 96px; align-self: start; display: grid; gap: 16px; }
+.nav ol { list-style: none; padding: 0; margin: 0; display: grid; gap: 2px; }
+.nav a { text-decoration: none; font-size: 14px; display: block; padding: 6px 0; border-bottom: 1px solid var(--line); }
+.nav a:hover { color: var(--teal); }
+.body { display: grid; gap: 22px; min-width: 0; }
+.body > h2 { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--ink); scroll-margin-top: 90px; }
+.body > p { margin: 0; max-width: 80ch; }
+.sources { list-style: none; padding: 0; margin: 0; }
+.sources li { display: grid; grid-template-columns: 3rem 1fr 14rem; gap: 16px; padding: 18px 0; border-bottom: 1px solid var(--line); scroll-margin-top: 90px; }
+.sources li:target { background: color-mix(in srgb, var(--reed-soft) 22%, transparent); }
+.sources a { text-decoration: none; } .sources a:hover { color: var(--teal); }
+.sources p { margin: 4px 0 0; }
+.kind { display: grid; gap: 4px; align-content: start; }
+.three { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+.three p { margin: 8px 0 0; }
+.tableWrap { overflow-x: auto; }
+.table { width: 100%; border-collapse: collapse; min-width: 760px; }
+.table th { text-align: left; font-family: var(--font-sans); font-weight: 500; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); padding: 8px 10px 8px 0; }
+.table td { border-top: 1px solid var(--line); padding: 12px 12px 12px 0; vertical-align: top; }
+.table td:global(.h4) { font-size: 1.25rem; }
+.table a { text-decoration: none; } .table a:hover { color: var(--teal); }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.plain { list-style: none; padding: 0; margin: 10px 0 0; display: grid; gap: 8px; font-size: 14px; }
+.check { columns: 3 240px; column-gap: 28px; list-style: none; padding: 0; margin: 0; font-size: 14px; }
+.check li { break-inside: avoid; padding: 6px 0; border-top: 1px solid var(--line); }
+.check a { color: var(--teal); text-decoration: none; }
+@media (max-width: 900px) { .layout { grid-template-columns: 1fr; } .nav { position: static; } .sources li { grid-template-columns: 2.6rem 1fr; } .kind { grid-column: 2; } .three, .two { grid-template-columns: 1fr; } }

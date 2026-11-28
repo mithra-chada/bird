@@ -1,0 +1,13 @@
+.wrap { display: grid; gap: 20px; }
+.legend { display: flex; flex-wrap: wrap; gap: 20px; font-size: 14px; color: var(--ink-2); }
+.legend i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 8px; vertical-align: 0; }
+.grid { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 24px; align-items: start; }
+.svg { width: 100%; height: auto; background: var(--sand); border-radius: var(--r-lg); padding: 10px; }
+.link { transition: stroke-opacity 300ms var(--ease), stroke-width 300ms var(--ease), stroke 300ms; }
+.node { cursor: pointer; transition: opacity 300ms var(--ease); outline: none; }
+.node circle { transition: r 260ms var(--ease); }
+.node:focus-visible circle { stroke: var(--reed); stroke-width: 4; }
+.panel { display: grid; gap: 12px; padding: 24px; border-radius: var(--r-lg); background: var(--sand); position: sticky; top: 110px; align-self: start; }
+.panel :global(.btn) { justify-self: start; margin-top: 4px; }
+.links { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+@media (max-width: 960px) { .grid { grid-template-columns: 1fr; } .panel { position: static; } }

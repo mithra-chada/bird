@@ -1,0 +1,38 @@
+[
+ {
+  "url": "https://www.inaturalist.org/observations/326637676",
+  "name": "indian peafowl",
+  "credit": "(c) Ram Dayal Vaishnav, some rights reserved (CC BY), CC BY · 275, Sanath Nagar IE, Sanath Nagar, Hyderabad, Tel",
+  "audio": {
+   "url": "https://static.inaturalist.org/sounds/1694674.wav?1763223535",
+   "type": "audio/x-wav"
+  }
+ },
+ {
+  "url": "https://www.inaturalist.org/observations/166258165",
+  "name": "red wattled lapwing",
+  "credit": "(c) 🪶🐾🍀Nandan Sreejith🦌🍄🌍, some rights reserved (CC BY-NC), CC BY NC · Kochi, Kerala 683104, India",
+  "audio": {
+   "url": "https://static.inaturalist.org/sounds/730471.mp3?1686239500",
+   "type": "audio/mpeg"
+  }
+ },
+ {
+  "url": "https://www.inaturalist.org/observations/272864395",
+  "name": "green bee eater",
+  "credit": "(c) Ashwin A, some rights reserved (CC BY), CC BY · 39X8+598, Erumathala West, Aluva, Kerala 683101, I",
+  "audio": {
+   "url": "https://static.inaturalist.org/sounds/1394939.wav?1745550873",
+   "type": "audio/x-wav"
+  }
+ },
+ {
+  "url": "https://www.inaturalist.org/observations/260878541",
+  "name": "eurasian coot",
+  "credit": "(c) roby, some rights reserved (CC BY-NC), CC BY NC · Via Fenaro, Ascona, TI, CH",
+  "audio": {
+   "url": "https://static.inaturalist.org/sounds/1301858.m4a?1738913595",
+   "type": "audio/mp4"
+  }
+ }
+]

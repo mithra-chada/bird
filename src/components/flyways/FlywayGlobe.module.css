@@ -1,0 +1,24 @@
+.layout { display: grid; grid-template-columns: 250px minmax(0, 1fr) 330px; gap: clamp(16px, 2.8vw, 40px); align-items: center; }
+.list { display: grid; gap: 4px; }
+.list :global(.chip) { justify-self: start; margin-top: 14px; }
+.item { display: grid; grid-template-columns: 26px 1fr; gap: 0 10px; text-align: left; padding: 12px 14px; border: 0; border-radius: 12px; background: transparent; color: var(--on-teal); cursor: pointer; transition: background var(--t) var(--ease), transform 160ms var(--ease); }
+.item > span:first-child { font-size: 12px; opacity: 0.6; padding-top: 3px; font-variant-numeric: tabular-nums; }
+.name { font-family: var(--font-serif); font-weight: 400; font-size: 1.15rem; line-height: 1.2; }
+.item :global(.small) { grid-column: 2; color: var(--on-teal-muted); }
+.item:hover { background: rgba(247, 243, 234, 0.06); }
+.item[aria-selected="true"] { background: rgba(247, 243, 234, 0.12); }
+.globe { position: relative; aspect-ratio: 1; width: 100%; max-height: 76svh; margin-inline: auto; cursor: grab; touch-action: none; }
+.globe:active { cursor: grabbing; }
+.globe canvas { position: absolute; inset: 0; }
+.hint { position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); opacity: 0.6; pointer-events: none; white-space: nowrap; }
+.card { border-radius: var(--r-lg); overflow: hidden; background: var(--teal-2); }
+.cardImg { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; animation: fadein 700ms var(--ease-out); }
+@keyframes fadein { from { opacity: 0; transform: scale(1.04); } }
+.cardBody { padding: 20px; display: grid; gap: 12px; }
+.cardBody :global(.btn) { justify-self: start; margin-top: 4px; }
+.dl { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 0; border-top: 1px solid var(--line); padding-top: 14px; }
+.dl dd { margin: 4px 0 0; } .dl :global(.num) { font-size: 2rem; }
+.dl small { font-family: var(--font-sans); font-size: 0.42em; letter-spacing: 0; color: var(--on-teal-muted); }
+.spark { width: 100%; max-width: 220px; color: var(--on-teal); }
+@media (max-width: 1100px) { .layout { grid-template-columns: 1fr 1fr; } .globe { grid-column: 1 / -1; grid-row: 1; max-width: 560px; } }
+@media (max-width: 680px) { .layout { grid-template-columns: 1fr; } .list { grid-template-columns: 1fr 1fr; } }

@@ -1,161 +1,59 @@
-<div align="center">
+# Manjira · Bird Sanctuary website
 
-# AI Website Cloner Template
+A multi-page, film-led website for **Manjeera Wildlife Sanctuary** (Sangareddy, Telangana). Real bird footage carries every page, inside one calm, consistent design system: warm cream pages, a single deep wetland-teal band colour, a light editorial serif (Newsreader) with a quiet sans (Geist), and rounded photographs and video. There are no illustrations, 3D scenes, textures or loud colour blocks.
 
-### Clone any website with one command
+## Pages
 
-Give your AI coding agent a URL and watch it recreate the website as a clean Next.js app.
+| Route | What's there |
+|---|---|
+| `/` | Hero reel of real footage that crossfades between clips (vertical clips on phones), the wetland intro, a chapter accordion with synced film, a counts band, a tabbed species carousel, a film that opens to full bleed, migration journeys, a visit panel |
+| `/birds/` | Counts, searchable and filterable atlas (gallery and index), "Tell them apart" slider, eBird field log, all 174 species |
+| `/birds/[slug]/` | 40 species pages: photo hero, facts, field marks, diet, site note, footage (primary and alternates), call player, month ring, breeding-range globe with distance, look-alike, prev/next |
+| `/flyways/` | Draggable globe of the 7 winter journeys (auto tour), calendar of arrivals (click a month), film moment, seasonal visitors |
+| `/sanctuary/` | Wetland facts, scroll-driven OpenStreetMap map story, mugger, food web, draining reservoir gauge, threats, Ramsar status |
+| `/visit/` | Essentials, month-by-month species picker, field glass (binoculars over a real 2008 Manjira photograph: find five birds), dawn voices, field code |
+| `/sources/` | Every source, fact, photograph, recording and video credit |
 
-**Best results with [Claude Code](https://docs.anthropic.com/en/docs/claude-code) + Opus 5.5. Also supports Codex, Cursor, and OpenCode.**
+## Run
 
-[![Use this template](https://img.shields.io/badge/Use_this_template-Create_your_copy-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JCodesMore/ai-website-cloner-template/generate) [![Discord](https://img.shields.io/badge/Join_the_community-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/hrTSX5yTpB)
-
-[Quick Start](#quick-start) · [Watch Demo](#demo) · [Supported Platforms](#supported-platforms)
-
-<a href="https://github.com/JCodesMore/ai-website-cloner-template/blob/master/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT License" /></a> <a href="https://github.com/JCodesMore/ai-website-cloner-template"><img src="https://img.shields.io/github/stars/JCodesMore/ai-website-cloner-template?style=flat" alt="Stars" /></a> <img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/JCodesMore/ai-website-cloner-template/badges/token-badge.json" alt="tokens" />
-
-  <a href="https://trendshift.io/repositories/24302?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-24302" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/24302" alt="JCodesMore%2Fai-website-cloner-template | Trendshift" width="250" height="55" /></a> <a href="https://www.star-history.com/jcodesmore/ai-website-cloner-template/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/badge?repo=JCodesMore/ai-website-cloner-template&amp;theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/badge?repo=JCodesMore/ai-website-cloner-template" /><img alt="Star History Global Rank" src="https://api.star-history.com/badge?repo=JCodesMore/ai-website-cloner-template" width="216" height="55" /></picture></a>
-
-<br />
-<sub><strong>SPONSORED BY</strong></sub>
-<br /><br />
-<a href="https://www.swiftproxy.net/?ref=JCodesMore"><img src="docs/assets/sponsors/swiftproxy-banner.webp" alt="Swiftproxy residential proxies for inspecting websites from 195+ locations" width="680" /></a>
-<br />
-<sub>Inspect and compare websites from any region with rotating or static residential IPs in 195+ locations, over HTTP(S) and SOCKS5. Free testing, plus 10% off with code <code>PROXY90</code>. <a href="https://www.swiftproxy.net/?ref=JCodesMore">Try&nbsp;Swiftproxy&nbsp;→</a></sub>
-
-</div>
-
----
-
-## Demo
-
-[![Watch the demo](docs/design-references/comparison.png)](https://youtu.be/O669pVZ_qr0)
-
-> Click the image above to watch the full demo on YouTube.
-
-## Quick Start
-
-### 1. Set up your project
-
-**Recommended: ask your agent.** Paste this into Codex, Claude Code, or your coding agent:
-
-```text
-Set up https://github.com/JCodesMore/ai-website-cloner-template
-as a standalone project in a new folder on my computer.
-Ask me where to put it. Clone the repository, remove its origin remote,
-install dependencies, and run npm run check. Leave it ready for me
-to clone a website.
+```powershell
+npm install
+npm run dev        # http://localhost:3100
+npm run build      # static export to ./out
 ```
 
-**Or create your own GitHub repository:**
+Deploy `out/` to any static host (Vercel recommended). Set `NEXT_PUBLIC_SITE_URL` for correct social-preview URLs.
 
-[![Use this template](https://img.shields.io/badge/Use_this_template-Create_your_copy-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JCodesMore/ai-website-cloner-template/generate)
+## Media
 
-Give it a name and click **Create repository**. Then give your agent the new repository's link and ask it to clone it onto your computer, install dependencies, and run `npm run check`.
+- **Video:** 14 Pexels clips (Pexels License) and 1 Wikimedia Commons clip (Creative Commons), trimmed with ffmpeg to 5–10 s muted loops in `public/media/video/`. Wherever the source exists in 4K it is encoded from the 4K original.
+  - **Encoding:** H.264 High, CRF 18, slow preset, `tune film`.
+  - **Landscape tiers:** 3840, 2560, 1920 (1080p-only sources) and 1280.
+  - **Vertical tiers:** 1440, 1080 and 720.
+  - **Posters:** 2560 px.
+  - **Tier choice:** the player picks the smallest tier at least as wide as the slot's width × device pixel ratio, so 4K and retina screens get the 3840 file and phones get a lighter one.
+  - **Credits:** licences and filming places are in `src/content/videos.json` and on `/sources/`. None was filmed at Manjeera; the place is shown only when the source states it.
+- **Photos and calls:** linked from their original open-licence sources and credited where shown. Every photo carries a full `srcset`: iNaturalist medium/large/original (up to 2048 px), and Wikimedia Commons 960/1280/1920/3840 px plus the original, so heroes load the original file.
+- **Maps:** OpenStreetMap (ODbL) via Overpass; Natural Earth land via `world-atlas`.
+- **Sound:** a soft wetland ambience synthesised live with the Web Audio API (off by default).
 
-### 2. Clone a website
+## Content pipeline
 
-Open the project in your agent with browser access enabled. In Claude Code or Cursor, run:
-
-```text
-/clone-website https://example.com
+```powershell
+npm run content                             # re-resolve photo/call URLs and OpenStreetMap geometry
+node scripts/build-content.mjs --offline    # reuse cached data
 ```
 
-Replace the URL with the website you want to recreate. Once it's built, ask your agent for any changes you want.
+## Stack
 
-## Supported Platforms
+Next.js 16 (static export) · React 19 · GSAP 3.15 + ScrollTrigger + `@gsap/react` · Lenis 1.3 · d3-geo + topojson. Fonts: Newsreader, Geist, Noto Serif Telugu.
 
-| Agent                                                         | Status                     |
-| ------------------------------------------------------------- | -------------------------- |
-| [Claude Code](https://docs.anthropic.com/en/docs/claude-code) | **Recommended** — Opus 5.5 |
-| [Codex CLI](https://github.com/openai/codex)                  | Supported                  |
-| [OpenCode](https://opencode.ai/)                              | Supported                  |
-| [Cursor](https://cursor.com/)                                 | Supported                  |
+## Motion and accessibility
 
-## Prerequisites
-
-- [Node.js](https://nodejs.org/) 24+
-- An AI coding agent (see [Supported Platforms](#supported-platforms))
-
-## Tech Stack
-
-- **Next.js 16** — App Router, React 19, TypeScript strict
-- **shadcn/ui** — Base UI primitives + Tailwind CSS v4
-- **Tailwind CSS v4** — oklch design tokens
-- **Lucide React** — default icons (replaced by extracted SVGs during cloning)
-
-## How It Works
-
-The `/clone-website` skill follows four steps:
-
-1. **Map** — map source URLs to local routes and preserve existing work.
-2. **Observe** — inspect desktop/mobile pages, extract real assets and fonts, and exercise alternate states.
-3. **Build** — implement editable components and working interactions; delegate independent sections when useful.
-4. **Compare** — review source and local pages at matched sizes/states, repair visible differences, and run the production check.
-
-Framer pages and animated sites have focused inspection guidance for responsive variants, media, sticky scenes, and scroll/time-driven motion. Direct HTTP or asset tools handle extraction where practical; browser comparisons establish appearance and behavior. Deliverables include route mappings, run instructions, comparison screenshots, and any remaining gaps.
-
-## Use Cases
-
-- **Platform migration** — rebuild a site you own from WordPress/Webflow/Squarespace into a modern Next.js codebase
-- **Lost source code** — your site is live but the repo is gone, the developer left, or the stack is legacy. Get the code back in a modern format
-- **Learning** — deconstruct how production sites achieve specific layouts, animations, and responsive behavior by working with real code
-
-## Not Intended For
-
-- **Phishing or impersonation** — this project must not be used for deceptive purposes, impersonation, or any activity that breaks the law.
-- **Passing off someone's design as your own** — logos, brand assets, and original copy belong to their owners.
-- **Violating terms of service** — some sites explicitly prohibit scraping or reproduction. Check first.
-
-## Project Structure
-
-```
-src/
-  app/              # Next.js routes
-  components/       # React components
-    ui/             # shadcn/ui primitives
-    sites/<site>/   # Source-specific components and extracted SVGs
-  lib/utils.ts      # cn() utility
-  types/            # TypeScript interfaces
-  hooks/            # Custom React hooks
-public/
-  sites/<site>/     # Source-specific images, fonts, videos, and other assets
-docs/
-  research/<site>/  # Page brief, asset map, and inspection evidence
-  design-references/ # Screenshots
-.agents/skills/
-  clone-website/    # Canonical skill and inspection reference
-.claude/commands/
-  clone-website.md  # Thin Claude Code bridge
-AGENTS.md           # Agent instructions (single source of truth)
-CLAUDE.md           # Claude Code config (imports AGENTS.md)
-```
-
-## Commands
-
-```bash
-npm run dev    # Start dev server
-npm run build  # Production build
-npm run lint   # ESLint check
-npm run typecheck # TypeScript check
-npm run check  # Run lint + typecheck + build
-```
-
-### If using docker
-
-```bash
-docker compose up app --build # build and run the app
-docker compose up dev --build # run the app in dev mode on port 3001
-```
-
-## Agent Support
-
-The project keeps one portable Agent Skill at `.agents/skills/clone-website/`. Codex, Cursor, and OpenCode read it directly. Claude Code uses the small command bridge at `.claude/commands/clone-website.md` so `/clone-website` and its arguments continue to work without exposing a duplicate skill to the other agents.
-
-## Star History
-
-![Star History Chart](docs/assets/star-history.png)
-
-## License
-
-MIT
+- Smooth Lenis scrolling and a one-time hero entrance.
+- Gentle fade-and-blur reveals, and media that unmasks as it enters.
+- Crossfading film in the hero and chapters, and one scroll-scrubbed full-bleed film per page.
+- Every control has press feedback (`scale(0.97)`).
+- `prefers-reduced-motion` disables reveals and autoplay; videos then show a play button.
+- Videos lazy-load near the viewport and pause offscreen.
+- The atlas filters, comparison slider, food web, globe list and field glass all work from the keyboard.

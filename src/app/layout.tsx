@@ -1,39 +1,45 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
+import { Newsreader, Geist, Noto_Serif_Telugu } from "next/font/google";
 import "./globals.css";
-import { SITE_ASSETS } from "@/data/vantara";
-import { SmoothScrollProvider } from "@/components/SmoothScrollProvider";
+import SmoothScroll from "@/components/SmoothScroll";
+import SiteHeader from "@/components/SiteHeader";
+import SiteFooter from "@/components/SiteFooter";
+
+const serif = Newsreader({ subsets: ["latin"], weight: ["300", "400"], style: ["normal", "italic"], variable: "--font-serif", display: "swap" });
+const sans = Geist({ subsets: ["latin"], weight: ["400", "500"], variable: "--font-sans", display: "swap" });
+const telugu = Noto_Serif_Telugu({ subsets: ["telugu"], weight: ["400"], variable: "--font-telugu", display: "swap" });
+
+const SITE = process.env.NEXT_PUBLIC_SITE_URL || "https://manjira-sanctuary.vercel.app";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://vantara.in"),
-  title: {
-    default: "Global Wildlife Rescue and Conservation Centre in Jamnagar | Vantara",
-    template: "%s | Vantara",
-  },
+  metadataBase: new URL(SITE),
+  title: { default: "Manjira · Where the water remembers the wings", template: "%s · Manjira Bird Sanctuary" },
   description:
-    "Vantara is an initiative in Jamnagar, India, advancing the frontier of wildlife rescue, medical treatment, rehabilitation, and global conservation.",
+    "Manjeera Wildlife Sanctuary, Telangana: 202 bird species on one reservoir 50 km from Hyderabad. Real footage, 40 bird profiles, where the migrants come from, and how to visit with care.",
+  keywords: ["Manjeera Wildlife Sanctuary", "Manjira", "Singur", "birdwatching Telangana", "Sangareddy", "migratory birds", "painted stork"],
   openGraph: {
-    title: "Global Wildlife Rescue and Conservation Centre in Jamnagar | Vantara",
-    description:
-      "Every Life Matters. Advancing the frontier of wildlife rescue, rehabilitation, and conservation.",
-    images: [{ url: SITE_ASSETS.ogImage, width: 1200, height: 630, alt: "Vantara Wildlife Sanctuary" }],
+    title: "Manjira · Where the water remembers the wings",
+    description: "Birds, migration and the wetland of Manjeera, Telangana.",
     type: "website",
+    images: [{ url: "/media/video/flock-hokersar-poster.jpg", width: 1920, height: 1080, alt: "A flock of birds over a wetland at sunrise" }],
   },
-  twitter: {
-    card: "summary_large_image",
-    title: "Global Wildlife Rescue and Conservation Centre in Jamnagar | Vantara",
-    images: [SITE_ASSETS.ogImage],
-  },
+  twitter: { card: "summary_large_image" },
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export const viewport: Viewport = { themeColor: "#f7f3ea", width: "device-width", initialScale: 1 };
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className="h-full">
-      <body className="min-h-full bg-[#FBF8F2] text-[#1E1916] antialiased">
-        <SmoothScrollProvider>{children}</SmoothScrollProvider>
+    <html lang="en" suppressHydrationWarning className={`${serif.variable} ${sans.variable} ${telugu.variable}`}>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
+      </head>
+      <body>
+        <a className="skip" href="#main">Skip to content</a>
+        <SmoothScroll />
+        <SiteHeader />
+        <main id="main">{children}</main>
+        <SiteFooter />
       </body>
     </html>
   );
