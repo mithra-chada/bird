@@ -17,8 +17,13 @@ const CHAPTERS: Chapter[] = [
   { id: "water", title: "The water", body: "In early November 2026 the Singur reservoir held 2.60 of 29.91 TMC ft. The same water supplies Hyderabad, and in dry years people and wildlife draw on the same shrinking pool.", refs: [6, 3], href: "/sanctuary/#future", cta: "The water, in detail", media: { scene: "Manjeera Dam", alt: "The Manjeera dam at Kalpagur with low water" } },
 ];
 
-function Media({ c }: { c: Chapter }) {
-  if (c.media.video) return <VideoLoop v={video(c.media.video)} fill priority />;
+/** Only the open chapter runs a video; its neighbours hold just the poster, so one decoder works at a time. */
+function Media({ c, active }: { c: Chapter; active: boolean }) {
+  if (c.media.video) {
+    const v = video(c.media.video);
+    // eslint-disable-next-line @next/next/no-img-element
+    return active ? <VideoLoop v={v} fill priority /> : <img src={v.poster} alt="" className={styles.img} loading="lazy" decoding="async" />;
+  }
   const s = scene(c.media.scene!) as Credit | undefined;
   return s?.img ? <Img img={s.img} alt={c.media.alt ?? ""} sizes="(max-width: 900px) 92vw, 56vw" className={styles.img} /> : null;
 }
@@ -50,7 +55,7 @@ export default function Chapters() {
         <div className={styles.stage}>
           {CHAPTERS.map((c, i) => (
             <div key={c.id} className={`${styles.layer} ${i === open ? styles.layerOn : ""}`} aria-hidden={i !== open}>
-              {Math.abs(i - open) <= 1 && <Media c={c} />}
+              {Math.abs(i - open) <= 1 && <Media c={c} active={i === open} />}
             </div>
           ))}
         </div>

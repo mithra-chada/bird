@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Words from "@/components/Words";
 import PageHero from "@/components/PageHero";
 import Cite from "@/components/Cite";
 import MonthPicker from "@/components/visit/MonthPicker";
@@ -40,7 +41,7 @@ export default function VisitPage() {
         <div className="wrap">
           <div className="head">
             <p className="label" data-reveal>What you can see</p>
-            <h2 id="month-h" className="h2" data-reveal>Month by month, <em>bird by bird.</em></h2>
+            <h2 id="month-h" className="h2" data-reveal="words"><Words>Month by month, <em>bird by bird.</em></Words></h2>
           </div>
           <MonthPicker />
         </div>
@@ -51,7 +52,7 @@ export default function VisitPage() {
           <div className="wrap">
             <div className="head">
               <p className="label" data-reveal>Field glass</p>
-              <h2 id="glass-h" className="h2" data-reveal>Five birds in <em>one photograph.</em></h2>
+              <h2 id="glass-h" className="h2" data-reveal="words"><Words>Five birds in <em>one photograph.</em></Words></h2>
               <p className="lead" data-reveal>A real February morning at Manjira. Move the binoculars across the shallows and hold steady on a bird to name it. On a phone, drag a finger; with a keyboard, use the arrow keys.</p>
             </div>
             <FieldGlass photo={photo} />
@@ -63,7 +64,7 @@ export default function VisitPage() {
         <div className="wrap">
           <div className="head">
             <p className="label" data-reveal>Listen before you go</p>
-            <h2 id="voices-h" className="h2" data-reveal>Voices of <em>the dawn.</em></h2>
+            <h2 id="voices-h" className="h2" data-reveal="words"><Words>Voices of <em>the dawn.</em></Words></h2>
             <p className="lead" data-reveal>Four calls you are likely to hear, from openly licensed recordings. Listen here, not there: don’t play calls in the field.</p>
           </div>
           <Voices />
@@ -74,7 +75,7 @@ export default function VisitPage() {
         <div className="wrap">
           <div className="head">
             <p className="label" data-reveal>Good practice, written for Manjeera</p>
-            <h2 id="code-h" className="h2" data-reveal>The field <em>code.</em></h2>
+            <h2 id="code-h" className="h2" data-reveal="words"><Words>The field <em>code.</em></Words></h2>
             <p className="lead" data-reveal>{fieldCode.lead}</p>
           </div>
           <ol className={styles.code}>

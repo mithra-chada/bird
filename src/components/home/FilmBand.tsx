@@ -16,13 +16,17 @@ export default function FilmBand({ id, children }: { id: string; children: React
   const v = video(id);
   useGSAP(() => {
     const mm = gsap.matchMedia();
-    mm.add("(prefers-reduced-motion: no-preference)", () => {
-      gsap.fromTo(frame.current, { clipPath: "inset(7% 6% 7% 6% round 28px)" }, {
-        clipPath: "inset(0% 0% 0% 0% round 0px)", ease: "none",
+    // desktop: the framed film opens out to full bleed. Transform only (no clip-path), so it stays on the compositor.
+    mm.add("(min-width: 761px) and (prefers-reduced-motion: no-preference)", () => {
+      gsap.fromTo(frame.current, { scale: 0.88 }, {
+        scale: 1, ease: "none",
         scrollTrigger: { trigger: root.current, start: "top 90%", end: "top 10%", scrub: 0.6 },
       });
-      gsap.fromTo(`.${styles.text}`, { y: 60, opacity: 0 }, {
-        y: 0, opacity: 1, ease: "none", scrollTrigger: { trigger: root.current, start: "top 60%", end: "top 15%", scrub: 0.6 },
+    });
+    // all sizes: the line of text rises in once (no scrub on phones, where scroll-linked work janks)
+    mm.add("(prefers-reduced-motion: no-preference)", () => {
+      gsap.fromTo(`.${styles.text}`, { y: 40, opacity: 0 }, {
+        y: 0, opacity: 1, duration: 1.1, ease: "expo.out", scrollTrigger: { trigger: root.current, start: "top 55%", once: true },
       });
     });
     return () => mm.revert();

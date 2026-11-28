@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Words from "@/components/Words";
 import PageHero from "@/components/PageHero";
 import FlywayGlobe from "@/components/flyways/FlywayGlobe";
 import ArrivalCalendar from "@/components/flyways/ArrivalCalendar";
@@ -24,7 +25,7 @@ export default function FlywaysPage() {
         <div className="wrap">
           <div className="head">
             <p className="label" data-reveal>Breeding grounds → Manjeera</p>
-            <h2 id="globe-h" className="h2" data-reveal>Seven journeys, <em>one destination.</em></h2>
+            <h2 id="globe-h" className="h2" data-reveal="words"><Words>Seven journeys, <em>one destination.</em></Words></h2>
             <p className="lead" data-reveal>Choose a bird to follow its route, or let the tour run. Drag the globe to turn it.</p>
           </div>
           <FlywayGlobe />
@@ -36,7 +37,7 @@ export default function FlywaysPage() {
         <div className="wrap">
           <div className="head wide">
             <p className="label" data-reveal>The calendar of arrivals<Cite refs={[2]} /></p>
-            <h2 id="cal-h" className="h2" data-reveal>When the water <em>fills with wings.</em></h2>
+            <h2 id="cal-h" className="h2" data-reveal="words"><Words>When the water <em>fills with wings.</em></Words></h2>
             <p className="lead" data-reveal>{migration.calendarNote.replace("Turmeric marks winter visitors, indigo monsoon visitors, chalk residents.", "Reed marks winter visitors, teal monsoon visitors, grey residents.")}</p>
           </div>
           <ArrivalCalendar slugs={migration.calendarSlugs} />
@@ -52,7 +53,7 @@ export default function FlywaysPage() {
         <div className="wrap">
           <div className="head">
             <p className="label" data-reveal>Seasonal visitors in the atlas</p>
-            <h2 id="vis-h" className="h2" data-reveal>The ones who <em>come and go.</em></h2>
+            <h2 id="vis-h" className="h2" data-reveal="words"><Words>The ones who <em>come and go.</em></Words></h2>
           </div>
           <BirdCarousel slugs={visitors} />
         </div>

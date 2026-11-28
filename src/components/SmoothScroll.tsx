@@ -13,7 +13,10 @@ export default function SmoothScroll() {
 
   useEffect(() => {
     gsap.registerPlugin(ScrollTrigger);
-    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    // phones: keep native momentum scrolling (smoother than any JS smoothing on touch) and stop
+    // ScrollTrigger recalculating when the mobile URL bar shows or hides.
+    ScrollTrigger.config({ ignoreMobileResize: true });
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches || !matchMedia("(pointer: fine)").matches) return;
     const lenis = new Lenis({ lerp: 0.095, smoothWheel: true, wheelMultiplier: 0.95 });
     window.__lenis = lenis;
     lenis.on("scroll", ScrollTrigger.update);

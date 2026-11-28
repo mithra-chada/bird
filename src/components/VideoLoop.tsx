@@ -33,7 +33,7 @@ export default function VideoLoop({ v, className, fill = false, priority = false
     const vis = new IntersectionObserver(([e]) => {
       if (e.isIntersecting) el.play().then(() => setPlaying(true)).catch(() => setManual(true));
       else { el.pause(); setPlaying(false); }
-    }, { threshold: 0.15 });
+    }, { threshold: 0.3 });
     vis.observe(el);
     return () => vis.disconnect();
   }, [src, manual]);

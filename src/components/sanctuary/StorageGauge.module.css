@@ -10,8 +10,16 @@
 .mark::before { content: ""; position: absolute; right: calc(100% + 16px); top: 50%; width: calc(min(220px, 46vw)); border-top: 1px dashed currentColor; opacity: 0.45; }
 .warn { color: var(--reed); }
 .danger { color: #9a4a32; }
+/* the two low marks sit close together: one label above its line, one below */
+.mark.warn { transform: translateY(-4px); }
+.mark.warn::before { top: auto; bottom: -4px; }
+.mark.danger { transform: translateY(calc(100% + 4px)); }
+.mark.danger::before { top: -4px; }
 @media (max-width: 860px) {
   .wrap { grid-template-columns: 1fr; min-height: 0; }
-  .read, .tank { position: static; }
-  .tank { height: 48svh; justify-self: start; margin-left: 4px; }
+  .read { position: static; }
+  .tank { position: relative; top: auto; }
+  .tank { height: 48svh; justify-self: start; margin-left: 4px; width: 38%; }
+  .mark { left: calc(100% + 12px); white-space: normal; width: calc(58vw - var(--gutter)); line-height: 1.3; font-size: 12.5px; }
+  .mark::before { right: calc(100% + 12px); width: 38vw; }
 }

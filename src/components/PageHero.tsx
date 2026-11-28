@@ -1,5 +1,7 @@
 import type { ReactNode } from "react";
+import type { CSSProperties } from "react";
 import VideoLoop from "./VideoLoop";
+import Words from "./Words";
 import { video as getVideo, type Video } from "@/lib/data";
 import styles from "./PageHero.module.css";
 
@@ -20,7 +22,7 @@ export default function PageHero({ kicker, title, accent, lead, video, image, ch
       </div>
       <div className={`wrap ${styles.copy}`}>
         <p className={`label ${styles.kicker}`} data-enter="1">{kicker}</p>
-        <h1 className={`h1 ${styles.title}`}><span className={styles.line}><span data-enter="2">{title}{accent && <> <em>{accent}</em></>}</span></span></h1>
+        <h1 className={`h1 ${styles.title}`} data-words="load" style={{ "--d": "220ms" } as CSSProperties}><Words>{title}{accent && <> <em>{accent}</em></>}</Words></h1>
         {lead && <div className={styles.lead} data-enter="3">{lead}</div>}
         {children && <div data-enter="4">{children}</div>}
       </div>
@@ -37,7 +39,7 @@ export function PlainHero({ kicker, title, accent, lead }: { kicker: string; tit
     <section className={styles.plain}>
       <div className="wrap">
         <p className="label" data-enter="1">{kicker}</p>
-        <h1 className="h1" style={{ marginTop: 18 }}>{title}{accent && <> <em>{accent}</em></>}</h1>
+        <h1 className="h1" data-words="load" style={{ marginTop: 18, "--d": "160ms" } as CSSProperties}><Words>{title}{accent && <> <em>{accent}</em></>}</Words></h1>
         {lead && <div className="lead" style={{ marginTop: 22, maxWidth: "62ch" }}>{lead}</div>}
       </div>
     </section>

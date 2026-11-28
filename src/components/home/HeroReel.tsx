@@ -1,6 +1,7 @@
 "use client";
 import Link from "next/link";
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState, type CSSProperties } from "react";
+import Words from "@/components/Words";
 import { video, pickSource, type Video } from "@/lib/data";
 import styles from "./HeroReel.module.css";
 
@@ -79,10 +80,9 @@ export default function HeroReel() {
       </div>
 
       <div className={`wrap ${styles.copy}`}>
-        <p className={`label ${styles.eyebrow}`} data-enter="1">Manjeera Wildlife Sanctuary · Sangareddy, Telangana</p>
-        <h1 className={`h1 ${styles.title}`}>
-          <span className={styles.line}><span data-enter="2">Where the water</span></span>
-          <span className={styles.line}><span data-enter="3"><em>remembers</em> the wings.</span></span>
+        <p className={`label ${styles.eyebrow}`} data-enter="1">Manjeera Wildlife Sanctuary<span className={styles.place}> · Sangareddy, Telangana</span></p>
+        <h1 className={`h1 ${styles.title}`} data-words="load" style={{ "--d": "260ms" } as CSSProperties}>
+          <Words>Where the water <em>remembers</em> the wings.</Words>
         </h1>
         <p className={styles.sub} data-enter="4">202 bird species recorded from one shoreline of a reservoir 50 km from Hyderabad. The migrants arrive with the cool season, November to March.</p>
         <div className={styles.ctas} data-enter="5">

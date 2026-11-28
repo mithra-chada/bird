@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Words from "@/components/Words";
 import Link from "next/link";
 import PageHero from "@/components/PageHero";
 import Atlas from "@/components/birds/Atlas";
@@ -38,7 +39,7 @@ export default function BirdsPage() {
         <div className="wrap">
           <div className="head">
             <p className="label" data-reveal>The atlas</p>
-            <h2 id="atlas-h" className="h2" data-reveal>Forty birds, <em>every one photographed here.</em></h2>
+            <h2 id="atlas-h" className="h2" data-reveal="words"><Words>Forty birds, <em>every one photographed here.</em></Words></h2>
             <p className="lead" data-reveal>Field marks, diet, the months they are recorded and, for most, a voice to listen to.</p>
           </div>
           <Atlas />
@@ -49,7 +50,7 @@ export default function BirdsPage() {
         <div className="wrap">
           <div className="head">
             <p className="label" data-reveal>Field skills</p>
-            <h2 id="apart-h" className="h2" data-reveal>Tell them <em>apart.</em></h2>
+            <h2 id="apart-h" className="h2" data-reveal="words"><Words>Tell them <em>apart.</em></Words></h2>
             <p className="lead" data-reveal>Four pairs that are easy to confuse at a distance. Drag the line to compare.</p>
           </div>
           <Compare />
@@ -61,7 +62,7 @@ export default function BirdsPage() {
           <div className={styles.logHead}>
             <div className="head" style={{ marginBottom: 0 }}>
               <p className="label" data-reveal>The field log</p>
-              <h2 id="log-h" className="h2" data-reveal>What birders <em>saw this month.</em></h2>
+              <h2 id="log-h" className="h2" data-reveal="words"><Words>What birders <em>saw this month.</em></Words></h2>
             </div>
             <a className="btn ghost" href={wings.ebird} target="_blank" rel="noreferrer">eBird hotspot L34705268 <span className="arrow" aria-hidden>↗</span></a>
           </div>
@@ -96,7 +97,7 @@ export default function BirdsPage() {
         <div className="wrap">
           <div className="head wide">
             <p className="label" data-reveal>The roll call<Cite refs={[2]} /></p>
-            <h2 id="roll-h" className="h2" data-reveal>All 174 species <em>with research-grade records.</em></h2>
+            <h2 id="roll-h" className="h2" data-reveal="words"><Words>All 174 species <em>with research-grade records.</em></Words></h2>
             <p className="lead" data-reveal>Linked names have a full profile. Numbers are research-grade iNaturalist records from the reservoir reach.</p>
           </div>
           <ol className={styles.cols}>

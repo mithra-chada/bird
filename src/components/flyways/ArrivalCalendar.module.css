@@ -1,4 +1,4 @@
-.wrap { overflow-x: auto; }
+.wrap { position: relative; overflow-x: auto; overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; }
 .table { width: 100%; min-width: 760px; border-collapse: collapse; }
 .table th, .table td { text-align: center; padding: 0; height: 48px; }
 .table tbody th { text-align: left; font-weight: 400; font-family: var(--font-serif); font-size: 1.12rem; padding-right: 16px; white-space: nowrap; }
@@ -14,3 +14,11 @@
 .stCol { font-size: 12px; text-align: right !important; white-space: nowrap; padding-left: 12px !important; color: var(--muted); font-weight: 400; }
 .legend { list-style: none; padding: 0; margin: 20px 0 0; display: flex; flex-wrap: wrap; gap: 20px; font-size: 14px; color: var(--ink-2); }
 .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 8px; vertical-align: 0; }
+
+/* phones: the species name stays pinned while the months scroll sideways */
+@media (max-width: 860px) {
+  .table { min-width: 640px; }
+  .table th, .table td { height: 44px; }
+  .table tbody th, .table thead th:first-child { position: sticky; left: 0; z-index: 2; background: var(--cream); font-size: 1rem; padding-right: 12px; box-shadow: 1px 0 0 var(--line); }
+  .mBtn { padding: 7px 5px; font-size: 11px; }
+}

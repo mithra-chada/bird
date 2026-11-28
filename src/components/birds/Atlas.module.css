@@ -20,3 +20,11 @@
   .rowSci, .row > :global(.label), .rowSpark { grid-column: 2; }
   .filters > div > :global(.label) { width: 100%; }
 }
+/* phones: two cards a row so 40 profiles stay a browsable grid, not a 30,000px column */
+@media (max-width: 560px) {
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 12px; }
+  .grid :global(.h4) { font-size: 1.02rem; line-height: 1.22; }
+  .grid :global(.tag) { left: 8px; top: 8px; padding: 4px 8px; font-size: 10.5px; }
+  .grid p { font-size: 12.5px; }
+  .search input { font-size: 1.7rem; }
+}

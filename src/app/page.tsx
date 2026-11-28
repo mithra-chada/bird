@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Words from "@/components/Words";
 import HeroReel from "@/components/home/HeroReel";
 import Chapters from "@/components/home/Chapters";
 import FilmBand from "@/components/home/FilmBand";
@@ -26,7 +27,7 @@ export default function Home() {
         <div className={`wrap ${styles.intro}`}>
           <div className={styles.introText}>
             <p className="label" data-reveal>The wetland · Manjira River, 724 km</p>
-            <h2 className="h2" data-reveal>A river that learned <em>to stand still.</em></h2>
+            <h2 className="h2" data-reveal="words"><Words>A river that learned <em>to stand still.</em></Words></h2>
             <p className="lead" data-reveal>{wetland.lead}<Cite refs={wetland.leadRefs} /></p>
             <p className="body" data-reveal>{wetland.paras[2].t}<Cite refs={wetland.paras[2].refs} /> {wetland.paras[3].t}<Cite refs={wetland.paras[3].refs} /></p>
             <dl className={styles.stats}>
@@ -54,7 +55,7 @@ export default function Home() {
         <div className="wrap">
           <div className="head">
             <p className="label" data-reveal>Life on the reservoir</p>
-            <h2 className="h2" data-reveal>Five ways into <em>one wetland.</em></h2>
+            <h2 className="h2" data-reveal="words"><Words>Five ways into <em>one wetland.</em></Words></h2>
           </div>
           <Chapters />
         </div>
@@ -65,7 +66,7 @@ export default function Home() {
         <div className={`wrap ${styles.counts}`}>
           <div>
             <p className="label" data-reveal>The wings</p>
-            <h2 className="h2" data-reveal><span className="num">202</span> species, <em>one shoreline.</em></h2>
+            <h2 className="h2" data-reveal="words"><Words><span className="num">202</span> species, <em>one shoreline.</em></Words></h2>
             <p className="lead" data-reveal style={{ marginTop: 22 }}>{wings.lead}<Cite refs={wings.leadRefs} /></p>
             <ul className={styles.countList}>
               {wings.counts.map((c) => (
@@ -90,7 +91,7 @@ export default function Home() {
           <div className={styles.rowHead}>
             <div className="head" style={{ marginBottom: 0 }}>
               <p className="label" data-reveal>The atlas · 40 profiles</p>
-              <h2 className="h2" data-reveal>Every one photographed <em>on this reservoir.</em></h2>
+              <h2 className="h2" data-reveal="words"><Words>Every one photographed <em>on this reservoir.</em></Words></h2>
             </div>
             <Link href="/birds/" className="btn ghost">Open the atlas <span className="arrow" aria-hidden>→</span></Link>
           </div>
@@ -113,7 +114,7 @@ export default function Home() {
           </figure>
           <div>
             <p className="label" data-reveal>The migration · Central Asian Flyway</p>
-            <h2 className="h2" data-reveal>Every winter, <em>the north arrives.</em></h2>
+            <h2 className="h2" data-reveal="words"><Words>Every winter, <em>the north arrives.</em></Words></h2>
             <p className="lead" data-reveal style={{ marginTop: 22 }}>The 2010–12 survey recorded 55 winter migrants among Manjeera’s 164 species.<Cite refs={[3]} /> Seven of them, traced from their breeding grounds:</p>
             <ol className={styles.travel}>
               {travel.map((j) => (
@@ -147,7 +148,7 @@ export default function Home() {
             )}
             <div className={styles.visitText}>
               <p className="label" data-reveal>Plan a visit</p>
-              <h2 className="h2" data-reveal>Come early, <em>come in winter.</em></h2>
+              <h2 className="h2" data-reveal="words"><Words>Come early, <em>come in winter.</em></Words></h2>
               <p className="lead" data-reveal>November to March, at first light, when the water is busiest. Watch from the bund, keep back from the water’s edge, and give the islands a wide berth.</p>
               <div className={styles.ctas} data-reveal>
                 <Link href="/visit/" className="btn">Plan your visit <span className="arrow" aria-hidden>→</span></Link>

@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import AmbientSound from "./AmbientSound";
 import styles from "./SiteHeader.module.css";
 
@@ -17,11 +17,14 @@ export default function SiteHeader() {
   const path = usePathname();
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
+  const sentinel = useRef<HTMLDivElement>(null);
 
+  // a 60px marker at the top of the page: no scroll listener, no work on every scroll frame
   useEffect(() => {
-    const on = () => setScrolled(window.scrollY > 60);
-    on(); window.addEventListener("scroll", on, { passive: true });
-    return () => window.removeEventListener("scroll", on);
+    const el = sentinel.current; if (!el) return;
+    const io = new IntersectionObserver(([e]) => setScrolled(!e.isIntersecting));
+    io.observe(el);
+    return () => io.disconnect();
   }, []);
   useEffect(() => setOpen(false), [path]);
   useEffect(() => {
@@ -36,6 +39,8 @@ export default function SiteHeader() {
   const active = (href: string) => path.startsWith(href);
 
   return (
+    <>
+    <div ref={sentinel} className={styles.sentinel} aria-hidden />
     <header className={`${styles.wrap} ${solid ? styles.solid : ""}`}>
       <div className={styles.pill}>
         <Link href="/" className={styles.brand} aria-label="Manjira, home">
@@ -66,5 +71,6 @@ export default function SiteHeader() {
         <p className={`small muted ${styles.menuFoot}`}>Manjeera Wildlife Sanctuary · Sangareddy, Telangana</p>
       </div>
     </header>
+    </>
   );
 }

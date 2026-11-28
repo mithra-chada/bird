@@ -126,16 +126,34 @@ p { margin: 0; }
 .link:hover { border-color: currentColor; }
 .cite { font-size: 0.6em; vertical-align: super; line-height: 0; margin-left: 2px; color: var(--muted); }
 .cite:hover { color: var(--reed); }
+/* bigger invisible tap area for the tiny citation marks */
+.cite { position: relative; }
+.cite::after { content: ""; position: absolute; inset: -14px -8px; }
 .tag { display: inline-flex; align-items: center; gap: 6px; padding: 5px 11px; border-radius: 999px; font-size: 12px; font-weight: 500; background: rgba(247, 243, 234, 0.92); color: var(--ink); }
 .tag.winter { background: #efe1c6; } .tag.monsoon { background: #d9e4e1; } .tag.local { background: #e4e6d6; }
 
 /* ---------- reveal (JS adds .is-in; without JS everything shows) ---------- */
-.js [data-reveal] { opacity: 0; transform: translateY(26px); filter: blur(6px); }
-.js [data-reveal].is-in { opacity: 1; transform: none; filter: none; transition: opacity 1000ms var(--ease-out), transform 1000ms var(--ease-out), filter 1000ms var(--ease-out); }
-.js [data-reveal="media"] { opacity: 1; filter: none; transform: none; clip-path: inset(8% 6% 8% 6% round var(--r-lg)); }
-.js [data-reveal="media"] > img, .js [data-reveal="media"] > video, .js [data-reveal="media"] figure { transform: scale(1.08); }
-.js [data-reveal="media"].is-in { clip-path: inset(0 0 0 0 round var(--r-lg)); transition: clip-path 1300ms var(--ease-out); }
-.js [data-reveal="media"].is-in > img, .js [data-reveal="media"].is-in > video, .js [data-reveal="media"].is-in figure { transform: none; transition: transform 1600ms var(--ease-out); }
+/* Everything animates transform + opacity only (compositor-friendly, smooth on phones).
+   The only blur is the one-time word reveal on headings: small surfaces, <= 8px, then filter: none. */
+.js [data-reveal] { opacity: 0; transform: translate3d(0, 18px, 0); }
+.js [data-reveal].is-in { opacity: 1; transform: none; transition: opacity 900ms var(--ease-out), transform 1100ms var(--ease-out); }
+.js [data-reveal="media"] { transform: none; }
+.js [data-reveal="media"] > img, .js [data-reveal="media"] > video, .js [data-reveal="media"] > div > video, .js [data-reveal="media"] figure { transform: scale(1.06); }
+.js [data-reveal="media"].is-in { transition: opacity 1000ms var(--ease-out); }
+.js [data-reveal="media"].is-in > img, .js [data-reveal="media"].is-in > video, .js [data-reveal="media"].is-in > div > video, .js [data-reveal="media"].is-in figure { transform: none; transition: transform 1600ms var(--ease-out); }
+
+/* word-by-word blur-up for headings (see components/Words.tsx) */
+.w { display: inline-block; }
+.js [data-reveal="words"] { opacity: 1; transform: none; }
+.js [data-reveal="words"] .w, [data-words="load"] .w { opacity: 0; filter: blur(8px); transform: translate3d(0, 0.32em, 0); }
+.js [data-reveal="words"].is-in .w, [data-words="load"] .w {
+  animation: word-in 1050ms var(--ease-out) forwards;
+  animation-delay: calc(var(--d, 0ms) + min(var(--i), 16) * 52ms);
+}
+@keyframes word-in {
+  60% { filter: blur(0); }
+  to { opacity: 1; filter: none; transform: none; }
+}
 
 /* ---------- map motion ---------- */
 .js .route-draw { stroke-dasharray: 1; stroke-dashoffset: 1; }
@@ -147,9 +165,17 @@ p { margin: 0; }
 @media (max-width: 900px) {
   .split { grid-template-columns: 1fr; }
 }
+@media (max-width: 760px) {
+  .h2 { font-size: clamp(2rem, 8.6vw, 2.6rem); line-height: 1.08; }
+  .head { gap: 14px; }
+  .lead { font-size: 1.05rem; }
+  /* touch: no hover zooms that stick after a tap */
+  .btn:hover .arrow { transform: none; }
+}
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; scroll-behavior: auto !important; }
   .js [data-reveal], .js [data-reveal="media"] { opacity: 1; transform: none; filter: none; clip-path: none; }
-  .js [data-reveal="media"] > img, .js [data-reveal="media"] > video { transform: none; }
+  .js [data-reveal="media"] > img, .js [data-reveal="media"] > video, .js [data-reveal="media"] > div > video { transform: none; }
+  .js [data-reveal="words"] .w, [data-words="load"] .w { opacity: 1; filter: none; transform: none; animation: none; }
   .js .route-draw { stroke-dashoffset: 0; }
 }

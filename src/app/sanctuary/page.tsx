@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Words from "@/components/Words";
 import PageHero from "@/components/PageHero";
 import Cite from "@/components/Cite";
 import Counter from "@/components/Counter";
@@ -56,7 +57,7 @@ export default function SanctuaryPage() {
         <div className="wrap">
           <div className="head">
             <p className="label" data-reveal>{islands.kicker}</p>
-            <h2 id="isl-h" className="h2" data-reveal>{islands.title[0]} <em>{islands.title[1]}</em></h2>
+            <h2 id="isl-h" className="h2" data-reveal="words"><Words>{islands.title[0]} <em>{islands.title[1]}</em></Words></h2>
           </div>
           <Photo c={scene("satellite")} alt="Singur Lake seen from orbit by Sentinel-2" caption="Singur Lake from orbit, 18 Nov 2024. Contains modified Copernicus Sentinel data (ESA)." ratio="16 / 8" className={styles.sat} />
           <ReachStory />
@@ -69,7 +70,7 @@ export default function SanctuaryPage() {
           <div className={`panel ${styles.mug}`}>
             <div>
               <p className="label" data-reveal>{mugger.kicker}</p>
-              <h2 id="mug-h" className="h2" data-reveal>{mugger.title[0]} <em>{mugger.title[1]}</em></h2>
+              <h2 id="mug-h" className="h2" data-reveal="words"><Words>{mugger.title[0]} <em>{mugger.title[1]}</em></Words></h2>
             </div>
             <ul className={styles.mugList}>
               {mugger.stats.map((m) => <li key={m.big} data-reveal><span className="num">{m.big}</span><span className="body">{m.body}<Cite refs={m.refs} /></span></li>)}
@@ -82,7 +83,7 @@ export default function SanctuaryPage() {
         <div className="wrap">
           <div className="head">
             <p className="label" data-reveal>{ecosystem.kicker}</p>
-            <h2 id="web-h" className="h2" data-reveal>{ecosystem.title[0]} <em>{ecosystem.title[1]}</em></h2>
+            <h2 id="web-h" className="h2" data-reveal="words"><Words>{ecosystem.title[0]} <em>{ecosystem.title[1]}</em></Words></h2>
             <p className="lead" data-reveal>{ecosystem.lead}</p>
           </div>
           <FoodWeb />
@@ -103,7 +104,7 @@ export default function SanctuaryPage() {
         <div className="wrap">
           <div className="head wide">
             <p className="label" data-reveal>{future.kicker}</p>
-            <h2 id="fut-h" className="h2" data-reveal>{future.title[0]} <em>{future.title[1]}</em></h2>
+            <h2 id="fut-h" className="h2" data-reveal="words"><Words>{future.title[0]} <em>{future.title[1]}</em></Words></h2>
           </div>
           <StorageGauge />
         </div>
